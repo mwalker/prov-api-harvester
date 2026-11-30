@@ -62241,7 +62241,7 @@
   },
   {
     "_id": "B82D7C17-F1AF-11E9-AE98-CB942BE6DDF2",
-    "_version_": 1816040181927510016,
+    "_version_": 1883300484604755968,
     "category": "Consignment",
     "citation": "VPRS 805/P0004",
     "citation_sort": "0000VPRS 805/P0004",
@@ -62286,7 +62286,7 @@
       "Inward Registered Correspondence"
     ],
     "quantity": [
-      223
+      448
     ],
     "rights_status": [
       "Open"
@@ -62294,7 +62294,7 @@
     "start_dt": "1928",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299045,
+    "timestamp": 1796006515,
     "title": "Consignment 805/P0004"
   },
   {
@@ -430397,7 +430397,7 @@
   },
   {
     "_id": "53BD3E5D-F1B0-11E9-AE98-A9A3410D4FD7",
-    "_version_": 1816040187764932608,
+    "_version_": 1883300488025210880,
     "category": "Consignment",
     "citation": "VPRS 6783/P0001",
     "citation_sort": "0000VPRS 6783/P0001",
@@ -430430,7 +430430,7 @@
       "VPRS6783"
     ],
     "is_part_of_series.title": [
-      "Mining Rights Claim Files"
+      "Mining Rights Claim Files [RECORDS DESTROYED]"
     ],
     "location": [
       "North Melbourne"
@@ -430439,7 +430439,7 @@
       "VPRS6783"
     ],
     "parents.titles": [
-      "Mining Rights Claim Files"
+      "Mining Rights Claim Files [RECORDS DESTROYED]"
     ],
     "quantity": [
       7
@@ -430450,12 +430450,12 @@
     "start_dt": "1753",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299439,
+    "timestamp": 1796015016,
     "title": "Consignment 6783/P0001"
   },
   {
     "_id": "53BEC4FE-F1B0-11E9-AE98-4BFCF01BECDA",
-    "_version_": 1816040187764932609,
+    "_version_": 1883300488105951233,
     "category": "Consignment",
     "citation": "VPRS 6783/P0003",
     "citation_sort": "0000VPRS 6783/P0003",
@@ -430488,7 +430488,7 @@
       "VPRS6783"
     ],
     "is_part_of_series.title": [
-      "Mining Rights Claim Files"
+      "Mining Rights Claim Files [RECORDS DESTROYED]"
     ],
     "location": [
       "North Melbourne"
@@ -430497,7 +430497,7 @@
       "VPRS6783"
     ],
     "parents.titles": [
-      "Mining Rights Claim Files"
+      "Mining Rights Claim Files [RECORDS DESTROYED]"
     ],
     "quantity": [
       22
@@ -430508,7 +430508,7 @@
     "start_dt": "1753",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299439,
+    "timestamp": 1796015083,
     "title": "Consignment 6783/P0003"
   },
   {
@@ -431763,27 +431763,27 @@
   },
   {
     "_id": "53DBC2F4-F1B0-11E9-AE98-51F993B7CBB1",
-    "_version_": 1816040187795341312,
+    "_version_": 1883300490779820032,
     "category": "Consignment",
     "citation": "VPRS 6787/P0001",
     "citation_sort": "0000VPRS 6787/P0001",
     "consignment_category": "AMS ACM",
     "consignment_id": "P0001",
     "contents.date_range": [
-      "[1911 TO 1961]"
+      "[1931 TO 1961]"
     ],
     "contents.end_dt": [
       1961
     ],
     "contents.end_dt_qual": null,
     "contents.start_dt": [
-      1911
+      1931
     ],
     "contents.start_dt_qual": null,
     "control_symbol_from": null,
     "control_symbol_to": null,
     "date_range": [
-      "[1911 TO 1961]"
+      "[1931 TO 1961]"
     ],
     "description": null,
     "end_dt": "1961",
@@ -431813,38 +431813,38 @@
     "rights_status": [
       "Open"
     ],
-    "start_dt": "1911",
+    "start_dt": "1931",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299444,
+    "timestamp": 1796016415,
     "title": "Consignment 6787/P0001"
   },
   {
     "_id": "53DD70A5-F1B0-11E9-AE98-9D2463FD6C69",
-    "_version_": 1816040187795341313,
+    "_version_": 1883300490779820033,
     "category": "Consignment",
     "citation": "VPRS 6787/P0002",
     "citation_sort": "0000VPRS 6787/P0002",
     "consignment_category": "AMS ACM",
     "consignment_id": "P0002",
     "contents.date_range": [
-      "[1753 TO 3000]"
+      "[1952 TO 1969]"
     ],
     "contents.end_dt": [
-      3000
+      1969
     ],
     "contents.end_dt_qual": null,
     "contents.start_dt": [
-      1753
+      1952
     ],
     "contents.start_dt_qual": null,
     "control_symbol_from": null,
     "control_symbol_to": null,
     "date_range": [
-      "[1753 TO 3000]"
+      "[1952 TO 1969]"
     ],
     "description": null,
-    "end_dt": "3000",
+    "end_dt": "1969",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Physical",
@@ -431871,38 +431871,38 @@
     "rights_status": [
       "Open"
     ],
-    "start_dt": "1753",
+    "start_dt": "1952",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299444,
+    "timestamp": 1796016451,
     "title": "Consignment 6787/P0002"
   },
   {
     "_id": "549E2896-F1B0-11E9-AE98-E383F4EE5A1D",
-    "_version_": 1816040187796389888,
+    "_version_": 1883300490780868608,
     "category": "Consignment",
     "citation": "VPRS 6787/P0003",
     "citation_sort": "0000VPRS 6787/P0003",
     "consignment_category": "AMS ACM",
     "consignment_id": "P0003",
     "contents.date_range": [
-      "[1753 TO 3000]"
+      "[1939 TO 1967]"
     ],
     "contents.end_dt": [
-      3000
+      1967
     ],
     "contents.end_dt_qual": null,
     "contents.start_dt": [
-      1753
+      1939
     ],
     "contents.start_dt_qual": null,
     "control_symbol_from": null,
     "control_symbol_to": null,
     "date_range": [
-      "[1753 TO 3000]"
+      "[1939 TO 1967]"
     ],
     "description": null,
-    "end_dt": "3000",
+    "end_dt": "1967",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Physical",
@@ -431929,10 +431929,10 @@
     "rights_status": [
       "Open"
     ],
-    "start_dt": "1753",
+    "start_dt": "1939",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299444,
+    "timestamp": 1796016469,
     "title": "Consignment 6787/P0003"
   },
   {
@@ -455136,30 +455136,30 @@
   },
   {
     "_id": "5D14727F-F1B0-11E9-AE98-61567632E06A",
-    "_version_": 1816040186217234432,
+    "_version_": 1883300490782965760,
     "category": "Consignment",
     "citation": "VPRS 7075/P0002",
     "citation_sort": "0000VPRS 7075/P0002",
     "consignment_category": "AMS ACM",
     "consignment_id": "P0002",
     "contents.date_range": [
-      "[1753 TO 3000]"
+      "[1924 TO 1967]"
     ],
     "contents.end_dt": [
-      3000
+      1967
     ],
     "contents.end_dt_qual": null,
     "contents.start_dt": [
-      1753
+      1924
     ],
     "contents.start_dt_qual": null,
     "control_symbol_from": null,
     "control_symbol_to": null,
     "date_range": [
-      "[1753 TO 3000]"
+      "[1924 TO 1967]"
     ],
     "description": null,
-    "end_dt": "3000",
+    "end_dt": "1967",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Physical",
@@ -455169,7 +455169,7 @@
       "VPRS7075"
     ],
     "is_part_of_series.title": [
-      "Files of the Miners Accident Relief Board"
+      "Unregistered Correspondence Files"
     ],
     "location": [
       "North Melbourne"
@@ -455178,18 +455178,18 @@
       "VPRS7075"
     ],
     "parents.titles": [
-      "Files of the Miners Accident Relief Board"
+      "Unregistered Correspondence Files"
     ],
     "quantity": [
-      1
+      3
     ],
     "rights_status": [
       "Open"
     ],
-    "start_dt": "1753",
+    "start_dt": "1924",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299338,
+    "timestamp": 1796016634,
     "title": "Consignment 7075/P0002"
   },
   {
@@ -509535,7 +509535,7 @@
   },
   {
     "_id": "71A7EFCE-F1B0-11E9-AE98-558A77582691",
-    "_version_": 1816040187957870592,
+    "_version_": 1883300484602658817,
     "category": "Consignment",
     "citation": "VPRS 7884/P0001",
     "citation_sort": "0000VPRS 7884/P0001",
@@ -509568,7 +509568,7 @@
       "VPRS7884"
     ],
     "is_part_of_series.title": [
-      "Reports re Employees of Draughting Branch (Mines Department) Forwarded to the Commissioner"
+      "Copies of Reports Regarding Employees of Draughting Branch Forwarded to the Public Service Commissioner [RECORDS DESTROYED]"
     ],
     "location": [
       "North Melbourne"
@@ -509577,18 +509577,18 @@
       "VPRS7884"
     ],
     "parents.titles": [
-      "Reports re Employees of Draughting Branch (Mines Department) Forwarded to the Commissioner"
+      "Copies of Reports Regarding Employees of Draughting Branch Forwarded to the Public Service Commissioner [RECORDS DESTROYED]"
     ],
     "quantity": [
       1
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1753",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299485,
+    "timestamp": 1796006487,
     "title": "Consignment 7884/P0001"
   },
   {
@@ -510231,7 +510231,7 @@
   },
   {
     "_id": "71BADB9A-F1B0-11E9-AE98-3F98D5604D98",
-    "_version_": 1816040187967307776,
+    "_version_": 1883300484604755969,
     "category": "Consignment",
     "citation": "VPRS 7898/P0001",
     "citation_sort": "0000VPRS 7898/P0001",
@@ -510264,7 +510264,7 @@
       "VPRS7898"
     ],
     "is_part_of_series.title": [
-      "Sick Leave Cards"
+      "Sick Leave Cards, Explosives Branch [RECORDS DESTROYED]"
     ],
     "location": [
       "North Melbourne"
@@ -510273,7 +510273,7 @@
       "VPRS7898"
     ],
     "parents.titles": [
-      "Sick Leave Cards"
+      "Sick Leave Cards, Explosives Branch [RECORDS DESTROYED]"
     ],
     "quantity": [
       1
@@ -510284,7 +510284,7 @@
     "start_dt": "1753",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299487,
+    "timestamp": 1796006569,
     "title": "Consignment 7898/P0001"
   },
   {
@@ -1582458,7 +1582458,7 @@
   },
   {
     "_id": "7D36F600-79A3-11F1-9CAC-15B86485592B",
-    "_version_": 1883119291165835264,
+    "_version_": 1883300484586930176,
     "category": "Consignment",
     "citation": "VPRS 22796/C1",
     "citation_sort": "0000VPRS 22796/C1",

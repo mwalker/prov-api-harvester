@@ -538855,6 +538855,102 @@
     "title": "General Correspondence Files, Multiple Number System "
   },
   {
+    "_id": "B12A3F41-F1AE-11E9-AE98-F3B7C946088C",
+    "_version_": 1883300490781917184,
+    "category": "Series",
+    "citation": "VPRS 7075",
+    "citation_sort": "07075",
+    "contents.date_range": [
+      "[1910 TO 1983]"
+    ],
+    "contents.end_dt": [
+      1983
+    ],
+    "contents.start_dt": [
+      1910
+    ],
+    "creating_agents.creating_agency_id": [
+      2623
+    ],
+    "creating_agents.date_ranges": [
+      "[1910 TO 1983]"
+    ],
+    "creating_agents.end_dt": [
+      1983
+    ],
+    "creating_agents.end_dt_qual": null,
+    "creating_agents.start_dt": [
+      1910
+    ],
+    "creating_agents.start_dt_qual": null,
+    "creating_agents.title": [
+      "Victorian Coal Miners' Accidents Relief Board"
+    ],
+    "date_descriptor": null,
+    "date_range": [
+      "[1910 TO 1983]"
+    ],
+    "end_dt": "1983",
+    "end_dt_qual": "?",
+    "entity": "Record",
+    "format": "Physical",
+    "function_content": [
+      "This series comprises general correspondence files that were not registered (that is, were not allocated a control symbol such as a file number) or kept in any particular order other than by file title.&nbsp;Some files are possible Mines Department files created in a similar manner (refer to VPRS 7145) , but it appears these were all maintained together, probably in the absence of any formal recordkeeping system by the Board Secretary.&nbsp;Most of the files in this series appear to have been arranged in an alphabetical order according to the file time but it is unclear whether this is how the files were physically arranged by the Board or imposed during the boxing of the items for transfer.<br />\r\n<br />\r\nThis series was identified, titled and documented by a service provider. An evaluation of the supplied documentation in 2025 resulted in a minor amendment to the series title and the addition of this series description. The series was originally transferred in three consignments, the last two of which, each consisted of a single file and so these were added to the first consignment."
+    ],
+    "how_to_use": null,
+    "identifier.PID.id": "B12A3F41-F1AE-11E9-AE98-F3B7C946088C",
+    "identifier.PROV_ACM.id": "VPRS 7075",
+    "jurisdictional_coverage": null,
+    "location": [
+      "North Melbourne"
+    ],
+    "recordkeeping_system": null,
+    "resp_agency_id": [
+      "5285"
+    ],
+    "resp_agency_title": [
+      "Department of Energy, Environment and Climate Action "
+    ],
+    "resp_agency_title_facet": [
+      "Department of Energy, Environment and Climate Action "
+    ],
+    "responsible_agents.date_ranges": [
+      "[2023 TO 3000]"
+    ],
+    "responsible_agents.end_dt": [
+      3000
+    ],
+    "responsible_agents.end_dt_qual": null,
+    "responsible_agents.resp_agency_id": [
+      5285
+    ],
+    "responsible_agents.start_dt": [
+      2023
+    ],
+    "responsible_agents.start_dt_qual": null,
+    "responsible_agents.title": [
+      "Department of Energy, Environment and Climate Action "
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "series_id": "7075",
+    "series_in_custody.date_range": [
+      "[1910 TO 1983]"
+    ],
+    "series_in_custody.end_dt": [
+      1983
+    ],
+    "series_in_custody.start_dt": [
+      1910
+    ],
+    "start_dt": "1910",
+    "start_dt_qual": "?",
+    "status": "Published",
+    "timestamp": 1796016579,
+    "title": "Unregistered Correspondence Files"
+  },
+  {
     "_id": "B12BC5E2-F1AE-11E9-AE98-A739810CF08A",
     "_version_": 1868446357358903296,
     "category": "Series",
@@ -1975311,6 +1975407,108 @@
     "title": "Annual Reports\r\n"
   },
   {
+    "_id": "C5410F79-745A-11F1-9CAC-836DF33EE0B7",
+    "_version_": 1883300484606853120,
+    "category": "Series",
+    "citation": "VPRS 22719",
+    "citation_sort": "22719",
+    "contents.date_range": [
+      "[1953 TO 2000]"
+    ],
+    "contents.end_dt": [
+      2000
+    ],
+    "contents.start_dt": [
+      1953
+    ],
+    "creating_agents.creating_agency_id": [
+      5844
+    ],
+    "creating_agents.date_ranges": [
+      "[1953 TO 2000]"
+    ],
+    "creating_agents.end_dt": [
+      2000
+    ],
+    "creating_agents.end_dt_qual": null,
+    "creating_agents.start_dt": [
+      1953
+    ],
+    "creating_agents.start_dt_qual": null,
+    "creating_agents.title": [
+      "Kaniva Consolidated School (School No. 6227)"
+    ],
+    "date_descriptor": null,
+    "date_range": [
+      "[1953 TO 2000]"
+    ],
+    "end_dt": "2000",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "function_content": [
+      "This series comprises the Index to Pupils&rsquo; Registers for Kaniva Consolidated School (School No. 6227) (VA 5844), maintained by Victorian government primary schools to facilitate the identification of students recorded in the Pupils&rsquo; Register. Both the Index to Pupils&rsquo; Register and the Pupils&rsquo; Register were standardised templates provided to schools by the Education Department (VA 714) and its successors.<br />\r\n<br />\r\nThe Pupils&rsquo; Register recorded student enrolment data and was arranged in numerical order by student registration number and date of admission. The register was used by all Victorian government primary schools and at times adapted for use at other types of schools.<br />\r\n<br />\r\nFrom the 1980s, schools began transitioning to the Computerised Administrative System Environment in Schools (CASES) database, a centralised digital enrolment system maintained by the Education Department (VA 714) or its successors. Initially not widely used, the then Department of Education (VA 3098) introduced an updated CASES21, which became the mandatory system of record for financial information and reporting for all Victorian government schools from 2006. While CASES21 was also used for student and school administration processes, schools were permitted to utilise other third-party software to meet their needs in conjunction with the system."
+    ],
+    "how_to_use": [
+      "Researchers should browse the Index to locate the last name of the record of interest. Next to the name will be the student registration number to refer to in the related VPRS 22722 Pupils&rsquo; Register.&nbsp;"
+    ],
+    "identifier.PID.id": "C5410F79-745A-11F1-9CAC-836DF33EE0B7",
+    "identifier.PROV_ACM.id": "VPRS 22719",
+    "jurisdictional_coverage": [
+      "Victoria"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "recordkeeping_system": [
+      "The records in this series were created to facilitate the identification of students in the Pupils&rsquo; Register by name rather than register number, see VPRS 22722 Pupils&rsquo; Register.<br />\r\n<br />\r\nVolumes are arranged alphabetically and record the child&#39;s surname, first initial, and the registration number given to them upon admission to the school."
+    ],
+    "resp_agency_id": [
+      "5283"
+    ],
+    "resp_agency_title": [
+      "Department of Education III"
+    ],
+    "resp_agency_title_facet": [
+      "Department of Education III"
+    ],
+    "responsible_agents.date_ranges": [
+      "[2026 TO 3000]"
+    ],
+    "responsible_agents.end_dt": [
+      3000
+    ],
+    "responsible_agents.end_dt_qual": null,
+    "responsible_agents.resp_agency_id": [
+      5283
+    ],
+    "responsible_agents.start_dt": [
+      2026
+    ],
+    "responsible_agents.start_dt_qual": null,
+    "responsible_agents.title": [
+      "Department of Education III"
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "series_id": "22719",
+    "series_in_custody.date_range": [
+      "[1953 TO 2000]"
+    ],
+    "series_in_custody.end_dt": [
+      2000
+    ],
+    "series_in_custody.start_dt": [
+      1953
+    ],
+    "start_dt": "1953",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796006698,
+    "title": "Index to Pupils' Registers\r\n"
+  },
+  {
     "_id": "F5A0A2CE-745A-11F1-9CAC-97CE7AEC37BA",
     "_version_": 1882938105992839168,
     "category": "Series",
@@ -1975922,6 +1976120,108 @@
     "status": "Published",
     "timestamp": 1795667686,
     "title": "School Photographs\r\n"
+  },
+  {
+    "_id": "37C756EA-745C-11F1-9CAC-B9E661DE6BB7",
+    "_version_": 1883300484605804544,
+    "category": "Series",
+    "citation": "VPRS 22726",
+    "citation_sort": "22726",
+    "contents.date_range": [
+      "[1965 TO 1990]"
+    ],
+    "contents.end_dt": [
+      1990
+    ],
+    "contents.start_dt": [
+      1965
+    ],
+    "creating_agents.creating_agency_id": [
+      5844
+    ],
+    "creating_agents.date_ranges": [
+      "[1965 TO 1990]"
+    ],
+    "creating_agents.end_dt": [
+      1990
+    ],
+    "creating_agents.end_dt_qual": null,
+    "creating_agents.start_dt": [
+      1965
+    ],
+    "creating_agents.start_dt_qual": null,
+    "creating_agents.title": [
+      "Kaniva Consolidated School (School No. 6227)"
+    ],
+    "date_descriptor": null,
+    "date_range": [
+      "[1965 TO 1990]"
+    ],
+    "end_dt": "1990",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "function_content": [
+      "The publications in this series were produced by Kaniva Consolidated School (School No. 6227) (VA 5844) and provide an insight into the activities, culture and curriculum of the school at a certain point in time.<br />\r\n<br />\r\nThe series may include yearbooks, sometimes referred to as &lsquo;school magazines&rsquo;, prospectus publications and other typically annual publications as well as one-off publications of school histories, milestone celebrations and student work anthologies.<br />\r\n<br />\r\nYearbooks were published annually and may feature staff lists with qualifications, highlights of major events, photographs, sports teams, clubs and prefects, new buildings, major excursions, autographs and stories, poetry and art by students.<br />\r\n<br />\r\nProspectus were typically published annually to provide a guide to prospective students about the operations and curriculum of the school and may include information on courses, organisational structure, enrolment procedures, maps, school policy and transport options."
+    ],
+    "how_to_use": [
+      "Researchers should browse within the series by publication type and year. Searches can also be conducted by publication or magazine title."
+    ],
+    "identifier.PID.id": "37C756EA-745C-11F1-9CAC-B9E661DE6BB7",
+    "identifier.PROV_ACM.id": "VPRS 22726",
+    "jurisdictional_coverage": [
+      "Victoria"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "recordkeeping_system": [
+      "The records are organised by publication type and ordered chronologically by publication date, though gaps may exist within the collection."
+    ],
+    "resp_agency_id": [
+      "5283"
+    ],
+    "resp_agency_title": [
+      "Department of Education III"
+    ],
+    "resp_agency_title_facet": [
+      "Department of Education III"
+    ],
+    "responsible_agents.date_ranges": [
+      "[2026 TO 3000]"
+    ],
+    "responsible_agents.end_dt": [
+      3000
+    ],
+    "responsible_agents.end_dt_qual": null,
+    "responsible_agents.resp_agency_id": [
+      5283
+    ],
+    "responsible_agents.start_dt": [
+      2026
+    ],
+    "responsible_agents.start_dt_qual": null,
+    "responsible_agents.title": [
+      "Department of Education III"
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "series_id": "22726",
+    "series_in_custody.date_range": [
+      "[1965 TO 1990]"
+    ],
+    "series_in_custody.end_dt": [
+      1990
+    ],
+    "series_in_custody.start_dt": [
+      1965
+    ],
+    "start_dt": "1965",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796006681,
+    "title": "School Publications\r\n"
   },
   {
     "_id": "682B08EF-745C-11F1-9CAC-21794D63701D",
