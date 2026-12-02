@@ -543775,6 +543775,106 @@
     "title": "Copies of Minutes, Reports and Papers of the Australian Minerals and Energy Council"
   },
   {
+    "_id": "B24439FF-F1AE-11E9-AE98-51E3FAAAA5BF",
+    "_version_": 1883391097425625088,
+    "category": "Series",
+    "citation": "VPRS 7137",
+    "citation_sort": "07137",
+    "contents.date_range": [
+      "[1978 TO 1981]"
+    ],
+    "contents.end_dt": [
+      1981
+    ],
+    "contents.start_dt": [
+      1978
+    ],
+    "creating_agents.creating_agency_id": [
+      611
+    ],
+    "creating_agents.date_ranges": [
+      "[1978 TO 1981]"
+    ],
+    "creating_agents.end_dt": [
+      1981
+    ],
+    "creating_agents.end_dt_qual": [
+      "?"
+    ],
+    "creating_agents.start_dt": [
+      1978
+    ],
+    "creating_agents.start_dt_qual": [
+      "?"
+    ],
+    "creating_agents.title": [
+      "Department of Minerals and Energy"
+    ],
+    "date_descriptor": null,
+    "date_range": [
+      "[1978 TO 1981]"
+    ],
+    "end_dt": "1981",
+    "end_dt_qual": "?",
+    "entity": "Record",
+    "format": "Physical",
+    "function_content": [
+      "The series relates to correspondence sent to the Minister for Minerals and Energy though the Department of Minerals and Energy. It consists of books that recorded for every item of correspondence received address to the Minister, the date of letter, date received, from whom (that is, the author of letter), subject and action taken. &nbsp;<br />\r\n<br />\r\nThis series cannot be used to identify files on which letters have been filed. The majority of entries in the action taken column notes only the names of individuals plus a date to whom the item was referred, or are blank. As a result, an explicit link between an entry in these books and a file holding the item cannot be made.<br />\r\n<br />\r\nThere are only two volumes in this series spanning the period 11 November 1978 &ndash; 18 December 1979 and 27 November 1980 &ndash; 4 June 1981. This suggests at least one volume is missing. The existence of other volumes is unknown.<br />\r\n<br />\r\n&nbsp;"
+    ],
+    "how_to_use": null,
+    "identifier.PID.id": "B24439FF-F1AE-11E9-AE98-51E3FAAAA5BF",
+    "identifier.PROV_ACM.id": "VPRS 7137",
+    "jurisdictional_coverage": null,
+    "location": [
+      "North Melbourne"
+    ],
+    "recordkeeping_system": null,
+    "resp_agency_id": [
+      "5285"
+    ],
+    "resp_agency_title": [
+      "Department of Energy, Environment and Climate Action "
+    ],
+    "resp_agency_title_facet": [
+      "Department of Energy, Environment and Climate Action "
+    ],
+    "responsible_agents.date_ranges": [
+      "[2023 TO 3000]"
+    ],
+    "responsible_agents.end_dt": [
+      3000
+    ],
+    "responsible_agents.end_dt_qual": null,
+    "responsible_agents.resp_agency_id": [
+      5285
+    ],
+    "responsible_agents.start_dt": [
+      2023
+    ],
+    "responsible_agents.start_dt_qual": null,
+    "responsible_agents.title": [
+      "Department of Energy, Environment and Climate Action "
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "series_id": "7137",
+    "series_in_custody.date_range": [
+      "[1978 TO 1979]"
+    ],
+    "series_in_custody.end_dt": [
+      1979
+    ],
+    "series_in_custody.start_dt": [
+      1978
+    ],
+    "start_dt": "1978",
+    "start_dt_qual": "?",
+    "status": "Published",
+    "timestamp": 1796099948,
+    "title": "Registration Books of Ministers Correspondence"
+  },
+  {
     "_id": "B245C0A0-F1AE-11E9-AE98-D3CE15C5B08C",
     "_version_": 1868446357497315328,
     "category": "Series",
@@ -1992639,5 +1992739,105 @@
     "status": "Published",
     "timestamp": 1791785465,
     "title": "Pupil and Teacher School Attendance Rolls"
+  },
+  {
+    "_id": "4D5898FB-D42B-11F1-827D-6F992D1F3255",
+    "_version_": 1883391097419333632,
+    "category": "Series",
+    "citation": "VPRS 23040",
+    "citation_sort": "23040",
+    "contents.date_range": [
+      "[1891 TO 1994]"
+    ],
+    "contents.end_dt": [
+      1994
+    ],
+    "contents.start_dt": [
+      1891
+    ],
+    "creating_agents.creating_agency_id": [
+      511
+    ],
+    "creating_agents.date_ranges": [
+      "[1891 TO 1994]"
+    ],
+    "creating_agents.end_dt": [
+      1994
+    ],
+    "creating_agents.end_dt_qual": null,
+    "creating_agents.start_dt": [
+      1891
+    ],
+    "creating_agents.start_dt_qual": null,
+    "creating_agents.title": [
+      "Melbourne (Town 1842-1847; City 1847-ct)"
+    ],
+    "date_descriptor": null,
+    "date_range": [
+      "[1891 TO 1994]"
+    ],
+    "end_dt": "1994",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "function_content": [
+      "This series consists of a range of records that document aspects of operations of the Melbourne City Council Electrical Supply Department. Specific records relate to the operation of the Spencer Street power station including heritage assessments, the imposition of tariffs, documents relating to the histroy of the department, photographs and other records.&nbsp;<br />\r\n<br />\r\nThe records were collected by Mr Garry Audley, a former employee of the department who, after its sale to Citipower Limited in 1994, continued to work in the industry and eventually retired in 2016 as the General Manager of CitiPower and Powercor&rsquo;s Electricity Network. He donated the records to PROV during 2026.<br />\r\n<br />\r\nThe Electricy Department of teh Melbourne City Council was formed in 1891. It provided electricity within the boundaries of the municipal area and was one of 13 municipal electrical undertakings in Victoria. It was closed in 1994 as part of the privatisation of Victoria&#39;s electricty suppliers and was sold to Citipower Limited.&nbsp; &nbsp;&nbsp;"
+    ],
+    "how_to_use": [
+      "Scan the listing of items to order records of interest."
+    ],
+    "identifier.PID.id": "4D5898FB-D42B-11F1-827D-6F992D1F3255",
+    "identifier.PROV_ACM.id": "VPRS 23040",
+    "jurisdictional_coverage": null,
+    "location": [
+      "North Melbourne"
+    ],
+    "recordkeeping_system": [
+      "The records were arranged into an order established by PROV staff."
+    ],
+    "resp_agency_id": [
+      "511"
+    ],
+    "resp_agency_title": [
+      "Melbourne (Town 1842-1847; City 1847-ct)"
+    ],
+    "resp_agency_title_facet": [
+      "Melbourne (Town 1842-1847; City 1847-ct)"
+    ],
+    "responsible_agents.date_ranges": [
+      "[1891 TO 3000]"
+    ],
+    "responsible_agents.end_dt": [
+      3000
+    ],
+    "responsible_agents.end_dt_qual": null,
+    "responsible_agents.resp_agency_id": [
+      511
+    ],
+    "responsible_agents.start_dt": [
+      1891
+    ],
+    "responsible_agents.start_dt_qual": null,
+    "responsible_agents.title": [
+      "Melbourne (Town 1842-1847; City 1847-ct)"
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "series_id": "23040",
+    "series_in_custody.date_range": [
+      "[1891 TO 1994]"
+    ],
+    "series_in_custody.end_dt": [
+      1994
+    ],
+    "series_in_custody.start_dt": [
+      1891
+    ],
+    "start_dt": "1891",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796099633,
+    "title": "Miscellaneous Records, Electrical Supply Department"
   }
 ]

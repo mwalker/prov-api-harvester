@@ -451598,30 +451598,30 @@
   },
   {
     "_id": "5B2C0431-F1B0-11E9-AE98-8304BC16EF6B",
-    "_version_": 1816040186129154050,
+    "_version_": 1883391097430867969,
     "category": "Consignment",
     "citation": "VPRS 7047/P0001",
     "citation_sort": "0000VPRS 7047/P0001",
     "consignment_category": "AMS ACM",
     "consignment_id": "P0001",
     "contents.date_range": [
-      "[1753 TO 3000]"
+      "[1950 TO 1976]"
     ],
     "contents.end_dt": [
-      3000
+      1976
     ],
     "contents.end_dt_qual": null,
     "contents.start_dt": [
-      1753
+      1950
     ],
     "contents.start_dt_qual": null,
     "control_symbol_from": null,
     "control_symbol_to": null,
     "date_range": [
-      "[1753 TO 3000]"
+      "[1950 TO 1976]"
     ],
     "description": null,
-    "end_dt": "3000",
+    "end_dt": "1976",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Physical",
@@ -451631,7 +451631,7 @@
       "VPRS7047"
     ],
     "is_part_of_series.title": [
-      "Butts and Books of Gold Licenses"
+      "Butts of Licenses Issued Under the Gold Buyers Act [RECORDS DESTROYED]"
     ],
     "location": [
       "North Melbourne"
@@ -451640,7 +451640,7 @@
       "VPRS7047"
     ],
     "parents.titles": [
-      "Butts and Books of Gold Licenses"
+      "Butts of Licenses Issued Under the Gold Buyers Act [RECORDS DESTROYED]"
     ],
     "quantity": [
       1
@@ -451648,38 +451648,38 @@
     "rights_status": [
       "Open"
     ],
-    "start_dt": "1753",
+    "start_dt": "1950",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299322,
+    "timestamp": 1796100616,
     "title": "Consignment 7047/P0001"
   },
   {
     "_id": "5B2D3CB2-F1B0-11E9-AE98-D90A919859A1",
-    "_version_": 1816040186130202624,
+    "_version_": 1883391097431916544,
     "category": "Consignment",
     "citation": "VPRS 7047/P0002",
     "citation_sort": "0000VPRS 7047/P0002",
     "consignment_category": "AMS ACM",
     "consignment_id": "P0002",
     "contents.date_range": [
-      "[1753 TO 3000]"
+      "[1948 TO 1970]"
     ],
     "contents.end_dt": [
-      3000
+      1970
     ],
     "contents.end_dt_qual": null,
     "contents.start_dt": [
-      1753
+      1948
     ],
     "contents.start_dt_qual": null,
     "control_symbol_from": null,
     "control_symbol_to": null,
     "date_range": [
-      "[1753 TO 3000]"
+      "[1948 TO 1970]"
     ],
     "description": null,
-    "end_dt": "3000",
+    "end_dt": "1970",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Physical",
@@ -451689,7 +451689,7 @@
       "VPRS7047"
     ],
     "is_part_of_series.title": [
-      "Butts and Books of Gold Licenses"
+      "Butts of Licenses Issued Under the Gold Buyers Act [RECORDS DESTROYED]"
     ],
     "location": [
       "North Melbourne"
@@ -451698,7 +451698,7 @@
       "VPRS7047"
     ],
     "parents.titles": [
-      "Butts and Books of Gold Licenses"
+      "Butts of Licenses Issued Under the Gold Buyers Act [RECORDS DESTROYED]"
     ],
     "quantity": [
       1
@@ -451706,38 +451706,38 @@
     "rights_status": [
       "Open"
     ],
-    "start_dt": "1753",
+    "start_dt": "1948",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299322,
+    "timestamp": 1796100639,
     "title": "Consignment 7047/P0002"
   },
   {
     "_id": "5B2EEA63-F1B0-11E9-AE98-AD4D6FF2A769",
-    "_version_": 1816040186133348353,
+    "_version_": 1883391097432965120,
     "category": "Consignment",
     "citation": "VPRS 7047/P0003",
     "citation_sort": "0000VPRS 7047/P0003",
     "consignment_category": "AMS ACM",
     "consignment_id": "P0003",
     "contents.date_range": [
-      "[1753 TO 3000]"
+      "[1939 TO 1973]"
     ],
     "contents.end_dt": [
-      3000
+      1973
     ],
     "contents.end_dt_qual": null,
     "contents.start_dt": [
-      1753
+      1939
     ],
     "contents.start_dt_qual": null,
     "control_symbol_from": null,
     "control_symbol_to": null,
     "date_range": [
-      "[1753 TO 3000]"
+      "[1939 TO 1973]"
     ],
     "description": null,
-    "end_dt": "3000",
+    "end_dt": "1973",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Physical",
@@ -451747,7 +451747,7 @@
       "VPRS7047"
     ],
     "is_part_of_series.title": [
-      "Butts and Books of Gold Licenses"
+      "Butts of Licenses Issued Under the Gold Buyers Act [RECORDS DESTROYED]"
     ],
     "location": [
       "North Melbourne"
@@ -451756,7 +451756,7 @@
       "VPRS7047"
     ],
     "parents.titles": [
-      "Butts and Books of Gold Licenses"
+      "Butts of Licenses Issued Under the Gold Buyers Act [RECORDS DESTROYED]"
     ],
     "quantity": [
       1
@@ -451764,10 +451764,10 @@
     "rights_status": [
       "Open"
     ],
-    "start_dt": "1753",
+    "start_dt": "1939",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299323,
+    "timestamp": 1796100657,
     "title": "Consignment 7047/P0003"
   },
   {
@@ -459140,30 +459140,30 @@
   },
   {
     "_id": "5E4132F5-F1B0-11E9-AE98-6F5440C28D30",
-    "_version_": 1816040186308460545,
+    "_version_": 1883391097424576512,
     "category": "Consignment",
     "citation": "VPRS 7136/P0001",
     "citation_sort": "0000VPRS 7136/P0001",
     "consignment_category": "AMS ACM",
     "consignment_id": "P0001",
     "contents.date_range": [
-      "[1753 TO 3000]"
+      "1981"
     ],
     "contents.end_dt": [
-      3000
+      1981
     ],
     "contents.end_dt_qual": null,
     "contents.start_dt": [
-      1753
+      1981
     ],
     "contents.start_dt_qual": null,
     "control_symbol_from": null,
     "control_symbol_to": null,
     "date_range": [
-      "[1753 TO 3000]"
+      "1981"
     ],
     "description": null,
-    "end_dt": "3000",
+    "end_dt": "1981",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Physical",
@@ -459173,7 +459173,7 @@
       "VPRS7136"
     ],
     "is_part_of_series.title": [
-      "Miscellaneous Correspondence of the Minister's Office."
+      "Outward Correspondence, Minister of Minerals and Energy"
     ],
     "location": [
       "North Melbourne"
@@ -459182,7 +459182,7 @@
       "VPRS7136"
     ],
     "parents.titles": [
-      "Miscellaneous Correspondence of the Minister's Office."
+      "Outward Correspondence, Minister of Minerals and Energy"
     ],
     "quantity": [
       1
@@ -459190,10 +459190,10 @@
     "rights_status": [
       "Open"
     ],
-    "start_dt": "1753",
+    "start_dt": "1981",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299353,
+    "timestamp": 1796099824,
     "title": "Consignment 7136/P0001"
   },
   {
@@ -1588083,5 +1588083,63 @@
     "status": "Published",
     "timestamp": 1791785448,
     "title": "Consignment 22910/C1"
+  },
+  {
+    "_id": "4D7D10EC-D42B-11F1-827D-6144BF5BA852",
+    "_version_": 1883391097420382208,
+    "category": "Consignment",
+    "citation": "VPRS 23040/C1",
+    "citation_sort": "0000VPRS 23040/C1",
+    "consignment_category": "AMS",
+    "consignment_id": "C1",
+    "contents.date_range": [
+      "[1891 TO 1994]"
+    ],
+    "contents.end_dt": [
+      1994
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      1891
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[1891 TO 1994]"
+    ],
+    "description": null,
+    "end_dt": "1994",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "identifier.PID.id": "4D7D10EC-D42B-11F1-827D-6144BF5BA852",
+    "identifier.PROV_ACM.id": "VPRS 23040/C1",
+    "is_part_of_series.id": [
+      "VPRS23040"
+    ],
+    "is_part_of_series.title": [
+      "Miscellaneous Records, Electrical Supply Department"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS23040"
+    ],
+    "parents.titles": [
+      "Miscellaneous Records, Electrical Supply Department"
+    ],
+    "quantity": [
+      38
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "start_dt": "1891",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796099651,
+    "title": "Consignment 23040/C1"
   }
 ]
