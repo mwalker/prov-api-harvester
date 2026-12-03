@@ -1509733,7 +1509733,7 @@
   },
   {
     "_id": "81DF0BEF-F1AF-11E9-AE98-2510200599F6",
-    "_version_": 1816040175813263360,
+    "_version_": 1883481679920627712,
     "category": "Series",
     "citation": "VPRS 17537",
     "citation_sort": "17537",
@@ -1509771,7 +1509771,7 @@
     "entity": "Record",
     "format": null,
     "function_content": [
-      "This series comprises of Cabinet-in-Confidence records related to a specific Ministerial Portfolio created within a Department / Agency to assist:<br/><br/>- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br/><br/>- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br/><br/>Cabinet-in-Confidence related papers include:<br/><br/>- any original,  draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br/>- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br/><br/>Examples include:<br/>- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br/>- Ministerial briefing notes, memos or speaking notes,<br/>- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br/>- relevant legal opinions,<br/>- correspondence identifying Cabinet-in-Confidence information,<br/>- internal distribution lists for Cabinet-in-Confidence material,  and<br/>- Cabinet or Cabinet Committee memberships and meeting schedules.<br/><br/>For Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br/><br/>Note: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series)."
+      "This series comprises of Cabinet-in-Confidence records related to a specific Ministerial Portfolio created within a Department / Agency to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nThis portfolio was established in march 2013 as part of the Napthine Ministry following the resignation of Ted Baillieu from the Liberal Party leadership and the election of Denis Napthine as Liberal Party Leader and Premier (Victorian Government Gazette S89, 13/3/2013). It was abolished following the defeat of the Napthine government at the 2014 state election."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1509781,7 +1509781,7 @@
     "jurisdictional_coverage": null,
     "location": null,
     "recordkeeping_system": [
-      "The Departmental Cabinet-in-Confidence Records series of the Baillieu/Napthine Government have been arranged according to Ministerial Portfolios, with a separate series for each portfolio.  Some series contain digital records.    Departmental Cabinet-in-Confidence Records typically were managed within the Department's electronic and document records management system.  These systems varied from Department to Department."
+      "The Departmental Cabinet-in-Confidence Records series of the Baillieu/Napthine Government have been arranged according to Ministerial Portfolios, with a separate series for each portfolio. Some series contain digital records. Departmental Cabinet-in-Confidence Records typically were managed within the Department&#39;s electronic and document records management system. These systems varied from Department to Department."
     ],
     "resp_agency_id": [
       "2989"
@@ -1509817,7 +1509817,7 @@
     "start_dt": "2010",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614292251,
+    "timestamp": 1796184237,
     "title": "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Employment and Trade]"
   },
   {
@@ -1601044,7 +1601044,7 @@
   },
   {
     "_id": "988D523B-F1AF-11E9-AE98-DDC893C10F34",
-    "_version_": 1877596650410606592,
+    "_version_": 1883481681556406273,
     "category": "Series",
     "citation": "VPRS 18593",
     "citation_sort": "18593",
@@ -1601065,12 +1601065,12 @@
     "creating_agents.date_ranges": [
       "[2014 TO 2018]",
       "[2019 TO 2022]",
-      "[2023 TO 3000]"
+      "[2023 TO 2026]"
     ],
     "creating_agents.end_dt": [
       2018,
       2022,
-      3000
+      2026
     ],
     "creating_agents.end_dt_qual": null,
     "creating_agents.start_dt": [
@@ -1601086,14 +1601086,14 @@
     ],
     "date_descriptor": null,
     "date_range": [
-      "[2014 TO 3000]"
+      "[2014 TO 2026]"
     ],
-    "end_dt": "3000",
+    "end_dt": "2026",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Digital and physical",
     "function_content": [
-      "This series comprises Cabinet-in-Confidence records related to the Agriculture Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the&nbsp;Department of Economic Development, Jobs, Transport and Resources (VA 5034) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nThis portfolio was originally supported by the Department of&nbsp;Economic Development, Jobs, Transport and Resources (VA 5034) (Victoria Government Gazette No. S460, 24 December 2014), before that Department was replaced in 2019 by the Department of Jobs, Precincts and Regions (VA 5251) as part of machinery-of-government changes following the 2018 election.<br />\r\n<br />\r\nOn 5 December 2022, this portfolio moved from the Department of Jobs, Precincts and Regions to the newly created Department of Energy, Environment and Climate Action (VA 5285) as part of machinery-of-government changes that came into effect on 1 January 2023 (Victoria Government Gazette No. S26, 31 January 2023).&nbsp;"
+      "This series comprises Cabinet-in-Confidence records related to the Agriculture Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the&nbsp;Department of Economic Development, Jobs, Transport and Resources (VA 5034) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nThis portfolio was originally supported by the Department of&nbsp;Economic Development, Jobs, Transport and Resources (VA 5034) (Victoria Government Gazette No. S460, 24 December 2014), before that Department was replaced in 2019 by the Department of Jobs, Precincts and Regions (VA 5251) as part of machinery-of-government changes following the 2018 election.<br />\r\n<br />\r\nOn 5 December 2022, this portfolio moved from the Department of Jobs, Precincts and Regions to the newly created Department of Energy, Environment and Climate Action (VA 5285) as part of machinery-of-government changes that came into effect on 1 January 2023 (Victoria Government Gazette No. S26, 31 January 2023).&nbsp;<br />\r\n<br />\r\nThis portfolio ended with the change in government following the November 2026 state election (Victoria Government Gazette S 728, 30 November 2026)."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1601151,7 +1601151,7 @@
     "start_dt": "2014",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1790574727,
+    "timestamp": 1796187937,
     "title": "Departmental Cabinet-in-Confidence Working Records, Andrews/Allan/Carroll Government [Agriculture]"
   },
   {
@@ -1601467,7 +1601467,7 @@
   },
   {
     "_id": "98984EBF-F1AF-11E9-AE98-13EEF64C4A01",
-    "_version_": 1877596650406412288,
+    "_version_": 1883481679922724872,
     "category": "Series",
     "citation": "VPRS 18597",
     "citation_sort": "18597",
@@ -1601486,11 +1601486,11 @@
     ],
     "creating_agents.date_ranges": [
       "[2014 TO 2022]",
-      "[2023 TO 3000]"
+      "[2023 TO 2026]"
     ],
     "creating_agents.end_dt": [
       2022,
-      3000
+      2026
     ],
     "creating_agents.end_dt_qual": null,
     "creating_agents.start_dt": [
@@ -1601504,14 +1601504,14 @@
     ],
     "date_descriptor": null,
     "date_range": [
-      "[2014 TO 3000]"
+      "[2014 TO 2026]"
     ],
-    "end_dt": "3000",
+    "end_dt": "2026",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Digital",
     "function_content": [
-      "This series comprises Cabinet-in-Confidence records related to the Education Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Education and Training (VA 5035) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nOn 1 January 2023, the Department of Education and Training II was renamed the Department of Education III (VA 5283). The Education portfolio remained with the Department."
+      "This series comprises Cabinet-in-Confidence records related to the Education Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Education and Training (VA 5035) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nOn 1 January 2023, the Department of Education and Training II was renamed the Department of Education III (VA 5283). The Education portfolio remained with the Department.<br />\r\n<br />\r\nThis portfolio ended with the change in government following the November 2026 state election (Victoria Government Gazette S 728, 30 November 2026)."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1601567,7 +1601567,7 @@
     "start_dt": "2014",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1790574672,
+    "timestamp": 1796186799,
     "title": "Departmental Cabinet-in-Confidence Working Records, Andrews/Allan/Carroll Government [Education]"
   },
   {
@@ -1604196,7 +1604196,7 @@
   },
   {
     "_id": "98DB9969-F1AF-11E9-AE98-2FA37EDE0F8C",
-    "_version_": 1877596650422140929,
+    "_version_": 1883481681558503424,
     "category": "Series",
     "citation": "VPRS 18623",
     "citation_sort": "18623",
@@ -1604215,11 +1604215,11 @@
     ],
     "creating_agents.date_ranges": [
       "[2016 TO 2022]",
-      "[2023 TO 3000]"
+      "[2023 TO 2026]"
     ],
     "creating_agents.end_dt": [
       2022,
-      3000
+      2026
     ],
     "creating_agents.end_dt_qual": null,
     "creating_agents.start_dt": [
@@ -1604233,14 +1604233,14 @@
     ],
     "date_descriptor": null,
     "date_range": [
-      "[2016 TO 3000]"
+      "[2016 TO 2026]"
     ],
-    "end_dt": "3000",
+    "end_dt": "2026",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Digital and physical",
     "function_content": [
-      "This series comprises Cabinet-in-Confidence records related to the Water Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Environment, Land, Water and Planning (VA 5036) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nThis series covers the Water portfolio beginning May 2016. Water was previously part of a larger portfolio Environment, Climate Change and Water (VPRS 18622) until 23 May 2016 when a machinery-of-government change moved Water into its own portfolio (Victoria Government Gazette No S 160, 23 May 2016).<br />\r\n<br />\r\nOn 1 January 2023, DELWP was replaced by the Department of Energy, Environment and Climate Action (VA 5285), which took over responsibility for supporting this portfolio (Victoria Government Gazette No S 717, 19 December 2022)."
+      "This series comprises Cabinet-in-Confidence records related to the Water Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Environment, Land, Water and Planning (VA 5036) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nThis series covers the Water portfolio beginning May 2016. Water was previously part of a larger portfolio Environment, Climate Change and Water (VPRS 18622) until 23 May 2016 when a machinery-of-government change moved Water into its own portfolio (Victoria Government Gazette No S 160, 23 May 2016).<br />\r\n<br />\r\nOn 1 January 2023, DELWP was replaced by the Department of Energy, Environment and Climate Action (VA 5285), which took over responsibility for supporting this portfolio (Victoria Government Gazette No S 717, 19 December 2022).<br />\r\n<br />\r\nThis portfolio ended with the change in government following the November 2026 state election (Victoria Government Gazette S 728, 30 November 2026)."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1604298,7 +1604298,7 @@
     "start_dt": "2016",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1790574826,
+    "timestamp": 1796188026,
     "title": "Departmental Cabinet-in-Confidence Working Records, Andrews/Allan/Carroll Government [Water]"
   },
   {
@@ -1677490,7 +1677490,7 @@
   },
   {
     "_id": "C0D412B5-72F2-11EE-BADD-07A77F4D58F3",
-    "_version_": 1877596650411655168,
+    "_version_": 1883481681560600576,
     "category": "Series",
     "citation": "VPRS 19584",
     "citation_sort": "19584",
@@ -1677507,10 +1677507,10 @@
       5285
     ],
     "creating_agents.date_ranges": [
-      "[2023 TO 3000]"
+      "[2023 TO 2026]"
     ],
     "creating_agents.end_dt": [
-      3000
+      2026
     ],
     "creating_agents.end_dt_qual": null,
     "creating_agents.start_dt": [
@@ -1677522,14 +1677522,14 @@
     ],
     "date_descriptor": null,
     "date_range": [
-      "[2023 TO 3000]"
+      "[2023 TO 2026]"
     ],
-    "end_dt": "3000",
+    "end_dt": "2026",
     "end_dt_qual": null,
     "entity": "Record",
-    "format": null,
+    "format": "Digital",
     "function_content": [
-      "This series comprises Cabinet-in-Confidence records related to the Climate Action Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Energy, Environment and Climate Action (VA 5285) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions<br />\r\n- Ministerial briefing notes, memos or speaking notes<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions<br />\r\n- correspondence identifying Cabinet-in-Confidence information<br />\r\n- internal distribution lists for Cabinet-in-Confidence material&nbsp;<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records (i.e. this series).<br />\r\n<br />\r\nOn 5 December 2022, this portfolio was created as part of machinery-of-government changes that came into effect on 1 January 2023 (Victoria Government Gazette S 672, 5 December 2022). It partly replaced the portfolio Environment and Climate Action (VPRS 19150)."
+      "This series comprises Cabinet-in-Confidence records related to the Climate Action Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Energy, Environment and Climate Action (VA 5285) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions<br />\r\n- Ministerial briefing notes, memos or speaking notes<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions<br />\r\n- correspondence identifying Cabinet-in-Confidence information<br />\r\n- internal distribution lists for Cabinet-in-Confidence material&nbsp;<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records (i.e. this series).<br />\r\n<br />\r\nOn 5 December 2022, this portfolio was created as part of machinery-of-government changes that came into effect on 1 January 2023 (Victoria Government Gazette S 672, 5 December 2022). It partly replaced the portfolio Environment and Climate Action (VPRS 19150).<br />\r\n<br />\r\nThis portfolio ended with the change in government following the November 2026 state election (Victoria Government Gazette S 728, 30 November 2026)."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1677569,7 +1677569,9 @@
     "responsible_agents.title": [
       "Cabinet Office [known as Cabinet & Executive Branch 1991-1992; Cabinet Secretariat 1992 - 2015]"
     ],
-    "rights_status": null,
+    "rights_status": [
+      "Closed"
+    ],
     "series_id": "19584",
     "series_in_custody.date_range": [
       "[2023 TO 2025]"
@@ -1677583,12 +1677585,12 @@
     "start_dt": "2023",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1790574749,
+    "timestamp": 1796188083,
     "title": "Departmental Cabinet-in-Confidence Working Records, Andrews/Allan/Carroll Government [Climate Action]"
   },
   {
     "_id": "2A5B4D26-72F3-11EE-BADD-4F147BD519C3",
-    "_version_": 1877596650415849472,
+    "_version_": 1883481681561649164,
     "category": "Series",
     "citation": "VPRS 19585",
     "citation_sort": "19585",
@@ -1677605,10 +1677607,10 @@
       5285
     ],
     "creating_agents.date_ranges": [
-      "[2023 TO 3000]"
+      "[2023 TO 2026]"
     ],
     "creating_agents.end_dt": [
-      3000
+      2026
     ],
     "creating_agents.end_dt_qual": null,
     "creating_agents.start_dt": [
@@ -1677620,14 +1677622,14 @@
     ],
     "date_descriptor": null,
     "date_range": [
-      "[2023 TO 3000]"
+      "[2023 TO 2026]"
     ],
-    "end_dt": "3000",
+    "end_dt": "2026",
     "end_dt_qual": null,
     "entity": "Record",
-    "format": null,
+    "format": "Digital",
     "function_content": [
-      "This series comprises Cabinet-in-Confidence records related to the Energy and Resources Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Energy, Environment and Climate Action (VA 5285) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions<br />\r\n- Ministerial briefing notes, memos or speaking notes<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions<br />\r\n- correspondence identifying Cabinet-in-Confidence information<br />\r\n- internal distribution lists for Cabinet-in-Confidence material&nbsp;<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records (i.e. this series).<br />\r\n<br />\r\nOn 5 December 2022, this portfolio was created as part of machinery-of-government changes that came into effect on 1 January 2023 (Victoria Government Gazette S 672, 5 December 2022). It merged the Resources (VPRS 18595) and Energy (VPRS 19149) portfolios.<br />\r\n<br />\r\nThis is the second Energy and Resources portfolio from the Andrews/Allan government, the first lasting from 2014-2016 (VPRS 18618)."
+      "This series comprises Cabinet-in-Confidence records related to the Energy and Resources Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Energy, Environment and Climate Action (VA 5285) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions<br />\r\n- Ministerial briefing notes, memos or speaking notes<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions<br />\r\n- correspondence identifying Cabinet-in-Confidence information<br />\r\n- internal distribution lists for Cabinet-in-Confidence material&nbsp;<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records (i.e. this series).<br />\r\n<br />\r\nOn 5 December 2022, this portfolio was created as part of machinery-of-government changes that came into effect on 1 January 2023 (Victoria Government Gazette S 672, 5 December 2022). It merged the Resources (VPRS 18595) and Energy (VPRS 19149) portfolios.<br />\r\n<br />\r\nThis is the second Energy and Resources portfolio from the Andrews/Allan government, the first lasting from 2014-2016 (VPRS 18618).<br />\r\n<br />\r\nThis portfolio ended with the change in government following the November 2026 state election (Victoria Government Gazette S 728, 30 November 2026)."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1677667,7 +1677669,9 @@
     "responsible_agents.title": [
       "Cabinet Office [known as Cabinet & Executive Branch 1991-1992; Cabinet Secretariat 1992 - 2015]"
     ],
-    "rights_status": null,
+    "rights_status": [
+      "Closed"
+    ],
     "series_id": "19585",
     "series_in_custody.date_range": [
       "[2023 TO 2025]"
@@ -1677681,12 +1677685,12 @@
     "start_dt": "2023",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1790574769,
+    "timestamp": 1796188107,
     "title": "Departmental Cabinet-in-Confidence Working Records, Andrews/Allan/Carroll Government [Energy and Resources II]"
   },
   {
     "_id": "771B6F07-72F3-11EE-BADD-518BDB4F3E06",
-    "_version_": 1877596650417946624,
+    "_version_": 1883481681563746304,
     "category": "Series",
     "citation": "VPRS 19586",
     "citation_sort": "19586",
@@ -1677703,10 +1677707,10 @@
       5285
     ],
     "creating_agents.date_ranges": [
-      "[2023 TO 3000]"
+      "[2023 TO 2026]"
     ],
     "creating_agents.end_dt": [
-      3000
+      2026
     ],
     "creating_agents.end_dt_qual": null,
     "creating_agents.start_dt": [
@@ -1677718,14 +1677722,14 @@
     ],
     "date_descriptor": null,
     "date_range": [
-      "[2023 TO 3000]"
+      "[2023 TO 2026]"
     ],
-    "end_dt": "3000",
+    "end_dt": "2026",
     "end_dt_qual": null,
     "entity": "Record",
-    "format": null,
+    "format": "Digital",
     "function_content": [
-      "This series comprises Cabinet-in-Confidence records related to the Environment Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Energy, Environment and Climate Action (VA 5285) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions<br />\r\n- Ministerial briefing notes, memos or speaking notes<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions<br />\r\n- correspondence identifying Cabinet-in-Confidence information<br />\r\n- internal distribution lists for Cabinet-in-Confidence material&nbsp;<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records (i.e. this series).<br />\r\n<br />\r\nOn 5 December 2022, this portfolio was created as part of machinery-of-government changes that came into effect on 1 January 2023 (Victoria Government Gazette S 672, 5 December 2022). It partly replaced the Environment and Climate Action portfolio (VPRS 19150)."
+      "This series comprises Cabinet-in-Confidence records related to the Environment Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Energy, Environment and Climate Action (VA 5285) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions<br />\r\n- Ministerial briefing notes, memos or speaking notes<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions<br />\r\n- correspondence identifying Cabinet-in-Confidence information<br />\r\n- internal distribution lists for Cabinet-in-Confidence material&nbsp;<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records (i.e. this series).<br />\r\n<br />\r\nOn 5 December 2022, this portfolio was created as part of machinery-of-government changes that came into effect on 1 January 2023 (Victoria Government Gazette S 672, 5 December 2022). It partly replaced the Environment and Climate Action portfolio (VPRS 19150).<br />\r\n<br />\r\nThis portfolio ended with the change in government following the November 2026 state election (Victoria Government Gazette S 728, 30 November 2026)."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1677765,7 +1677769,9 @@
     "responsible_agents.title": [
       "Cabinet Office [known as Cabinet & Executive Branch 1991-1992; Cabinet Secretariat 1992 - 2015]"
     ],
-    "rights_status": null,
+    "rights_status": [
+      "Closed"
+    ],
     "series_id": "19586",
     "series_in_custody.date_range": [
       "[2023 TO 2025]"
@@ -1677779,18 +1677785,24 @@
     "start_dt": "2023",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1790574770,
+    "timestamp": 1796188129,
     "title": "Departmental Cabinet-in-Confidence Working Records, Andrews/Allan/Carroll Government [Environment]"
   },
   {
     "_id": "C3D9E338-72F3-11EE-BADD-978E81DE02B0",
-    "_version_": 1877596650418995200,
+    "_version_": 1883481681564794880,
     "category": "Series",
     "citation": "VPRS 19587",
     "citation_sort": "19587",
-    "contents.date_range": null,
-    "contents.end_dt": null,
-    "contents.start_dt": null,
+    "contents.date_range": [
+      "[2023 TO 2025]"
+    ],
+    "contents.end_dt": [
+      2025
+    ],
+    "contents.start_dt": [
+      2023
+    ],
     "creating_agents.creating_agency_id": null,
     "creating_agents.date_ranges": null,
     "creating_agents.end_dt": null,
@@ -1677800,14 +1677812,14 @@
     "creating_agents.title": null,
     "date_descriptor": null,
     "date_range": [
-      "[2023 TO 3000]"
+      "[2023 TO 2026]"
     ],
-    "end_dt": "3000",
+    "end_dt": "2026",
     "end_dt_qual": null,
     "entity": "Record",
-    "format": null,
+    "format": "Digital",
     "function_content": [
-      "This series comprises Cabinet-in-Confidence records related to the State Electricity Commission Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Energy, Environment and Climate Action (VA 5285) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions<br />\r\n- Ministerial briefing notes, memos or speaking notes<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions<br />\r\n- correspondence identifying Cabinet-in-Confidence information<br />\r\n- internal distribution lists for Cabinet-in-Confidence material&nbsp;<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records (i.e. this series).<br />\r\n<br />\r\nThis portfolio was created in December 2022 as part of machinery-of-government changes following the Victorian election that came into effect on 1 January 2023 (Victoria Government Gazette S 672, 5 December 2022).&nbsp;"
+      "This series comprises Cabinet-in-Confidence records related to the State Electricity Commission Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Energy, Environment and Climate Action (VA 5285) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions<br />\r\n- Ministerial briefing notes, memos or speaking notes<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions<br />\r\n- correspondence identifying Cabinet-in-Confidence information<br />\r\n- internal distribution lists for Cabinet-in-Confidence material&nbsp;<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records (i.e. this series).<br />\r\n<br />\r\nThis portfolio was created in December 2022 as part of machinery-of-government changes following the Victorian election that came into effect on 1 January 2023 (Victoria Government Gazette S 672, 5 December 2022).&nbsp;<br />\r\n<br />\r\nThis portfolio ended with the change in government following the November 2026 state election (Victoria Government Gazette S 728, 30 November 2026)."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1677832,11 +1677844,11 @@
     ],
     "responsible_agents.date_ranges": [
       "[2023 TO 3000]",
-      "[2023 TO 3000]"
+      "[2023 TO 2026]"
     ],
     "responsible_agents.end_dt": [
       3000,
-      3000
+      2026
     ],
     "responsible_agents.end_dt_qual": null,
     "responsible_agents.resp_agency_id": [
@@ -1677852,15 +1677864,23 @@
       "Cabinet Office [known as Cabinet & Executive Branch 1991-1992; Cabinet Secretariat 1992 - 2015]",
       "Department of Energy, Environment and Climate Action "
     ],
-    "rights_status": null,
+    "rights_status": [
+      "Closed"
+    ],
     "series_id": "19587",
-    "series_in_custody.date_range": null,
-    "series_in_custody.end_dt": null,
-    "series_in_custody.start_dt": null,
+    "series_in_custody.date_range": [
+      "[2023 TO 2025]"
+    ],
+    "series_in_custody.end_dt": [
+      2025
+    ],
+    "series_in_custody.start_dt": [
+      2023
+    ],
     "start_dt": "2023",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1790574809,
+    "timestamp": 1796188173,
     "title": "Departmental Cabinet-in-Confidence Working Records, Andrews/Allan/Carroll Government [State Electricity Commission]"
   },
   {
@@ -1678272,15 +1678292,15 @@
   },
   {
     "_id": "ED7A2833-73B3-11EE-BADD-CF72AC137ACC",
-    "_version_": 1877596650408509440,
+    "_version_": 1883481679925870592,
     "category": "Series",
     "citation": "VPRS 19592",
     "citation_sort": "19592",
     "contents.date_range": [
-      "[2023 TO 2025]"
+      "[2023 TO 2026]"
     ],
     "contents.end_dt": [
-      2025
+      2026
     ],
     "contents.start_dt": [
       2023
@@ -1678291,14 +1678311,14 @@
       5255
     ],
     "creating_agents.date_ranges": [
-      "[2023 TO 3000]",
-      "[2023 TO 3000]",
-      "[2023 TO 3000]"
+      "[2023 TO 2026]",
+      "[2023 TO 2026]",
+      "[2023 TO 2026]"
     ],
     "creating_agents.end_dt": [
-      3000,
-      3000,
-      3000
+      2026,
+      2026,
+      2026
     ],
     "creating_agents.end_dt_qual": null,
     "creating_agents.start_dt": [
@@ -1678314,14 +1678334,14 @@
     ],
     "date_descriptor": null,
     "date_range": [
-      "[2023 TO 3000]"
+      "[2023 TO 2026]"
     ],
-    "end_dt": "3000",
+    "end_dt": "2026",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Digital",
     "function_content": [
-      "This series comprises Cabinet-in-Confidence records related to the Children Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Families, Fairness and Housing (VA 5256) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nThis portfolio was created in October 2023 by new Premier Jacinta Allan (Victoria Government Gazette S520, 2 October 2023). The portfolios of Child Protection and Family Services (VPRS 18670) and Early Childhood and Pre-Prep (VPRS 18695) were abolished at this time.<br />\r\n<br />\r\nThe Department of Education III (VA 5283) also contributed records to this portfolio, as did the Department of Health IV (VA 5255)."
+      "This series comprises Cabinet-in-Confidence records related to the Children Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Families, Fairness and Housing (VA 5256) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nThis portfolio was created in October 2023 by new Premier Jacinta Allan (Victoria Government Gazette S520, 2 October 2023). The portfolios of Child Protection and Family Services (VPRS 18670) and Early Childhood and Pre-Prep (VPRS 18695) were abolished at this time.<br />\r\n<br />\r\nThe Department of Education III (VA 5283) also contributed records to this portfolio, as did the Department of Health IV (VA 5255).<br />\r\n<br />\r\nThis portfolio ended with the change in government following the November 2026 state election (Victoria Government Gazette S 728, 30 November 2026)."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1678366,10 +1678386,10 @@
     ],
     "series_id": "19592",
     "series_in_custody.date_range": [
-      "[2023 TO 2025]"
+      "[2023 TO 2026]"
     ],
     "series_in_custody.end_dt": [
-      2025
+      2026
     ],
     "series_in_custody.start_dt": [
       2023
@@ -1678377,7 +1678397,7 @@
     "start_dt": "2023",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1790574703,
+    "timestamp": 1796186848,
     "title": "Departmental Cabinet-in-Confidence Working Records, Andrews/Allan/Carroll Government [Children]"
   },
   {
