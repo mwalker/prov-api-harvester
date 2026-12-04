@@ -1058218,7 +1058218,7 @@
   },
   {
     "_id": "2053E2F7-F1AF-11E9-AE98-E9BAC412F7AE",
-    "_version_": 1862557573328142336,
+    "_version_": 1883572276698284032,
     "category": "Series",
     "citation": "VPRS 12711",
     "citation_sort": "12711",
@@ -1058246,7 +1058246,7 @@
     ],
     "creating_agents.start_dt_qual": null,
     "creating_agents.title": [
-      "Bulla (Road District 1862-1866; Shire 1866-1994)"
+      "Bulla (Road District 1862 - 1866; Shire 1866 - 1994)"
     ],
     "date_descriptor": null,
     "date_range": [
@@ -1058255,20 +1058255,24 @@
     "end_dt": "1994",
     "end_dt_qual": null,
     "entity": "Record",
-    "format": null,
+    "format": "Physical",
     "function_content": [
-      "Minutes of council meetings were created in accordance with section 145 of the Municipal Institutions Act 1863 (27 Vic., No.184) and with subsequent legislation relating to local government including the Local Government Act 1958 (No.6299). Many local government bodies in existence prior to 1863 maintained records of their meetings in the form of minutes.<br />\r\n<br />\r\nThese acts have required that for each meeting of council, minutes of all proceedings are recorded together with the names of all councillors present and all who vote for and against motions. The master set of minutes is also required to be signed by the mayor or chairman of the meeting once the minutes have been confirmed at the following council meeting. The minutes relate to the wide range of activities for which the council is responsible, including building, community services, collection of rates, property valuation and town planning.<br />\r\n<br />\r\nThe committee system is employed by most Victorian councils. The Local Government Act 1903 (No.1893) removed the requirement that separate committee minutes be kept and introduced the requirement that committees&#39; reports to council be included in the council minutes. In some cases, the minutes of committees are recorded in the council minute books, either in lieu of or in addition to committee reports. Where committee minutes were maintained in separate volumes they constitute a separate series from the council minutes."
+      "This series contains minutes of council meetings of the former Bulla District Road Board (VA 2396). Minutes of council meetings were created in accordance with section 145 of the <em>Municipal Institutions Act 1863</em> (27 Vic., No.184) and with subsequent legislation relating to local government including the <em>Local Government Act 1958 </em>(No.6299). Many local government bodies in existence prior to 1863 maintained records of their meetings in the form of minutes.<br />\r\n<br />\r\nThese Acts have required that for each meeting of council, minutes of all proceedings are recorded together with the names of all councillors present and all who vote for and against motions. The master set of minutes is also required to be signed by the mayor or chairman of the meeting once the minutes have been confirmed at the following council meeting. The minutes relate to the wide range of activities for which the council is responsible, including building, community services, collection of rates, property valuation and town planning.<br />\r\n<br />\r\nThe committee system is employed by most Victorian councils. <em>The Local Government Act 1903</em> (No.1893) removed the requirement that separate committee minutes be kept and introduced the requirement that committees&#39; reports to council be included in the council minutes. In some cases, the minutes of committees are recorded in the council minute books, either in lieu of or in addition to committee reports. Where committee minutes were maintained in separate volumes they constitute a separate series from the council minutes."
     ],
     "how_to_use": [
-      "Minutes of meetings are arranged in chronological order by date of meeting. Consult the Records Description List to determine which unit contains the minutes for the period in which you are interested. Indexes were occasionally created for minutes. These are found either in the volumes that they index or in a separate volume."
+      "Browse the list of records to determine which volume contains the minutes for the relevant period. Indexes were occasionally created for minutes. These are found either in the volumes that they index or in a separate volume."
     ],
     "identifier.PID.id": "2053E2F7-F1AF-11E9-AE98-E9BAC412F7AE",
     "identifier.PROV_ACM.id": "VPRS 12711",
     "jurisdictional_coverage": [
       "Victoria"
     ],
-    "location": null,
-    "recordkeeping_system": null,
+    "location": [
+      "North Melbourne"
+    ],
+    "recordkeeping_system": [
+      "Minutes of meetings are arranged in chronological order by date of meeting."
+    ],
     "resp_agency_id": [
       "3695"
     ],
@@ -1058295,7 +1058299,9 @@
     "responsible_agents.title": [
       "Hume (City 1994-ct)"
     ],
-    "rights_status": null,
+    "rights_status": [
+      "Open"
+    ],
     "series_id": "12711",
     "series_in_custody.date_range": [
       "[1863 TO 1994]"
@@ -1058309,8 +1058315,8 @@
     "start_dt": "1862",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1776242909,
-    "title": "Council Minutes, (Records Not Transferred)"
+    "timestamp": 1796259992,
+    "title": "Council Minutes"
   },
   {
     "_id": "20554288-F1AF-11E9-AE98-0787FD76FE12",
@@ -1705055,7 +1705061,7 @@
   },
   {
     "_id": "805D1061-D6A3-11EE-BADD-5397F342DCF3",
-    "_version_": 1828489321091432448,
+    "_version_": 1883572276688846849,
     "category": "Series",
     "citation": "VPRS 19860",
     "citation_sort": "19860",
@@ -1705152,7 +1705158,7 @@
     "start_dt": "1976",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1743731448,
+    "timestamp": 1796259375,
     "title": "School Council Papers"
   },
   {
@@ -1958384,6 +1958390,210 @@
     "status": "Published",
     "timestamp": 1786587376,
     "title": "Index to Council Meeting Minutes"
+  },
+  {
+    "_id": "15141396-388C-11F1-8856-49ABB43F0924",
+    "_version_": 1883572276700381184,
+    "category": "Series",
+    "citation": "VPRS 22517",
+    "citation_sort": "22517",
+    "contents.date_range": [
+      "[1871 TO 1915]"
+    ],
+    "contents.end_dt": [
+      1915
+    ],
+    "contents.start_dt": [
+      1871
+    ],
+    "creating_agents.creating_agency_id": [
+      3025
+    ],
+    "creating_agents.date_ranges": [
+      "[1871 TO 1915]"
+    ],
+    "creating_agents.end_dt": [
+      1915
+    ],
+    "creating_agents.end_dt_qual": null,
+    "creating_agents.start_dt": [
+      1871
+    ],
+    "creating_agents.start_dt_qual": null,
+    "creating_agents.title": [
+      "Merriang (Shire 1871 - 1915)"
+    ],
+    "date_descriptor": null,
+    "date_range": [
+      "[1871 TO 1915]"
+    ],
+    "end_dt": "1915",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "function_content": [
+      "This series contains minutes of council meetings of the former Bulla District Road Board (VA 2396). Minutes of council meetings were created in accordance with section 145 of the <em>Municipal Institutions Act 1863</em> (27 Vic., No.184) and with subsequent legislation relating to local government including the <em>Local Government Act 1958 </em>(No.6299). Many local government bodies in existence prior to 1863 maintained records of their meetings in the form of minutes.<br />\r\n<br />\r\nThese Acts have required that for each meeting of council, minutes of all proceedings are recorded together with the names of all councillors present and all who vote for and against motions. The master set of minutes is also required to be signed by the mayor or chairman of the meeting once the minutes have been confirmed at the following council meeting. The minutes relate to the wide range of activities for which the council is responsible, including building, community services, collection of rates, property valuation and town planning.<br />\r\n<br />\r\nThe committee system is employed by most Victorian councils. <em>The Local Government Act 1903</em> (No.1893) removed the requirement that separate committee minutes be kept and introduced the requirement that committees&#39; reports to council be included in the council minutes. In some cases, the minutes of committees are recorded in the council minute books, either in lieu of or in addition to committee reports. Where committee minutes were maintained in separate volumes they constitute a separate series from the council minutes."
+    ],
+    "how_to_use": [
+      "Browse the list of records to determine which volume contains the minutes for the relevant period. Indexes were occasionally created for minutes. These are found either in the volumes that they index or in a separate volume."
+    ],
+    "identifier.PID.id": "15141396-388C-11F1-8856-49ABB43F0924",
+    "identifier.PROV_ACM.id": "VPRS 22517",
+    "jurisdictional_coverage": [
+      "Victoria"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "recordkeeping_system": [
+      "Minutes of meetings are arranged in chronological order by date of meeting."
+    ],
+    "resp_agency_id": [
+      "3695"
+    ],
+    "resp_agency_title": [
+      "Hume (City 1994-ct)"
+    ],
+    "resp_agency_title_facet": [
+      "Hume (City 1994-ct)"
+    ],
+    "responsible_agents.date_ranges": [
+      "[1994 TO 3000]"
+    ],
+    "responsible_agents.end_dt": [
+      3000
+    ],
+    "responsible_agents.end_dt_qual": null,
+    "responsible_agents.resp_agency_id": [
+      3695
+    ],
+    "responsible_agents.start_dt": [
+      1994
+    ],
+    "responsible_agents.start_dt_qual": null,
+    "responsible_agents.title": [
+      "Hume (City 1994-ct)"
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "series_id": "22517",
+    "series_in_custody.date_range": [
+      "[1871 TO 1915]"
+    ],
+    "series_in_custody.end_dt": [
+      1915
+    ],
+    "series_in_custody.start_dt": [
+      1871
+    ],
+    "start_dt": "1871",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796263962,
+    "title": "Council Minutes"
+  },
+  {
+    "_id": "2F54F677-388C-11F1-8856-6F4383EE3AB4",
+    "_version_": 1883572276701429761,
+    "category": "Series",
+    "citation": "VPRS 22518",
+    "citation_sort": "22518",
+    "contents.date_range": [
+      "[1863 TO 1871]"
+    ],
+    "contents.end_dt": [
+      1871
+    ],
+    "contents.start_dt": [
+      1863
+    ],
+    "creating_agents.creating_agency_id": [
+      3026
+    ],
+    "creating_agents.date_ranges": [
+      "[1863 TO 1871]"
+    ],
+    "creating_agents.end_dt": [
+      1871
+    ],
+    "creating_agents.end_dt_qual": null,
+    "creating_agents.start_dt": [
+      1863
+    ],
+    "creating_agents.start_dt_qual": null,
+    "creating_agents.title": [
+      "Donnybrook and Wallan Wallan (Road District 1863-1871)"
+    ],
+    "date_descriptor": null,
+    "date_range": [
+      "[1863 TO 1871]"
+    ],
+    "end_dt": "1871",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "function_content": [
+      "This series contains minutes of council meetings of the former Bulla District Road Board (VA 2396). Minutes of council meetings were created in accordance with section 145 of the <em>Municipal Institutions Act 1863</em> (27 Vic., No.184) and with subsequent legislation relating to local government including the <em>Local Government Act 1958 </em>(No.6299). Many local government bodies in existence prior to 1863 maintained records of their meetings in the form of minutes.<br />\r\n<br />\r\nThese Acts have required that for each meeting of council, minutes of all proceedings are recorded together with the names of all councillors present and all who vote for and against motions. The master set of minutes is also required to be signed by the mayor or chairman of the meeting once the minutes have been confirmed at the following council meeting. The minutes relate to the wide range of activities for which the council is responsible, including building, community services, collection of rates, property valuation and town planning.<br />\r\n<br />\r\nThe committee system is employed by most Victorian councils. <em>The Local Government Act 1903</em> (No.1893) removed the requirement that separate committee minutes be kept and introduced the requirement that committees&#39; reports to council be included in the council minutes. In some cases, the minutes of committees are recorded in the council minute books, either in lieu of or in addition to committee reports. Where committee minutes were maintained in separate volumes they constitute a separate series from the council minutes."
+    ],
+    "how_to_use": [
+      "Browse the list of records to determine which volume contains the minutes for the relevant period. Indexes were occasionally created for minutes. These are found either in the volumes that they index or in a separate volume."
+    ],
+    "identifier.PID.id": "2F54F677-388C-11F1-8856-6F4383EE3AB4",
+    "identifier.PROV_ACM.id": "VPRS 22518",
+    "jurisdictional_coverage": [
+      "Victoria"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "recordkeeping_system": [
+      "Minutes of meetings are arranged in chronological order by date of meeting."
+    ],
+    "resp_agency_id": [
+      "3695"
+    ],
+    "resp_agency_title": [
+      "Hume (City 1994-ct)"
+    ],
+    "resp_agency_title_facet": [
+      "Hume (City 1994-ct)"
+    ],
+    "responsible_agents.date_ranges": [
+      "[1994 TO 3000]"
+    ],
+    "responsible_agents.end_dt": [
+      3000
+    ],
+    "responsible_agents.end_dt_qual": null,
+    "responsible_agents.resp_agency_id": [
+      3695
+    ],
+    "responsible_agents.start_dt": [
+      1994
+    ],
+    "responsible_agents.start_dt_qual": null,
+    "responsible_agents.title": [
+      "Hume (City 1994-ct)"
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "series_id": "22518",
+    "series_in_custody.date_range": [
+      "[1863 TO 1871]"
+    ],
+    "series_in_custody.end_dt": [
+      1871
+    ],
+    "series_in_custody.start_dt": [
+      1863
+    ],
+    "start_dt": "1863",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796264052,
+    "title": "Council Minutes"
   },
   {
     "_id": "F154366D-3D28-11F1-8856-7D2813058649",

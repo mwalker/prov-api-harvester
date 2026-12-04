@@ -25001,13 +25001,13 @@
   },
   {
     "_id": "7DA64873-F3AA-11E9-AE98-0F9EF4FBFB13",
-    "_version_": 1839092940034539520,
+    "_version_": 1883572277038022656,
     "category": "Agency",
     "citation": "VA 2396",
     "date_range": [
       "[1862 TO 1994]"
     ],
-    "description": null,
+    "description": "Bulla was declared a Road District on 16 September 1862 under the <em>Act for making and improving Roads in the Colony of Victoria</em> (Victoria Government Gazette No. 111, 16 September 1862). Bulla was then proclaimed a Shire on 9 March 1866 (Victoria Government Gazette No. 30, 9 March 1866).<br />\r\n<br />\r\nThis council was abolished 15 December 1994 as part of a statewide program of local government reform enacted between 1993 and 1995. The reform process reduced the number of councils from 210 to 78. The abolished Shire of Bulla&nbsp;along with parts of the City of Broadmeadows (VA 2395) north of the Western Ring Road and parts of the Cities of Keilor (VA 987) and Whittlesea (VA 2534), was merged into the newly created City of Hume (VA 3695), which&nbsp;were appointed as the successors-in-law of the Shire of Bulla and assumed its rights, assets and liabilities.",
     "end_dt": "1994",
     "end_dt_qual": null,
     "entity": "Agent",
@@ -25026,12 +25026,12 @@
     "name.official_title.end_dt_qual": null,
     "name.official_title.start_dt": "1862",
     "name.official_title.start_dt_qual": null,
-    "name.official_title.title": "Bulla (Road District 1862-1866; Shire 1866-1994)",
+    "name.official_title.title": "Bulla (Road District 1862 - 1866; Shire 1866 - 1994)",
     "start_dt": "1862",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1753857666,
-    "title": "Bulla (Road District 1862-1866; Shire 1866-1994)"
+    "timestamp": 1796267117,
+    "title": "Bulla (Road District 1862 - 1866; Shire 1866 - 1994)"
   },
   {
     "_id": "7DA7F625-F3AA-11E9-AE98-FF05600889C1",
@@ -38567,13 +38567,13 @@
   },
   {
     "_id": "D31158CA-F3AA-11E9-AE98-4F8FBD6D77E5",
-    "_version_": 1839092943671001088,
+    "_version_": 1883572276702478336,
     "category": "Agency",
     "citation": "VA 3025",
     "date_range": [
       "[1871 TO 1915]"
     ],
-    "description": "On 3 November 1871 the Donnybrook and Wallan Wallan Road District (VA 3026) was renamed and proclaimed as the Shire of Merriang. The Shire's boundaries were redefined on 31 May 1897.<br/><br/>On 15 October 1915 Merriang Shire was united with VA 2395 Broadmeadows Shire.  Prior to the union Merriang consisted of three ridings: Beveridge, Donnybrook and Wallan Wallan Ridings. Merriang Shire became Merriang Riding and then Wallan Riding of Broadmeadows Shire.  Part of this riding was severed and annexed to VA 2499 Romsey Shire on 31 May 1916.<br/><br/>Location of Records<br/><br/>See list below.<br/><br/>SOURCES:<br/><br/>1\tVictorian Government Gazette, 1871, page 1914<br/>2\tVictorian Government Gazette, 1897, page 2097<br/>3\tVictorian Government Gazette, 1915, page 3344<br/>4\tVictorian Government Gazette, 1916, page 4361<br/>5\tVictorian Government Gazette, 1916, page 2067<br/><br/>Victorian Municipal Directory, Arnall & Jackson Pty Ltd, 1988, Melbourne<br/><br/>Victorian Municipal Directory, Arnall & Jackson Pty Ltd, 1916, Melbourne<br/><br/>Summary Guide to the Public Record of Victoria<br/><br/>VPRS 7959, Rate Books<br/><br/>VPRS 7963, Rate Books",
+    "description": "On 3 November 1871 the Donnybrook and Wallan Wallan Road District (VA 3026) was renamed and proclaimed as the Shire of Merriang. The Shire&#39;s boundaries were redefined on 31 May 1897.<br />\r\n<br />\r\nOn 15 October 1915 Merriang Shire was united with VA 2395 Broadmeadows Shire. Prior to the union Merriang consisted of three ridings: Beveridge, Donnybrook and Wallan Wallan Ridings. Merriang Shire became Merriang Riding and then Wallan Riding of Broadmeadows Shire. Part of this riding was severed and annexed to VA 2499 Romsey Shire on 31 May 1916.",
     "end_dt": "1915",
     "end_dt_qual": null,
     "entity": "Agent",
@@ -38596,18 +38596,18 @@
     "start_dt": "1871",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1753858097,
+    "timestamp": 1796264164,
     "title": "Merriang (Shire 1871 - 1915)"
   },
   {
     "_id": "D313067B-F3AA-11E9-AE98-151920B424C3",
-    "_version_": 1839092943672049664,
+    "_version_": 1883572276703526912,
     "category": "Agency",
     "citation": "VA 3026",
     "date_range": [
       "[1863 TO 1871]"
     ],
-    "description": null,
+    "description": "Donnybrook and Wallan Wallan (VA 3026) was declared a Road District on 19 August 1863 under the <em>Act for making and improving Roads in the Colony of Victoria</em> (Victoria Government Gazette No. 84, 19 August 1863).<br />\r\n<br />\r\nOn 3 November 1871, the&nbsp;Donnybrook and Wallan Wallan Road District was renamed, reconstituted and proclaimed as the Shire of Merriang (VA 3025) (Victoria Government Gazette No. 70, 3 November 1871).",
     "end_dt": "1871",
     "end_dt_qual": null,
     "entity": "Agent",
@@ -38630,7 +38630,7 @@
     "start_dt": "1863",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1753858098,
+    "timestamp": 1796264192,
     "title": "Donnybrook and Wallan Wallan (Road District 1863-1871)"
   },
   {
@@ -61217,7 +61217,7 @@
   },
   {
     "_id": "284617BB-F3AB-11E9-AE98-D18B8011F0AF",
-    "_version_": 1876509487619112969,
+    "_version_": 1883572276704575488,
     "category": "Agency",
     "citation": "VA 3695",
     "date_range": [
@@ -61246,7 +61246,7 @@
     "start_dt": "1994",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1789545440,
+    "timestamp": 1796264222,
     "title": "Hume (City 1994-ct)"
   },
   {

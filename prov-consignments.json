@@ -944048,6 +944048,64 @@
     "title": "Consignment 12706/P0001"
   },
   {
+    "_id": "2A23D2C8-3891-11F1-8856-1B41916D71B3",
+    "_version_": 1883572276696186880,
+    "category": "Consignment",
+    "citation": "VPRS 12711/C1",
+    "citation_sort": "0000VPRS 12711/C1",
+    "consignment_category": "AMS",
+    "consignment_id": "C1",
+    "contents.date_range": [
+      "[1863 TO 1994]"
+    ],
+    "contents.end_dt": [
+      1994
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      1863
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": "001",
+    "control_symbol_to": "278",
+    "date_range": [
+      "[1863 TO 1994]"
+    ],
+    "description": null,
+    "end_dt": "1994",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "identifier.PID.id": "2A23D2C8-3891-11F1-8856-1B41916D71B3",
+    "identifier.PROV_ACM.id": "VPRS 12711/C1",
+    "is_part_of_series.id": [
+      "VPRS12711"
+    ],
+    "is_part_of_series.title": [
+      "Council Minutes"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS12711"
+    ],
+    "parents.titles": [
+      "Council Minutes"
+    ],
+    "quantity": [
+      278
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "start_dt": "1863",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796259680,
+    "title": "Consignment 12711/C1"
+  },
+  {
     "_id": "21D7639F-F1B1-11E9-AE98-3D5FC36C3B2E",
     "_version_": 1816040204605063169,
     "category": "Consignment",
@@ -1568438,6 +1568496,122 @@
     "status": "Published",
     "timestamp": 1786587085,
     "title": "Consignment 22514/C1"
+  },
+  {
+    "_id": "3506282B-389E-11F1-8856-F33F2AC48496",
+    "_version_": 1883572276699332608,
+    "category": "Consignment",
+    "citation": "VPRS 22517/C1",
+    "citation_sort": "0000VPRS 22517/C1",
+    "consignment_category": "AMS",
+    "consignment_id": "C1",
+    "contents.date_range": [
+      "[1871 TO 1915]"
+    ],
+    "contents.end_dt": [
+      1915
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      1871
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": "001",
+    "control_symbol_to": "006",
+    "date_range": [
+      "[1871 TO 1915]"
+    ],
+    "description": null,
+    "end_dt": "1915",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "identifier.PID.id": "3506282B-389E-11F1-8856-F33F2AC48496",
+    "identifier.PROV_ACM.id": "VPRS 22517/C1",
+    "is_part_of_series.id": [
+      "VPRS22517"
+    ],
+    "is_part_of_series.title": [
+      "Council Minutes"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS22517"
+    ],
+    "parents.titles": [
+      "Council Minutes"
+    ],
+    "quantity": [
+      6
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "start_dt": "1871",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796259993,
+    "title": "Consignment 22517/C1"
+  },
+  {
+    "_id": "41F8412C-389F-11F1-8856-C74D1E23F49D",
+    "_version_": 1883572276701429760,
+    "category": "Consignment",
+    "citation": "VPRS 22518/C1",
+    "citation_sort": "0000VPRS 22518/C1",
+    "consignment_category": "AMS",
+    "consignment_id": "C1",
+    "contents.date_range": [
+      "[1863 TO 1871]"
+    ],
+    "contents.end_dt": [
+      1871
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      1863
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": "001",
+    "control_symbol_to": "001",
+    "date_range": [
+      "[1863 TO 1871]"
+    ],
+    "description": null,
+    "end_dt": "1871",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "identifier.PID.id": "41F8412C-389F-11F1-8856-C74D1E23F49D",
+    "identifier.PROV_ACM.id": "VPRS 22518/C1",
+    "is_part_of_series.id": [
+      "VPRS22518"
+    ],
+    "is_part_of_series.title": [
+      "Council Minutes"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS22518"
+    ],
+    "parents.titles": [
+      "Council Minutes"
+    ],
+    "quantity": [
+      1
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "start_dt": "1863",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796264023,
+    "title": "Consignment 22518/C1"
   },
   {
     "_id": "8C39615E-3D29-11F1-8856-BDE51E8A4458",
