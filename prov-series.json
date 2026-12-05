@@ -1275887,7 +1275887,7 @@
   },
   {
     "_id": "4D96A5AB-F1AF-11E9-AE98-7B6A0B21902D",
-    "_version_": 1871345460116979712,
+    "_version_": 1883662872663293952,
     "category": "Series",
     "citation": "VPRS 14965",
     "citation_sort": "14965",
@@ -1275931,10 +1275931,10 @@
     "entity": "Record",
     "format": "Physical",
     "function_content": [
-      "The records in this series are patient treatment files in which details of treatment for infertility were recorded.<br/><br/>Information on the files included:<br/>- name of female patient, address, date of birth, occupation<br/>;- name of husband, address, date of birth, occupation<br/>;- physical characteristics of wife and husband<br/>;- date of infertility<br/>;- assessment of husband's sperm, etc.<br/>;- donor code<br/>;- name of known donor<br/>;- consent form<br/>;- reports: social work, pathology, treatment, nursing charts; and,<br/>- letters of referral."
+      "The records in this series are patient treatment files in which details of treatment for infertility were recorded.<br />\r\n<br />\r\nInformation on the files included:<br />\r\n- name of female patient, address, date of birth, occupation<br />\r\n;- name of husband, address, date of birth, occupation<br />\r\n;- physical characteristics of wife and husband<br />\r\n;- date of infertility<br />\r\n;- assessment of husband&#39;s sperm, etc.<br />\r\n;- donor code<br />\r\n;- name of known donor<br />\r\n;- consent form<br />\r\n;- reports: social work, pathology, treatment, nursing charts; and,<br />\r\n- letters of referral."
     ],
     "how_to_use": [
-      "The patient files are arranged in alphabetical order by surname and associated patient identification number. The letter 'H' can be seen beside some patient identification numbers, e.g., H174. The letter H indicates that the husband of the patient was the sperm donor.<br/><br/>On Access the Collection, researchers may use the 'Search in a series' option to search for the name of a particular female patient. The file may then be retrieved."
+      "The patient files are arranged in alphabetical order by surname and associated patient identification number. The letter &#39;H&#39; can be seen beside some patient identification numbers, e.g., H174. The letter H indicates that the husband of the patient was the sperm donor.<br />\r\n<br />\r\nOn Access the Collection, researchers may use the &#39;Search in a series&#39; option to search for the name of a particular female patient. The file may then be retrieved."
     ],
     "identifier.PID.id": "4D96A5AB-F1AF-11E9-AE98-7B6A0B21902D",
     "identifier.PROV_ACM.id": "VPRS 14965",
@@ -1275943,7 +1275943,7 @@
       "North Melbourne"
     ],
     "recordkeeping_system": [
-      "The files were arranged in alphabetical order by patients' surnames. The name of the patient and identification number (known as Patient ID) was on the cover of each file."
+      "The files were arranged in alphabetical order by patients&#39; surnames. The name of the patient and identification number (known as Patient ID) was on the cover of each file."
     ],
     "resp_agency_id": [
       "5807"
@@ -1275987,7 +1275987,7 @@
     "start_dt": "1976",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1784646012,
+    "timestamp": 1796318992,
     "title": "Infertility Treatment Patient Records"
   },
   {
@@ -1509739,28 +1509739,34 @@
   },
   {
     "_id": "81DF0BEF-F1AF-11E9-AE98-2510200599F6",
-    "_version_": 1883481679920627712,
+    "_version_": 1883662872673779713,
     "category": "Series",
     "citation": "VPRS 17537",
     "citation_sort": "17537",
-    "contents.date_range": null,
-    "contents.end_dt": null,
-    "contents.start_dt": null,
+    "contents.date_range": [
+      "2013"
+    ],
+    "contents.end_dt": [
+      2013
+    ],
+    "contents.start_dt": [
+      2013
+    ],
     "creating_agents.creating_agency_id": [
       4925,
       5001
     ],
     "creating_agents.date_ranges": [
-      "[2010 TO 2013]",
-      "[2013 TO 3000]"
+      "2013",
+      "[2013 TO 2014]"
     ],
     "creating_agents.end_dt": [
       2013,
-      3000
+      2014
     ],
     "creating_agents.end_dt_qual": null,
     "creating_agents.start_dt": [
-      2010,
+      2013,
       2013
     ],
     "creating_agents.start_dt_qual": null,
@@ -1509770,9 +1509776,9 @@
     ],
     "date_descriptor": null,
     "date_range": [
-      "[2010 TO 3000]"
+      "[2013 TO 2014]"
     ],
-    "end_dt": "3000",
+    "end_dt": "2014",
     "end_dt_qual": null,
     "entity": "Record",
     "format": null,
@@ -1509799,7 +1509805,7 @@
       "Cabinet Office [known as Cabinet & Executive Branch 1991-1992; Cabinet Secretariat 1992 - 2015]"
     ],
     "responsible_agents.date_ranges": [
-      "[2010 TO 3000]"
+      "[2013 TO 3000]"
     ],
     "responsible_agents.end_dt": [
       3000
@@ -1509809,7 +1509815,7 @@
       2989
     ],
     "responsible_agents.start_dt": [
-      2010
+      2013
     ],
     "responsible_agents.start_dt_qual": null,
     "responsible_agents.title": [
@@ -1509817,13 +1509823,19 @@
     ],
     "rights_status": null,
     "series_id": "17537",
-    "series_in_custody.date_range": null,
-    "series_in_custody.end_dt": null,
-    "series_in_custody.start_dt": null,
-    "start_dt": "2010",
+    "series_in_custody.date_range": [
+      "2013"
+    ],
+    "series_in_custody.end_dt": [
+      2013
+    ],
+    "series_in_custody.start_dt": [
+      2013
+    ],
+    "start_dt": "2013",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1796184237,
+    "timestamp": 1796319259,
     "title": "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Employment and Trade]"
   },
   {
@@ -1969712,7 +1969724,7 @@
   },
   {
     "_id": "1C72689B-58B9-11F1-8856-F78EE89D3C13",
-    "_version_": 1878589442943352832,
+    "_version_": 1883662872669585408,
     "category": "Series",
     "citation": "VPRS 22640",
     "citation_sort": "22640",
@@ -1969809,7 +1969821,7 @@
     "start_dt": "1958",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1791504190,
+    "timestamp": 1796319113,
     "title": "School Council Minute Books\r\n"
   },
   {
@@ -1992971,6 +1992983,111 @@
     "title": "Pupil and Teacher School Attendance Rolls"
   },
   {
+    "_id": "0AAE90B0-CDD0-11F1-827D-7D683198AD45",
+    "_version_": 1883662872677974016,
+    "category": "Series",
+    "citation": "VPRS 23013",
+    "citation_sort": "23013",
+    "contents.date_range": [
+      "[2012 TO 2019]"
+    ],
+    "contents.end_dt": [
+      2019
+    ],
+    "contents.start_dt": [
+      2012
+    ],
+    "creating_agents.creating_agency_id": [
+      2549
+    ],
+    "creating_agents.date_ranges": [
+      "[2013 TO 3000]"
+    ],
+    "creating_agents.end_dt": [
+      3000
+    ],
+    "creating_agents.end_dt_qual": null,
+    "creating_agents.start_dt": [
+      2013
+    ],
+    "creating_agents.start_dt_qual": null,
+    "creating_agents.title": [
+      "Supreme Court of Victoria"
+    ],
+    "date_descriptor": [
+      "Registered"
+    ],
+    "date_range": [
+      "[2013 TO 3000]"
+    ],
+    "end_dt": "3000",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "function_content": [
+      "This series consists of files of case records documenting civil appeal matters in the Court of Appeal of the Supreme Court of Victoria (VA 2549).<br />\r\n<br />\r\nCivil appeal cases are records received and created by the Court of Appeal to hear civil appeals from the Commercial Court and Common Law Divisions of the Supreme Court of Victoria and appeals from other jurisdictions. Information recorded in the files includes but is not limited to notices of appeal, summons, affidavits, setting down for hearing, correspondence, lists of documents, Judgments and Orders.<br />\r\n<br />\r\nThe Court of Appeal, under Section 10 of the <em>Supreme Court Act 1986</em>, has jurisdiction to hear and determine appeals from cases initially heard in the Trial Division of the Supreme Court of Victoria, appeals from cases heard in the County Court and from other jurisdictions.&nbsp;<br />\r\n<br />\r\nCivil appeal cases dated 2006 to 2012 can be found in VPRS 18198 Court of Appeal, Civil Appeal Case Records. Until 2005, records of appeals were filed with their original case files; see VPRS 18582 Commercial and Common Civil Law Case Records for more information."
+    ],
+    "how_to_use": [
+      "Search or browse by the applicant / appellant, respondent, or case number to find the relevant record."
+    ],
+    "identifier.PID.id": "0AAE90B0-CDD0-11F1-827D-7D683198AD45",
+    "identifier.PROV_ACM.id": "VPRS 23013",
+    "jurisdictional_coverage": [
+      "Victoria"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "recordkeeping_system": [
+      "Records are arranged using an annual&nbsp;single number system. When an application for appeal was lodged, cases were registered using the Supreme Court&#39;s CourtView case management system.&nbsp;All case numbers issued by CourtView related to civil appeals have a prefix of S APCI (Supreme Court, Court of Appeals, Civil and Commercial). This system was introduced for civil appeals in 2013. Where cases registered prior to 2013 were added to CourtView, these were back dated, i.e. 181/2012 became S APCI 2012 0181.<br />\r\n<br />\r\nCourtView was introduced to the Supreme Court of Victoria in September 2009. It is an electronic case management system used by the Court to initiate new proceedings and issue case numbers; keep a record of all documents lodged, orders authenticated and correspondence sent in relation to a matter; receive fees; and to schedule hearings in relation to Court proceedings. Each area of the Court that uses CourtView has a unique prefix; e.g., &quot;S CI&rdquo; for civil and commercial law matters, &quot;S PRB&quot; for probate matters, and &quot;S CR&quot; for criminal matters."
+    ],
+    "resp_agency_id": [
+      "2549"
+    ],
+    "resp_agency_title": [
+      "Supreme Court of Victoria"
+    ],
+    "resp_agency_title_facet": [
+      "Supreme Court of Victoria"
+    ],
+    "responsible_agents.date_ranges": [
+      "[2013 TO 3000]"
+    ],
+    "responsible_agents.end_dt": [
+      3000
+    ],
+    "responsible_agents.end_dt_qual": null,
+    "responsible_agents.resp_agency_id": [
+      2549
+    ],
+    "responsible_agents.start_dt": [
+      2013
+    ],
+    "responsible_agents.start_dt_qual": null,
+    "responsible_agents.title": [
+      "Supreme Court of Victoria"
+    ],
+    "rights_status": [
+      "Open",
+      "Closed"
+    ],
+    "series_id": "23013",
+    "series_in_custody.date_range": [
+      "[2013 TO 2019]"
+    ],
+    "series_in_custody.end_dt": [
+      2019
+    ],
+    "series_in_custody.start_dt": [
+      2013
+    ],
+    "start_dt": "2013",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796319573,
+    "title": "Court of Appeal, Civil Case Records (CourtView)"
+  },
+  {
     "_id": "4D5898FB-D42B-11F1-827D-6F992D1F3255",
     "_version_": 1883391097419333632,
     "category": "Series",
@@ -1993069,5 +1993186,101 @@
     "status": "Published",
     "timestamp": 1796099633,
     "title": "Miscellaneous Records, Electrical Supply Department"
+  },
+  {
+    "_id": "5E3D0DFC-DEF1-11F1-922D-C793DFC74948",
+    "_version_": 1883662873217990656,
+    "category": "Series",
+    "citation": "VPRS 23042",
+    "citation_sort": "23042",
+    "contents.date_range": [
+      "[1870 TO 1934]"
+    ],
+    "contents.end_dt": [
+      1934
+    ],
+    "contents.start_dt": [
+      1870
+    ],
+    "creating_agents.creating_agency_id": [
+      5878
+    ],
+    "creating_agents.date_ranges": [
+      "[1870 TO 1970]"
+    ],
+    "creating_agents.end_dt": [
+      1970
+    ],
+    "creating_agents.end_dt_qual": [
+      "?"
+    ],
+    "creating_agents.start_dt": [
+      1870
+    ],
+    "creating_agents.start_dt_qual": [
+      "?"
+    ],
+    "creating_agents.title": [
+      "Lake Tyers (Rural School No. 11 1870 - 1873; Primary School No. 1319 1874 - 1970)"
+    ],
+    "date_descriptor": null,
+    "date_range": [
+      "[1870 TO 1970]"
+    ],
+    "end_dt": "1970",
+    "end_dt_qual": "?",
+    "entity": "Record",
+    "format": "Physical",
+    "function_content": [
+      "This series comprises a Pupils&rsquo; Register for Lake Tyers Primary School No. 1319) (VA 5878). Pupil registers were a standardised register in which to record student enrolment data, used by all Victorian government primary schools and at times adapted for use at other types of schools.&nbsp;<br />\r\n<br />\r\nThe register in custody dates from the establishment of school as State School No. 1319 in 1874. It does not include any information about students attending the school when originally established as Rural School No. 11 in 1870. It is asumed that a register was created for that period and also for the period after 1934 until its closure in 1970 but the whereabouts of these registers is unknown.<br />\r\n<br />\r\nThe register currently in this series lacks the original cover as well as the first page that identifies the names of the first 34 students recorded in it. (Age, date of admission and the occupation of their parents detail for these students though has survived.) The front cover probably featured the title &#39;Register of the State School&#39; with space to record the school number and name. Additional instructions on the cover would have outlined the required information to be recorded in the register.<br />\r\n<br />\r\nDetail listed for individual students includes a registration number (a sequential number assigned upon enrolment at the school); the student&rsquo;s first name and surrname, age of the student in years and months on the first day of the half year in which they were first admitted (dates of birth were not recorded); date of enrolment; occupation of parents, number of meetings attended and the grade in which they were enrolled (both sectioned by year). Unlike many other pupils&#39; registers, the reason for a students departure was rarely recorded although the occasional entry notes if a student &#39;left&#39; or was &#39;expelled&#39;.&nbsp;The &#39;Occupation of Parents&#39; column for many children was given as &#39;Aboriginal&#39;.The name of a parent, almost always the father, was recorded in the same column from 1902.<br />\r\n<br />\r\nThe sole register in PROV custody was received in 2026 when it was handed over by the Shepparton Heritage Centre. It is understood the register was found within the private papers of an individual who had prior links to the school as a student."
+    ],
+    "how_to_use": null,
+    "identifier.PID.id": "5E3D0DFC-DEF1-11F1-922D-C793DFC74948",
+    "identifier.PROV_ACM.id": "VPRS 23042",
+    "jurisdictional_coverage": null,
+    "location": [
+      "North Melbourne"
+    ],
+    "recordkeeping_system": [
+      "Pupils&rsquo; registers are arranged in numerical order by register number, which is a sequential numerical identifier (eg. &ldquo;1&rdquo;, &ldquo;2&rdquo;, &ldquo;3&rdquo;, etc.) assigned to each student at the time of their enrolment. An index to the register has not been found. It appears an attempt was made to renumber these entries for students enrolled between 1884-1892 to correct what appeared to be a breakdown in the correct numbering sequence. Outside of this date range, two numbers can appear for a student, representing enrollments at different times at the school. In such instances the details about age, date of admission and occupation of parents were not recorded in the entry for the second enrolment.&nbsp;<br />\r\n<br />\r\n&nbsp;"
+    ],
+    "resp_agency_id": [
+      "5283"
+    ],
+    "resp_agency_title": [
+      "Department of Education III"
+    ],
+    "resp_agency_title_facet": [
+      "Department of Education III"
+    ],
+    "responsible_agents.date_ranges": [
+      "[2023 TO 3000]"
+    ],
+    "responsible_agents.end_dt": [
+      3000
+    ],
+    "responsible_agents.end_dt_qual": null,
+    "responsible_agents.resp_agency_id": [
+      5283
+    ],
+    "responsible_agents.start_dt": [
+      2023
+    ],
+    "responsible_agents.start_dt_qual": null,
+    "responsible_agents.title": [
+      "Department of Education III"
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "series_id": "23042",
+    "series_in_custody.date_range": null,
+    "series_in_custody.end_dt": null,
+    "series_in_custody.start_dt": null,
+    "start_dt": "1870",
+    "start_dt_qual": "?",
+    "status": "Published",
+    "timestamp": 1796347128,
+    "title": "Pupils' Register"
   }
 ]

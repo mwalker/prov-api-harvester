@@ -1370154,6 +1370154,65 @@
     "title": "Consignment 19093/C1"
   },
   {
+    "_id": "5E5344A7-E09F-11EC-AEFA-9B1764060533",
+    "_version_": 1883662873233719297,
+    "category": "Consignment",
+    "citation": "VPRS 19094/C1",
+    "citation_sort": "0000VPRS 19094/C1",
+    "consignment_category": "AMS",
+    "consignment_id": "C1",
+    "contents.date_range": [
+      "[2018 TO 2019]"
+    ],
+    "contents.end_dt": [
+      2019
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2018
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[2018 TO 2019]"
+    ],
+    "description": "Records from Content Manager",
+    "end_dt": "2019",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Digital and physical",
+    "identifier.PID.id": "5E5344A7-E09F-11EC-AEFA-9B1764060533",
+    "identifier.PROV_ACM.id": "VPRS 19094/C1",
+    "is_part_of_series.id": [
+      "VPRS19094"
+    ],
+    "is_part_of_series.title": [
+      "Records of the Victorian Treaty Advancement Commission"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS19094"
+    ],
+    "parents.titles": [
+      "Records of the Victorian Treaty Advancement Commission"
+    ],
+    "quantity": [
+      1934
+    ],
+    "rights_status": [
+      "Open",
+      "Closed"
+    ],
+    "start_dt": "2018",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796397127,
+    "title": "Consignment 19094/C1 Records from Content Manager"
+  },
+  {
     "_id": "21589201-B487-11EC-AC5A-D3A630B85F17",
     "_version_": 1853131707531657217,
     "category": "Consignment",
@@ -1588259,6 +1588318,124 @@
     "title": "Consignment 22910/C1"
   },
   {
+    "_id": "EE93EB21-CDD7-11F1-827D-935A8F5E8A88",
+    "_version_": 1883662873223233536,
+    "category": "Consignment",
+    "citation": "VPRS 23013/C1",
+    "citation_sort": "0000VPRS 23013/C1",
+    "consignment_category": "AMS",
+    "consignment_id": "C1",
+    "contents.date_range": [
+      "[2012 TO 2019]"
+    ],
+    "contents.end_dt": [
+      2019
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2012
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": "S APCI 2012 0181",
+    "control_symbol_to": "S APCI 2019 0106",
+    "date_range": [
+      "[2013 TO 2019]"
+    ],
+    "description": null,
+    "end_dt": "2019",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "identifier.PID.id": "EE93EB21-CDD7-11F1-827D-935A8F5E8A88",
+    "identifier.PROV_ACM.id": "VPRS 23013/C1",
+    "is_part_of_series.id": [
+      "VPRS23013"
+    ],
+    "is_part_of_series.title": [
+      "Court of Appeal, Civil Case Records (CourtView)"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS23013"
+    ],
+    "parents.titles": [
+      "Court of Appeal, Civil Case Records (CourtView)"
+    ],
+    "quantity": [
+      906
+    ],
+    "rights_status": [
+      "Open",
+      "Closed"
+    ],
+    "start_dt": "2013",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796396042,
+    "title": "Consignment 23013/C1"
+  },
+  {
+    "_id": "EEAA0B32-CDD7-11F1-827D-5FC2AE1C9165",
+    "_version_": 1883662873222184960,
+    "category": "Consignment",
+    "citation": "VPRS 23013/C2",
+    "citation_sort": "0000VPRS 23013/C2",
+    "consignment_category": "AMS",
+    "consignment_id": "C2",
+    "contents.date_range": [
+      "[2013 TO 2019]"
+    ],
+    "contents.end_dt": [
+      2019
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2013
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": "S APCI 2013 0010",
+    "control_symbol_to": "S APCI 2019 0101",
+    "date_range": [
+      "[2013 TO 2019]"
+    ],
+    "description": null,
+    "end_dt": "2019",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "identifier.PID.id": "EEAA0B32-CDD7-11F1-827D-5FC2AE1C9165",
+    "identifier.PROV_ACM.id": "VPRS 23013/C2",
+    "is_part_of_series.id": [
+      "VPRS23013"
+    ],
+    "is_part_of_series.title": [
+      "Court of Appeal, Civil Case Records (CourtView)"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS23013"
+    ],
+    "parents.titles": [
+      "Court of Appeal, Civil Case Records (CourtView)"
+    ],
+    "quantity": [
+      42
+    ],
+    "rights_status": [
+      "Open",
+      "Closed"
+    ],
+    "start_dt": "2013",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796396023,
+    "title": "Consignment 23013/C2"
+  },
+  {
     "_id": "4D7D10EC-D42B-11F1-827D-6144BF5BA852",
     "_version_": 1883391097420382208,
     "category": "Consignment",
@@ -1588315,5 +1588492,61 @@
     "status": "Published",
     "timestamp": 1796099651,
     "title": "Consignment 23040/C1"
+  },
+  {
+    "_id": "A92EDE7C-E209-11F1-922D-57065BDE697D",
+    "_version_": 1883662873219039232,
+    "category": "Consignment",
+    "citation": "VPRS 23042/C1",
+    "citation_sort": "0000VPRS 23042/C1",
+    "consignment_category": "AMS",
+    "consignment_id": "C1",
+    "contents.date_range": [
+      "[1870 TO 1934]"
+    ],
+    "contents.end_dt": [
+      1934
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      1870
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": null,
+    "description": null,
+    "end_dt": null,
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "identifier.PID.id": "A92EDE7C-E209-11F1-922D-57065BDE697D",
+    "identifier.PROV_ACM.id": "VPRS 23042/C1",
+    "is_part_of_series.id": [
+      "VPRS23042"
+    ],
+    "is_part_of_series.title": [
+      "Pupils' Register"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS23042"
+    ],
+    "parents.titles": [
+      "Pupils' Register"
+    ],
+    "quantity": [
+      1
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "start_dt": null,
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796347150,
+    "title": "Consignment 23042/C1"
   }
 ]
