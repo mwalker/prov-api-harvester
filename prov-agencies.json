@@ -2245,7 +2245,7 @@
   },
   {
     "_id": "B3FDEE19-F1AD-11E9-AE98-8F88C33570D6",
-    "_version_": 1866996806602194944,
+    "_version_": 1883934662884065280,
     "category": "Agency",
     "citation": "VA 556",
     "date_range": [
@@ -2274,7 +2274,7 @@
     "start_dt": "1869",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1780478486,
+    "timestamp": 1796599830,
     "title": "Stawell II (Borough 1869-1957; Town 1957-1989); City 1989-1995"
   },
   {
@@ -3673,13 +3673,13 @@
   },
   {
     "_id": "B5AB4F2D-F1AD-11E9-AE98-038172DC1865",
-    "_version_": 1816058916391354368,
+    "_version_": 1883934662901891074,
     "category": "Agency",
     "citation": "VA 642",
     "date_range": [
       "[1861 TO 1995]"
     ],
-    "description": "Created a District, 29 January, 1861; Proclaimed  Shire, 30 Decembre, 1864.<br/><br/>On 20 January 1995, the Shire was abolished, and merged with Town of St. Arnaud, City of Stawell, most of the Shire of Kara Kara, the Grampians National Park within the Shire of Wimmera and part of the Shires of Ararat, Avoca, Donald and Dunmunkle into the Shire of Northern Grampians.",
+    "description": "Stawell (VA 642) was created a District on 29th January 1861. It was then proclaimed a Shire on 30th December 1864.<br />\r\n<br />\r\nOn 20 January 1995, the Shire of Stawell was abolished, and merged with Town of St. Arnaud (VA 2502), City of Stawell (VA 556), most of the Shire of Kara Kara (VA 2444), the Grampians National Park within the Shire of Wimmera and part of the Shires of Ararat (VA 2376), Avoca (VA 536), Donald (VA 2411) and Dunmunkle (VA 2424) to form the Shire of Northern Grampians Shire Council (VA 3715).&nbsp;This was part of a state-wide program of local government reform enacted between 1993 and 1995. The reform process reduced the number of councils from 210 to 78 under the Local Government Act 1989.",
     "end_dt": "1995",
     "end_dt_qual": null,
     "entity": "Agent",
@@ -3702,7 +3702,7 @@
     "start_dt": "1861",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1626330487,
+    "timestamp": 1796601590,
     "title": "Stawell I (Road District 1861-1864; Shire 1864-1995)"
   },
   {
@@ -20207,13 +20207,13 @@
   },
   {
     "_id": "528442B9-F3AA-11E9-AE98-A54CC8DABCAE",
-    "_version_": 1857389759514542082,
+    "_version_": 1883934662954319876,
     "category": "Agency",
     "citation": "VA 2031",
     "date_range": [
       "[1948 TO 1984]"
     ],
-    "description": "Establishment<br />\r\nThe St. Arnaud Sewerage Authority (VA 2031) was constituted under the provisions of the Sewerage Districts Act and gazetted on 5th May 1948.<br />\r\n<br />\r\nWater Reform<br />\r\nUnder section 8 of the Water and Sewerage Authorities (Restructuring) Act 1983 (No. 9895) many Waterworks Trusts and Sewerage Authorities were abolished. Water Boards replaced Waterworks Trusts and Sewerage Authorities, or the functions were transferred to Municipalities. Further reforms in the 1990&#39;s led to the amalgamation of many of the Water Boards created after 1983.<br />\r\n<br />\r\nAbolition<br />\r\nThe Town of St. Arnaud (Water Board) (VA 4959) [gazetted on 16th May 1984], succeeded the St. Arnaud Waterworks Trust (VA 2154) and the St. Arnaud Sewerage Authority (VA 2031).",
+    "description": "Establishment:<br />\r\nThe St. Arnaud Sewerage Authority (VA 2031) was constituted under the provisions of the Sewerage Districts Act and gazetted on 5th May 1948.<br />\r\n<br />\r\nWater Reform:<br />\r\nUnder section 8 of the Water and Sewerage Authorities (Restructuring) Act 1983 (No. 9895) many Waterworks Trusts and Sewerage Authorities were abolished. Water Boards replaced Waterworks Trusts and Sewerage Authorities, or the functions were transferred to Municipalities. Further reforms in the 1990&#39;s led to the amalgamation of many of the Water Boards created after 1983.<br />\r\n<br />\r\nAbolition:<br />\r\nThe Town of St. Arnaud (Water Board) (VA 4959) [gazetted on 16th May 1984], succeeded the St. Arnaud Waterworks Trust (VA 2154) and the St. Arnaud Sewerage Authority (VA 2031).",
     "end_dt": "1984",
     "end_dt_qual": null,
     "entity": "Agent",
@@ -20236,7 +20236,7 @@
     "start_dt": "1948",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1771308345,
+    "timestamp": 1796607427,
     "title": "St. Arnaud Sewerage Authority"
   },
   {
@@ -22618,6 +22618,40 @@
     "status": "Published",
     "timestamp": 1753857648,
     "title": "Rosedale District Water Board"
+  },
+  {
+    "_id": "6EA3A927-F3AA-11E9-AE98-89D07CD2A3E0",
+    "_version_": 1883934662950125568,
+    "category": "Agency",
+    "citation": "VA 2255",
+    "date_range": [
+      "[1882 TO 1983]"
+    ],
+    "description": "The Stawell Waterworks Trust was constituted under the Water Conservation Act 1881, and was gazetted on 11th August 1882.<br />\r\n<br />\r\nThe Shire of Stawell (VA 642) was nominated under the Water and Sewerage Authorities (Restructuring Act 1983) by Order-in-Council of 20th December 1983 (and gazetted on 21th December 1983) to succeed both the Shire of Stawell Waterworks Trust (VA 2255) and Halls Gap Sewerage Authority (VA 5227),&nbsp;with effect from 1st January 1984.",
+    "end_dt": "1983",
+    "end_dt_qual": "By",
+    "entity": "Agent",
+    "identifier.PID.id": "6EA3A927-F3AA-11E9-AE98-89D07CD2A3E0",
+    "identifier.PROV_ACM.id": "VA 2255",
+    "jurisdictional_coverage": [
+      "Victoria"
+    ],
+    "name.aka.date_range": null,
+    "name.aka.end_dt": null,
+    "name.aka.end_dt_qual": null,
+    "name.aka.start_dt": null,
+    "name.aka.title": null,
+    "name.official_title.date_range": "[1882 TO 1983]",
+    "name.official_title.end_dt": "1983",
+    "name.official_title.end_dt_qual": "By",
+    "name.official_title.start_dt": "1882",
+    "name.official_title.start_dt_qual": null,
+    "name.official_title.title": "Stawell (Shire of) Waterworks Trust",
+    "start_dt": "1882",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796605054,
+    "title": "Stawell (Shire of) Waterworks Trust"
   },
   {
     "_id": "6EA556D9-F3AA-11E9-AE98-B50C0DCE9F24",
@@ -26497,13 +26531,13 @@
   },
   {
     "_id": "8BA3D331-F3AA-11E9-AE98-0192757F90EB",
-    "_version_": 1816058916443783168,
+    "_version_": 1883934662940688384,
     "category": "Agency",
     "citation": "VA 2444",
     "date_range": [
       "[1884 TO 1995]"
     ],
-    "description": "Created a District, 25 June 1861. Proclaimed St. Arnaud Shire, 14 November, 1864. Name changed from St Arnaud Shire to Kara Kara Shire, 20 October, 1884.",
+    "description": "Kara Kara (VA 2444) was originally created as a District, then known as St. Arnaud, on 25th June 1861. It was then proclaimed St. Arnaud Shire on 14th November 1864. Its name changed from St. Arnaud Shire to Kara Kara Shire on 20th October 1884.<br />\r\n<br />\r\nOn 20 January 1995, most of the Shire of Kara Kara (VA 2444) was abolished, and merged with Shire of Stawell (VA 642), Town of St. Arnaud (VA 2502), City of Stawell (VA 556), the Grampians National Park within the Shire of Wimmera and part of the Shires of Ararat (VA 2376), Avoca (VA 536), Donald (VA 2411) and Dunmunkle (VA 2424) to form the Shire of Northern Grampians Shire Council (VA 3715).&nbsp;This was part of a state-wide program of local government reform enacted between 1993 and 1995. The reform process reduced the number of councils from 210 to 78 under the Local Government Act 1989.",
     "end_dt": "1995",
     "end_dt_qual": null,
     "entity": "Agent",
@@ -26526,7 +26560,7 @@
     "start_dt": "1884",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1626330866,
+    "timestamp": 1796603809,
     "title": "Kara Kara (Shire 1884-1995)"
   },
   {
@@ -28435,7 +28469,7 @@
   },
   {
     "_id": "8C2538A7-F3AA-11E9-AE98-DB6D25826CF0",
-    "_version_": 1866996806598000640,
+    "_version_": 1883934662958514176,
     "category": "Agency",
     "citation": "VA 2502",
     "date_range": [
@@ -28464,7 +28498,7 @@
     "start_dt": "1861",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1780478485,
+    "timestamp": 1796608015,
     "title": "St. Arnaud I (Municipal District 1861-1863; Borough 1863-1950; Town 1950-1995)"
   },
   {
@@ -61897,7 +61931,7 @@
   },
   {
     "_id": "286B0505-F3AB-11E9-AE98-83D992395E68",
-    "_version_": 1866996806667206656,
+    "_version_": 1883934662959562760,
     "category": "Agency",
     "citation": "VA 3715",
     "date_range": [
@@ -61926,7 +61960,7 @@
     "start_dt": "1995",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1780478492,
+    "timestamp": 1796608146,
     "title": "Northern Grampians (Shire 1995-ct)"
   },
   {
@@ -81795,7 +81829,7 @@
   },
   {
     "_id": "8C54905D-F3AB-11E9-AE98-7D168D51207B",
-    "_version_": 1868718147826089990,
+    "_version_": 1883934662903988226,
     "category": "Agency",
     "citation": "VA 4367",
     "date_range": [
@@ -81824,7 +81858,7 @@
     "start_dt": "1996",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1782086600,
+    "timestamp": 1796603451,
     "title": "CORE\u2014the Public Correctional Enterprise"
   },
   {
@@ -98627,7 +98661,7 @@
   },
   {
     "_id": "DC82D67C-F3AB-11E9-AE98-7D96E42874A2",
-    "_version_": 1856936767580536832,
+    "_version_": 1883934662897696768,
     "category": "Agency",
     "citation": "VA 4961",
     "date_range": [
@@ -98656,7 +98690,7 @@
     "start_dt": "1984",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1770876013,
+    "timestamp": 1796601397,
     "title": "Stawell Water Board"
   },
   {
@@ -105834,6 +105868,74 @@
     "title": "Guildford Primary School (School No. 264; previously known as Guildford State School c.1875 \u2013 1970; Guildford Common School 1862 \u2013 c.1875; Guildford School 1861 - 1862)"
   },
   {
+    "_id": "FE89788F-F3AB-11E9-AE98-13B875D39EE7",
+    "_version_": 1883934662902939662,
+    "category": "Agency",
+    "citation": "VA 5226",
+    "date_range": [
+      "[1908 TO 1910]"
+    ],
+    "description": "The Rupanyup and Marnoo Railway Construction Trust was established under the provisions of the Rupanyup and Marnoo Railway Construction Act 1907 (No. 2124).<br />\r\n<br />\r\nIn 1907, the construction was authorised. The line was started in 1908 and opened for traffic in 1909.<br />\r\n<br />\r\nThe end date of the Trust is not known, but is believed to be just after the railway opened.",
+    "end_dt": "1910",
+    "end_dt_qual": "?",
+    "entity": "Agent",
+    "identifier.PID.id": "FE89788F-F3AB-11E9-AE98-13B875D39EE7",
+    "identifier.PROV_ACM.id": "VA 5226",
+    "jurisdictional_coverage": [
+      "Victoria"
+    ],
+    "name.aka.date_range": null,
+    "name.aka.end_dt": null,
+    "name.aka.end_dt_qual": null,
+    "name.aka.start_dt": null,
+    "name.aka.title": null,
+    "name.official_title.date_range": "[1907 TO 1910]",
+    "name.official_title.end_dt": "1910",
+    "name.official_title.end_dt_qual": "?",
+    "name.official_title.start_dt": "1907",
+    "name.official_title.start_dt_qual": "?",
+    "name.official_title.title": "Rupanyup and Marnoo Railway Construction Trust",
+    "start_dt": "1908",
+    "start_dt_qual": "?",
+    "status": "Published",
+    "timestamp": 1796603370,
+    "title": "Rupanyup and Marnoo Railway Construction Trust"
+  },
+  {
+    "_id": "FE8B7461-F3AB-11E9-AE98-D18E694468E4",
+    "_version_": 1883934662944882688,
+    "category": "Agency",
+    "citation": "VA 5227",
+    "date_range": [
+      "[1977 TO 1983]"
+    ],
+    "description": "The Halls Gap Sewerage Authority was constituted under Sewerage District Act 1958 on 8th March 1977, and was gazetted on 16th March 1977. It comprised of a portion of the West Riding of the Shire of Stawell (VA 642).<br />\r\n<br />\r\nThe Shire of Stawell (VA 642) was nominated under the Water and Sewerage Authorities (Restructuring Act 1983) by Order-in-Council of 20th December 1983 (and gazetted on 21th December 1983) to succeed both the Shire of Stawell Waterworks Trust (VA 2255) and Halls Gap Sewerage Authority (VA 5227),&nbsp;with effect from 1st January 1984.",
+    "end_dt": "1983",
+    "end_dt_qual": null,
+    "entity": "Agent",
+    "identifier.PID.id": "FE8B7461-F3AB-11E9-AE98-D18E694468E4",
+    "identifier.PROV_ACM.id": "VA 5227",
+    "jurisdictional_coverage": [
+      "Victoria"
+    ],
+    "name.aka.date_range": null,
+    "name.aka.end_dt": null,
+    "name.aka.end_dt_qual": null,
+    "name.aka.start_dt": null,
+    "name.aka.title": null,
+    "name.official_title.date_range": "[1977 TO 1983]",
+    "name.official_title.end_dt": "1983",
+    "name.official_title.end_dt_qual": null,
+    "name.official_title.start_dt": "1977",
+    "name.official_title.start_dt_qual": null,
+    "name.official_title.title": "Halls Gap Sewerage Authority",
+    "start_dt": "1977",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796604532,
+    "title": "Halls Gap Sewerage Authority"
+  },
+  {
     "_id": "FE8D2213-F3AB-11E9-AE98-67653F720525",
     "_version_": 1839092942555316224,
     "category": "Agency",
@@ -105866,6 +105968,40 @@
     "status": "Published",
     "timestamp": 1753857945,
     "title": "Morrabbin Justice Centre"
+  },
+  {
+    "_id": "FE8F44F5-F3AB-11E9-AE98-6B9FF051FD3F",
+    "_version_": 1883934662953271299,
+    "category": "Agency",
+    "citation": "VA 5229",
+    "date_range": [
+      "[1886 TO 1975]"
+    ],
+    "description": "The Shire of Kara Kara Waterworks Trust (VA 5229) was constituted under Water Conservation Acts 1881 -1883, and gazetted on 5th February 1886.<br />\r\n<br />\r\nThe end date of this Waterworks Trust is subject to further research.",
+    "end_dt": "1975",
+    "end_dt_qual": "?",
+    "entity": "Agent",
+    "identifier.PID.id": "FE8F44F5-F3AB-11E9-AE98-6B9FF051FD3F",
+    "identifier.PROV_ACM.id": "VA 5229",
+    "jurisdictional_coverage": [
+      "Victoria"
+    ],
+    "name.aka.date_range": null,
+    "name.aka.end_dt": null,
+    "name.aka.end_dt_qual": null,
+    "name.aka.start_dt": null,
+    "name.aka.title": null,
+    "name.official_title.date_range": "[1886 TO 1975]",
+    "name.official_title.end_dt": "1975",
+    "name.official_title.end_dt_qual": "?",
+    "name.official_title.start_dt": "1886",
+    "name.official_title.start_dt_qual": null,
+    "name.official_title.title": "Kara Kara (Shire of) Waterworks Trust",
+    "start_dt": "1886",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796606680,
+    "title": "Kara Kara (Shire of) Waterworks Trust"
   },
   {
     "_id": "FE9140C7-F3AB-11E9-AE98-358EF8989736",

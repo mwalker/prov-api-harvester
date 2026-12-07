@@ -239836,7 +239836,7 @@
   },
   {
     "_id": "6161E628-F1AE-11E9-AE98-AF2CEADA10A7",
-    "_version_": 1878951830484942848,
+    "_version_": 1883934662992068608,
     "category": "Series",
     "citation": "VPRS 3157",
     "citation_sort": "03157",
@@ -239905,7 +239905,7 @@
       "This series consists of Architectural and Engineering contract documents. The Architectural and Engineering branches were part of the Technical Division of the Housing Commission. The divisions major responsibilities were the servicing of land and the letting of contracts.<br />\r\n<br />\r\nUnder the provisions of the <em>Slum Reclamation and Housing Act 1938</em>, the Housing Commission was given wide ranging powers for the making of by-laws to regulate the erection and construction of buildings. The Housing Commission was able to regulate the type of materials used and the manner in which they were used.<br />\r\n<br />\r\nAs a consequence, plans and specifications by an interested Contractor had to be submitted before any works could commence. The contract documents were therefore crucial to ensure that the Housing Commission and the Contractor were in mutual agreement on Housing Commission standards and obligations.<br />\r\n<br />\r\nThis series provides a record of the erection and construction of Housing Commission estates that continue to be inhabited today. This series also defines Housing Commission standards and specifications.<br />\r\n<br />\r\nThe majority of the contracts were for construction of Housing Commission estates, however some were for demolitions and removals. The envelopes often contained plans and some envelopes also included correspondence of the tendering process.<br />\r\n<br />\r\nThe contract documents outlined the terms and conditions of the Housing Commissions contractual process. The contract generally include a letter of contractors acceptance, summary of tender, applications of rise and fall, schedule of costs for individual dwelling units, schedule of basic costs, bill of quantities, appendices, time schedule, and&nbsp;Housing Commission Standards i.e. standard villa specifications."
     ],
     "how_to_use": [
-      "The records in this series are arranged by contract number. This number can be obtained from VPRS 18152 Plan Room Index System (PRIS): Public Housing Construction Projects."
+      "The records in this series are arranged by contract number. This number can be obtained from VPRS 18152 Plan Room Index System (PRIS): Public Housing Construction Projects. While the PRIS index contains the details and Work Contract numbers for the high rise social housing towers in Melbourne, those records do not appear to be held in VPRS 3157, with the possible exception of 141 Nicholson Street Carlton, contract 6637, and 20 Elgin Street Carlton, contract 6828. To access records relating to the social housing towers, researchers are advised to contact the responsible agency."
     ],
     "identifier.PID.id": "6161E628-F1AE-11E9-AE98-AF2CEADA10A7",
     "identifier.PROV_ACM.id": "VPRS 3157",
@@ -239960,7 +239960,7 @@
     "start_dt": "1940",
     "start_dt_qual": "Circa",
     "status": "Published",
-    "timestamp": 1791861657,
+    "timestamp": 1796619800,
     "title": "Contract Documents, Architectural and Engineering"
   },
   {
@@ -1565119,7 +1565119,7 @@
   },
   {
     "_id": "8E20B675-F1AF-11E9-AE98-8F246FFB24C6",
-    "_version_": 1879042426940686337,
+    "_version_": 1883934662996262912,
     "category": "Series",
     "citation": "VPRS 18152",
     "citation_sort": "18152",
@@ -1565160,7 +1565160,7 @@
     "entity": "Record",
     "format": "Digital",
     "function_content": [
-      "This series consists of an archived copy of the database used to manage architectural and engineering records relating to public housing construction, known as the Plan Room Index System (PRIS) database. The database was created between 1999 and 2003, but relates to construction projects completed between 1940 and 2001, with a few outliers. It contains summary information about public housing projects and the construction records generated for those projects. It can be used to access records in VPRS 3157 Contract Documents, Architectural and Engineering.<br />\r\n<br />\r\nThe series includes two data export files in Microsoft Excel format, which can be readily accessed in place of the database. These files are PRIS_index_card.xlsx and PRIS_card_plan.xlsx.<br />\r\n<br />\r\nAlso included is technical and user documentation relating to the PRIS database. This documentation comprises four sample reports, two entity-relationship diagrams, some sample screen shots, a requirements document, a draft functional specification, and a document outlining the key data fields.<br />\r\n<br />\r\nThe database contains property detail information, including the estate name, address, builder name, handover date, roof type, building type, and works (contract) number. It also includes brief descriptions of plans and contract documents.<br />\r\n<br />\r\n<strong>Background</strong><br />\r\n<br />\r\nThe database was created as a reference tool to replace the need to consult a set of physical index / record cards previously used to manage public housing construction records. The database was compiled between 1999 and 2003 by transcribing data from the card system. Some information was also entered directly from the construction records.<br />\r\n<br />\r\nThe database was created by the Office of Housing within the then Department of Human Services (VA 3970). The original cards had not been transferred to Public Record Office Victoria as of 2026, when this series description was last updated.<br />\r\n<br />\r\nAt around the same time, another digital system was implemented to manage ongoing construction records. Updates to the index cards are believed to have ceased in 1999, and PRIS does not appear to have been used for new construction projects after this time, although there may be some outliers.<br />\r\n<br />\r\nThe agencies that created the original card index from which the database was populated were:\r\n<ul>\r\n\t<li>VA 508 Housing Commission of Victoria, 1940 &ndash; 1973</li>\r\n\t<li>VA 609 Ministry of Housing, 1973 &ndash; 1987</li>\r\n\t<li>VA 2907 Ministry of Housing and Construction, 1987 &ndash; 1991</li>\r\n\t<li>VA 3013 Department of Planning and Housing, 1991 &ndash; 1992</li>\r\n\t<li>VA 3094 Department of Planning and Development, 1992 &ndash; 1996</li>\r\n\t<li>VA 3970 Department of Human Services (Office of Housing), 1996 - 1999</li>\r\n</ul>\r\n"
+      "This series consists of an archived copy of the database used to manage architectural and engineering records relating to public housing construction, known as the Plan Room Index System (PRIS) database. The database was created between 1999 and 2003 for construction projects completed between 1940 and 2001 (with a few outliers). It contains summary information about public housing projects and the construction records generated for those projects. It can be used to access records in VPRS 3157 Contract Documents, Architectural and Engineering. While the database does contain information relating to high-rise social housing towers in Melbourne, including Work Contract Numbers and some details of work undertaken on the buildings, the records don&#39;t appear to be held in VPRS 3157 (with the possible exception of 141 Nicholson Street Carlton, contract 6637, and 20 Elgin Street Carlton, contract 6828). For more information, researchers are advised to contact the responsible agency.<br />\r\n<br />\r\nThe series includes two data export files in Microsoft Excel format, which can be readily accessed in place of the database. These files are PRIS_index_card.xlsx and PRIS_card_plan.xlsx.<br />\r\n<br />\r\nAlso included is technical and user documentation relating to the PRIS database. This documentation comprises four sample reports, two entity-relationship diagrams, some sample screen shots, a requirements document, a draft functional specification, and a document outlining the key data fields.<br />\r\n<br />\r\nThe database contains property detail information, including the estate name, address, builder name, handover date, roof type, building type, and works (contract) number. It also includes brief descriptions of plans and contract documents. Note that the locations and VPRS 3157 consignment and box references in the PRIS_card_plan.xls spreadsheet are no longer current (column D &#39;location&#39; and column C &#39;plan_description&#39;). At the time the database was created, the location &#39;Archived Private&#39; is believed to have referred to commercial storage, and 674 Bourke Street to the department&#39;s in-house archive. PROV references are out of date because the records have been reprocessed since the original transfer.<br />\r\n<br />\r\n<strong>Background</strong><br />\r\n<br />\r\nThe database was created as a reference tool to replace the need to consult a set of physical index / record cards previously used to manage public housing construction records. The database was compiled between 1999 and 2003 by transcribing data from the card system. Some information was also entered directly from the construction records.<br />\r\n<br />\r\nThe database was created by the Office of Housing within the then Department of Human Services (VA 3970). The original cards had not been transferred to Public Record Office Victoria as of 2026, when this series description was last updated.<br />\r\n<br />\r\nAt around the same time, another digital system was implemented to manage ongoing construction records. Updates to the index cards are believed to have ceased in 1999, and PRIS does not appear to have been used for new construction projects after this time, although there may be some outliers.<br />\r\n<br />\r\nThe agencies that created the original card index from which the database was populated were:\r\n<ul>\r\n\t<li>VA 508 Housing Commission of Victoria, 1940 &ndash; 1973</li>\r\n\t<li>VA 609 Ministry of Housing, 1973 &ndash; 1987</li>\r\n\t<li>VA 2907 Ministry of Housing and Construction, 1987 &ndash; 1991</li>\r\n\t<li>VA 3013 Department of Planning and Housing, 1991 &ndash; 1992</li>\r\n\t<li>VA 3094 Department of Planning and Development, 1992 &ndash; 1996</li>\r\n\t<li>VA 3970 Department of Human Services (Office of Housing), 1996 - 1999</li>\r\n</ul>\r\n"
     ],
     "how_to_use": [
       "Researchers can use the two Microsoft Excel database export files included in the series to view summary information about public housing construction projects, to avoid having to access the database itself. The spreadsheets can also be used to access construction records in VPRS 3157 Contract Documents, Architectural and Engineering.<br />\r\n<br />\r\nThe original database is stored in the SIARD (Software Independent Archiving of Relational Databases) database preservation format. Researchers will need to research and obtain the necessary software tools to read the SIARD file.<br />\r\n<br />\r\n<strong>Finding Records in VPRS 3157&nbsp;Contract Documents, Architectural and Engineering</strong><br />\r\n<br />\r\nTo find records in VPRS 3157, refer to the file PRIS_index_card.xlsx, find the property of interest, and note the number in the column headed &lsquo;works_numb&rsquo; (column R). This is the contract or works number for the project, and the records in VPRS 3157 are arranged by this number.<br />\r\n<br />\r\nPlease note there are a few instances where the contract number in the data export file may have been corrupted during the export process. Also, while most of the projects in the index export are from the period 1940 to 2001, there appear to be some outliers. For example, some have handover dates of 1936 and 1937, and one from 1938. There are two from 1900, and one 1909, but these may be errors from the data export process.<br />\r\n<br />\r\n<strong>Finding Information about the Records for a Property</strong><br />\r\n<br />\r\nTo find details of the records that might exist for a property, first refer to PRIS_index_card.xlsx, find the property of interest, and note the number in the column headed &lsquo;index_card_id&rsquo; (column A). Use this number to find entries relating to the property in the file PRIS_card_plan.xlsx.<br />\r\n<br />\r\nPlease note that a property may have multiple entries in the plan file for the same index card number. The plan file also indicates which records had been transferred to PROV at the time the PRIS database was created, this is recorded in the column headed &lsquo;location&rsquo; (column D). Note that the references to PROV box / unit numbers in the column headed &lsquo;plan_description,&rsquo; (column C) may be outdated."
@@ -1565216,7 +1565216,7 @@
     "start_dt": "1999",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1791932854,
+    "timestamp": 1796619816,
     "title": "Plan Room Index System (PRIS): Public Housing Construction Projects"
   },
   {
@@ -1993282,5 +1993282,97 @@
     "status": "Published",
     "timestamp": 1796347128,
     "title": "Pupils' Register"
+  },
+  {
+    "_id": "FE340CA3-EF72-11F1-922D-91610A0AB281",
+    "_version_": 1883934662974242816,
+    "category": "Series",
+    "citation": "VPRS 23105",
+    "citation_sort": "23105",
+    "contents.date_range": [
+      "[1955 TO 1957]"
+    ],
+    "contents.end_dt": [
+      1957
+    ],
+    "contents.start_dt": [
+      1955
+    ],
+    "creating_agents.creating_agency_id": [
+      723
+    ],
+    "creating_agents.date_ranges": [
+      "[1956 TO 1957]"
+    ],
+    "creating_agents.end_dt": [
+      1957
+    ],
+    "creating_agents.end_dt_qual": null,
+    "creating_agents.start_dt": [
+      1956
+    ],
+    "creating_agents.start_dt_qual": null,
+    "creating_agents.title": [
+      "State Rivers and Water Supply Commission (SRWSC)"
+    ],
+    "date_descriptor": null,
+    "date_range": [
+      "[1956 TO 1957]"
+    ],
+    "end_dt": "1957",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "function_content": [
+      "This series consists of three items that related to the relocation of the Township of Tallangatta. This was necessitated by the construction of the Hume Dam which flooded the orginal location.<br />\r\n<br />\r\nAll three records were held in private hands by former employees of the State Rivers and Water Supply Commission which was responsible for the relaction. The records were handed over to PROV by them in 2026.<br />\r\n<br />\r\nThe documents in this series are:<br />\r\n<br />\r\n- the agreement between the Commission and the Shire of Towong for the relocation dated 26 June 1956<br />\r\n<br />\r\n- a volume documenting the completion of the various steps relating to the agreement process leading up to the sale of each property, and<br />\r\n<br />\r\n- a volume documenting the completion of the various stages leading up to the sale of each individual property.<br />\r\n<br />\r\nIn each of the last two items, there is one page per property and each contains an index identifying the individuals whose properties were subject to the agreement and sales."
+    ],
+    "how_to_use": null,
+    "identifier.PID.id": "FE340CA3-EF72-11F1-922D-91610A0AB281",
+    "identifier.PROV_ACM.id": "VPRS 23105",
+    "jurisdictional_coverage": [
+      "Victoria"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "recordkeeping_system": null,
+    "resp_agency_id": [
+      "5285"
+    ],
+    "resp_agency_title": [
+      "Department of Energy, Environment and Climate Action "
+    ],
+    "resp_agency_title_facet": [
+      "Department of Energy, Environment and Climate Action "
+    ],
+    "responsible_agents.date_ranges": [
+      "[2023 TO 3000]"
+    ],
+    "responsible_agents.end_dt": [
+      3000
+    ],
+    "responsible_agents.end_dt_qual": null,
+    "responsible_agents.resp_agency_id": [
+      5285
+    ],
+    "responsible_agents.start_dt": [
+      2023
+    ],
+    "responsible_agents.start_dt_qual": null,
+    "responsible_agents.title": [
+      "Department of Energy, Environment and Climate Action "
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "series_id": "23105",
+    "series_in_custody.date_range": null,
+    "series_in_custody.end_dt": null,
+    "series_in_custody.start_dt": null,
+    "start_dt": "1956",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796610910,
+    "title": "Records Relating to the Relocation of the Township of Tallangatta"
   }
 ]
