@@ -218742,6 +218742,64 @@
     "title": "Consignment 3225/P0001"
   },
   {
+    "_id": "DAAD4D8C-D98E-11F1-827D-03F53105DC17",
+    "_version_": 1884025260363218944,
+    "category": "Consignment",
+    "citation": "VPRS 3226/C1",
+    "citation_sort": "0000VPRS 3226/C1",
+    "consignment_category": "AMS",
+    "consignment_id": "C1",
+    "contents.date_range": [
+      "[1927 TO 1931]"
+    ],
+    "contents.end_dt": [
+      1931
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      1927
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": "Vol VII",
+    "control_symbol_to": null,
+    "date_range": [
+      "[1927 TO 1931]"
+    ],
+    "description": "Estray received from Hawthorn Historical Society in April 2024",
+    "end_dt": "1931",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "identifier.PID.id": "DAAD4D8C-D98E-11F1-827D-03F53105DC17",
+    "identifier.PROV_ACM.id": "VPRS 3226/C1",
+    "is_part_of_series.id": [
+      "VPRS3226"
+    ],
+    "is_part_of_series.title": [
+      "Outwards Letter Books, Committee of Management"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS3226"
+    ],
+    "parents.titles": [
+      "Outwards Letter Books, Committee of Management"
+    ],
+    "quantity": [
+      2
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "start_dt": "1927",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796692811,
+    "title": "Consignment 3226/C1 Estray received from Hawthorn Historical Society in April 2024"
+  },
+  {
     "_id": "FEF71FD0-F1AF-11E9-AE98-DB6F79962D7C",
     "_version_": 1816040201825288192,
     "category": "Consignment",
@@ -1395118,6 +1395176,114 @@
     "title": "Consignment 19536/C1"
   },
   {
+    "_id": "2DAAF88B-3D88-11EE-BADD-7B2B4B0539AD",
+    "_version_": 1884025260352733188,
+    "category": "Consignment",
+    "citation": "VPRS 19537/C1",
+    "citation_sort": "0000VPRS 19537/C1",
+    "consignment_category": "AMS",
+    "consignment_id": "C1",
+    "contents.date_range": [
+      "[1976 TO 1987]"
+    ],
+    "contents.end_dt": [
+      1987
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      1976
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[1976 TO 1987]"
+    ],
+    "description": null,
+    "end_dt": "1987",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "identifier.PID.id": "2DAAF88B-3D88-11EE-BADD-7B2B4B0539AD",
+    "identifier.PROV_ACM.id": "VPRS 19537/C1",
+    "is_part_of_series.id": [
+      "VPRS19537"
+    ],
+    "is_part_of_series.title": [
+      "Magistrates Court Maintenance Act and Family Law Act Registers"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS19537"
+    ],
+    "parents.titles": [
+      "Magistrates Court Maintenance Act and Family Law Act Registers"
+    ],
+    "quantity": [
+      2
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "start_dt": "1976",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796680423,
+    "title": "Consignment 19537/C1"
+  },
+  {
+    "_id": "833650DD-EA1A-11F1-922D-61E854BB145B",
+    "_version_": 1884025260354830336,
+    "category": "Consignment",
+    "citation": "VPRS 19537/C2",
+    "citation_sort": "0000VPRS 19537/C2",
+    "consignment_category": "AMS",
+    "consignment_id": "C2",
+    "contents.date_range": null,
+    "contents.end_dt": null,
+    "contents.end_dt_qual": null,
+    "contents.start_dt": null,
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": null,
+    "description": null,
+    "end_dt": null,
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "identifier.PID.id": "833650DD-EA1A-11F1-922D-61E854BB145B",
+    "identifier.PROV_ACM.id": "VPRS 19537/C2",
+    "is_part_of_series.id": [
+      "VPRS19537"
+    ],
+    "is_part_of_series.title": [
+      "Magistrates Court Maintenance Act and Family Law Act Registers"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS19537"
+    ],
+    "parents.titles": [
+      "Magistrates Court Maintenance Act and Family Law Act Registers"
+    ],
+    "quantity": [
+      2
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "start_dt": null,
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796680455,
+    "title": "Consignment 19537/C2"
+  },
+  {
     "_id": "2BD39E22-3FC5-11EE-BADD-BD22E4F5016A",
     "_version_": 1816061979863810048,
     "category": "Consignment",
@@ -1588491,6 +1588657,64 @@
     "status": "Published",
     "timestamp": 1796099651,
     "title": "Consignment 23040/C1"
+  },
+  {
+    "_id": "683C5627-DC8D-11F1-827D-698CC926D268",
+    "_version_": 1884025260354830337,
+    "category": "Consignment",
+    "citation": "VPRS 23041/C1",
+    "citation_sort": "0000VPRS 23041/C1",
+    "consignment_category": "AMS",
+    "consignment_id": "C1",
+    "contents.date_range": [
+      "1973"
+    ],
+    "contents.end_dt": [
+      1973
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      1973
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "1895"
+    ],
+    "description": null,
+    "end_dt": "1895",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "identifier.PID.id": "683C5627-DC8D-11F1-827D-698CC926D268",
+    "identifier.PROV_ACM.id": "VPRS 23041/C1",
+    "is_part_of_series.id": [
+      "VPRS23041"
+    ],
+    "is_part_of_series.title": [
+      "Walhalla Hydro-Electric Power Scheme Plan of Reservoir"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS23041"
+    ],
+    "parents.titles": [
+      "Walhalla Hydro-Electric Power Scheme Plan of Reservoir"
+    ],
+    "quantity": [
+      1
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "start_dt": "1895",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796682657,
+    "title": "Consignment 23041/C1"
   },
   {
     "_id": "A92EDE7C-E209-11F1-922D-57065BDE697D",

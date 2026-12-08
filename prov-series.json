@@ -533081,7 +533081,7 @@
   },
   {
     "_id": "AF3DFF53-F1AE-11E9-AE98-E5DDB99686AC",
-    "_version_": 1868355761055203328,
+    "_version_": 1884025260357976070,
     "category": "Series",
     "citation": "VPRS 6997",
     "citation_sort": "06997",
@@ -533144,8 +533144,8 @@
     "start_dt": "1914",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1781793983,
-    "title": "Register of Advances to Prospectors [CANCELLED, SEE VPRS 6992/P1, unit 3)"
+    "timestamp": 1796685475,
+    "title": "Register of Advances to Prospectors [CANCELLED, SEE VPRS 6992/P1, unit 3]"
   },
   {
     "_id": "AF3F5EE4-F1AE-11E9-AE98-DDA35565EB03",
@@ -1508904,7 +1508904,7 @@
   },
   {
     "_id": "81D2FDF7-F1AF-11E9-AE98-93FC9A176B6D",
-    "_version_": 1816040175810117632,
+    "_version_": 1884025260365316096,
     "category": "Series",
     "citation": "VPRS 17529",
     "citation_sort": "17529",
@@ -1508948,7 +1508948,7 @@
     "entity": "Record",
     "format": "Physical",
     "function_content": [
-      "This series comprises of Cabinet-in-Confidence records related to a specific Ministerial Portfolio created within a Department / Agency to assist:<br/><br/>- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br/><br/>- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br/><br/>Cabinet-in-Confidence related papers include:<br/><br/>- any original,  draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br/>- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br/><br/>Examples include:<br/>- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br/>- Ministerial briefing notes, memos or speaking notes,<br/>- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br/>- relevant legal opinions,<br/>- correspondence identifying Cabinet-in-Confidence information,<br/>- internal distribution lists for Cabinet-in-Confidence material,  and<br/>- Cabinet or Cabinet Committee memberships and meeting schedules.<br/><br/>For Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br/><br/>Note: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series)."
+      "This series comprises of Cabinet-in-Confidence records related to a specific Ministerial Portfolio created within a Department / Agency to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nThe portfolio of Employment and Industrial Relations was established by the Baillieu Government in December 2010 (Victorian Government Gazette S485 2/12/2020). In March 2013, among ministerial changes made following a leadership change (Napthine Government), the employment function was moved to a new portfolio of Employment and Trade (Victorian Government Gazette S89 13/3/2013). The portfolio of Industrial relations remained until the end of the Napthine Government in 2014.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series)."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1508960,7 +1508960,7 @@
       "North Melbourne"
     ],
     "recordkeeping_system": [
-      "The Departmental Cabinet-in-Confidence Records series of the Baillieu/Napthine Government have been arranged according to Ministerial Portfolios, with a separate series for each portfolio.  Some series contain digital records.    Departmental Cabinet-in-Confidence Records typically were managed within the Department's electronic and document records management system.  These systems varied from Department to Department."
+      "The Departmental Cabinet-in-Confidence Records series of the Baillieu/Napthine Government have been arranged according to Ministerial Portfolios, with a separate series for each portfolio. Some series contain digital records. Departmental Cabinet-in-Confidence Records typically were managed within the Department&#39;s electronic and document records management system. These systems varied from Department to Department."
     ],
     "resp_agency_id": [
       "2989"
@@ -1509004,8 +1509004,8 @@
     "start_dt": "2010",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614292221,
-    "title": "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Industrial Relations]"
+    "timestamp": 1796692877,
+    "title": "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Industrial Relations (previously Employment and Industrial Relations)]"
   },
   {
     "_id": "81D45D88-F1AF-11E9-AE98-C5122AAA98FD",
@@ -1509840,7 +1509840,7 @@
   },
   {
     "_id": "81E06B80-F1AF-11E9-AE98-E1529C8A1DF4",
-    "_version_": 1816040175815360512,
+    "_version_": 1884025260366364674,
     "category": "Series",
     "citation": "VPRS 17538",
     "citation_sort": "17538",
@@ -1509884,7 +1509884,7 @@
     "entity": "Record",
     "format": "Physical",
     "function_content": [
-      "This series comprises of Cabinet-in-Confidence records related to a specific Ministerial Portfolio created within a Department / Agency to assist:<br/><br/>- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br/><br/>- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br/><br/>Cabinet-in-Confidence related papers include:<br/><br/>- any original,  draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br/>- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br/><br/>Examples include:<br/>- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br/>- Ministerial briefing notes, memos or speaking notes,<br/>- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br/>- relevant legal opinions,<br/>- correspondence identifying Cabinet-in-Confidence information,<br/>- internal distribution lists for Cabinet-in-Confidence material,  and<br/>- Cabinet or Cabinet Committee memberships and meeting schedules.<br/><br/>For Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br/><br/>Note: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series)."
+      "This series comprises of Cabinet-in-Confidence records related to a specific Ministerial Portfolio created within a Department / Agency to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nThis portfolio was created by the newly elected Baillieu Government in December 2010 (Victorian Government Gazette S485 2/12/2010). It ceased after the defeat of the Napthine Government in 2014.<br />\r\n&nbsp;"
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1509896,7 +1509896,7 @@
       "North Melbourne"
     ],
     "recordkeeping_system": [
-      "The Departmental Cabinet-in-Confidence Records series of the Baillieu/Napthine Government have been arranged according to Ministerial Portfolios, with a separate series for each portfolio.  Some series contain digital records.    Departmental Cabinet-in-Confidence Records typically were managed within the Department's electronic and document records management system.  These systems varied from Department to Department."
+      "The Departmental Cabinet-in-Confidence Records series of the Baillieu/Napthine Government have been arranged according to Ministerial Portfolios, with a separate series for each portfolio. Some series contain digital records. Departmental Cabinet-in-Confidence Records typically were managed within the Department&#39;s electronic and document records management system. These systems varied from Department to Department."
     ],
     "resp_agency_id": [
       "2989"
@@ -1509940,12 +1509940,12 @@
     "start_dt": "2010",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614292251,
+    "timestamp": 1796692959,
     "title": "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Energy and Resources]"
   },
   {
     "_id": "81E1CB11-F1AF-11E9-AE98-E17FD42898A4",
-    "_version_": 1816040175816409088,
+    "_version_": 1884025260370558980,
     "category": "Series",
     "citation": "VPRS 17539",
     "citation_sort": "17539",
@@ -1509959,32 +1509959,37 @@
       2010
     ],
     "creating_agents.creating_agency_id": [
-      4925
+      4925,
+      5001
     ],
     "creating_agents.date_ranges": [
-      "[2010 TO 2013]"
+      "[2010 TO 2013]",
+      "[2013 TO 2014]"
     ],
     "creating_agents.end_dt": [
-      2013
+      2013,
+      2014
     ],
     "creating_agents.end_dt_qual": null,
     "creating_agents.start_dt": [
-      2010
+      2010,
+      2013
     ],
     "creating_agents.start_dt_qual": null,
     "creating_agents.title": [
-      "Department of Business and Innovation"
+      "Department of Business and Innovation",
+      "Department of State Development, Business and Innovation"
     ],
     "date_descriptor": null,
     "date_range": [
-      "[2010 TO 2013]"
+      "[2010 TO 2014]"
     ],
-    "end_dt": "2013",
+    "end_dt": "2014",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Physical",
     "function_content": [
-      "This series comprises of Cabinet-in-Confidence records related to a specific Ministerial Portfolio created within a Department / Agency to assist:<br/><br/>- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br/><br/>- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br/><br/>Cabinet-in-Confidence related papers include:<br/><br/>- any original,  draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br/>- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br/><br/>Examples include:<br/>- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br/>- Ministerial briefing notes, memos or speaking notes,<br/>- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br/>- relevant legal opinions,<br/>- correspondence identifying Cabinet-in-Confidence information,<br/>- internal distribution lists for Cabinet-in-Confidence material,  and<br/>- Cabinet or Cabinet Committee memberships and meeting schedules.<br/><br/>For Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br/><br/>This series represents the portfolio of Innovation, Services and Small Business. Innovation, Services and Small Business was split up into separate portfolios in 2014, comprising the separate functions of Small Business and Innovation. Whether the Services function was transferred to another portfolio is subject to further research. For the records relating to the separate portfolio of Small Business please consult VPRS 1755, and for Innovation consult VPRS 17555.<br/><br/>Note: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series)."
+      "This series comprises of Cabinet-in-Confidence records related to a specific Ministerial Portfolio created within a Department / Agency to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nThis series represents the portfolio of Innovation, Services and Small Business. It was created in December 2010 by the newly elected Baillieu Government (Victorian Government Gazette S485 2/12/2010). In March 2014, it was split into&nbsp;separate portfolios, comprising the separate functions of Small Business and Innovation (Victorian Government Gazette S79 17/3/2024). Whether the Services function was transferred to another portfolio is subject to further research. For the records relating to the separate portfolio of Small Business please consult VPRS 17554, and for Innovation consult VPRS 17555.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series)."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1509996,7 +1510001,7 @@
       "North Melbourne"
     ],
     "recordkeeping_system": [
-      "The Departmental Cabinet-in-Confidence Records series of the Baillieu/Napthine Government have been arranged according to Ministerial Portfolios, with a separate series for each portfolio.  Some series contain digital records.    Departmental Cabinet-in-Confidence Records typically were managed within the Department's electronic and document records management system.  These systems varied from Department to Department."
+      "The Departmental Cabinet-in-Confidence Records series of the Baillieu/Napthine Government have been arranged according to Ministerial Portfolios, with a separate series for each portfolio. Some series contain digital records. Departmental Cabinet-in-Confidence Records typically were managed within the Department&#39;s electronic and document records management system. These systems varied from Department to Department."
     ],
     "resp_agency_id": [
       "2989"
@@ -1510040,12 +1510045,12 @@
     "start_dt": "2010",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614292251,
+    "timestamp": 1796698207,
     "title": "Departmental Cabinet-in-Confidence Working Records, Baillieu Government, Innovation, Services and Small Business"
   },
   {
     "_id": "81E351B2-F1AF-11E9-AE98-BDA1C749281E",
-    "_version_": 1816040175817457664,
+    "_version_": 1884025260373704704,
     "category": "Series",
     "citation": "VPRS 17540",
     "citation_sort": "17540",
@@ -1510089,7 +1510094,7 @@
     "entity": "Record",
     "format": "Physical",
     "function_content": [
-      "This series comprises of Cabinet-in-Confidence records related to a specific Ministerial Portfolio created within a Department / Agency to assist:<br/><br/>- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br/><br/>- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br/><br/>Cabinet-in-Confidence related papers include:<br/><br/>- any original,  draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br/>- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br/><br/>Examples include:<br/>- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br/>- Ministerial briefing notes, memos or speaking notes,<br/>- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br/>- relevant legal opinions,<br/>- correspondence identifying Cabinet-in-Confidence information,<br/>- internal distribution lists for Cabinet-in-Confidence material,  and<br/>- Cabinet or Cabinet Committee memberships and meeting schedules.<br/><br/>For Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br/><br/>Note: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br/>"
+      "This series comprises of Cabinet-in-Confidence records related to a specific Ministerial Portfolio created within a Department / Agency to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nThis portfolio was created by the newly elected Baillieu Government in December 2010 (Victorian Government Gazette S485 2/12/2010). It ceased after the defeat of the Napthine Government in 2014."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1510101,7 +1510106,7 @@
       "North Melbourne"
     ],
     "recordkeeping_system": [
-      "The Departmental Cabinet-in-Confidence Records series of the Baillieu/Napthine Government have been arranged according to Ministerial Portfolios, with a separate series for each portfolio.  Some series contain digital records.    Departmental Cabinet-in-Confidence Records typically were managed within the Department's electronic and document records management system.  These systems varied from Department to Department."
+      "The Departmental Cabinet-in-Confidence Records series of the Baillieu/Napthine Government have been arranged according to Ministerial Portfolios, with a separate series for each portfolio. Some series contain digital records. Departmental Cabinet-in-Confidence Records typically were managed within the Department&#39;s electronic and document records management system. These systems varied from Department to Department."
     ],
     "resp_agency_id": [
       "2989"
@@ -1510145,12 +1510150,12 @@
     "start_dt": "2010",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614292252,
+    "timestamp": 1796698281,
     "title": "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Major Projects]"
   },
   {
     "_id": "81E4D853-F1AF-11E9-AE98-812E589BA841",
-    "_version_": 1816040175819554816,
+    "_version_": 1884025260400967680,
     "category": "Series",
     "citation": "VPRS 17541",
     "citation_sort": "17541",
@@ -1510189,7 +1510194,7 @@
     "entity": "Record",
     "format": "Physical",
     "function_content": [
-      "This series comprises of Cabinet-in-Confidence records related to a specific Ministerial Portfolio created within a Department / Agency to assist:<br/><br/>- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br/><br/>- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br/><br/>Cabinet-in-Confidence related papers include:<br/><br/>- any original,  draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br/>- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br/><br/>Examples include:<br/>- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br/>- Ministerial briefing notes, memos or speaking notes,<br/>- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br/>- relevant legal opinions,<br/>- correspondence identifying Cabinet-in-Confidence information,<br/>- internal distribution lists for Cabinet-in-Confidence material,  and<br/>- Cabinet or Cabinet Committee memberships and meeting schedules.<br/><br/>For Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br/><br/>The portfolio represented in this series is Manufacturing, Exports and Trade. This portfolio split in 2013 and Manufacturing became its own portfolio (VPRS 17566). The government function of Trade moved to the newly established portfolio of Employment and Trade (VPRS17537).  Whether the function of Exports moved to another portfolio is subject to further research.<br/><br/>Note: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series)."
+      "This series comprises of Cabinet-in-Confidence records related to a specific Ministerial Portfolio created within a Department / Agency to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nThe portfolio represented in this series is Manufacturing, Exports and Trade.&nbsp;It was created by the newly elected Baillieu Government in December 2010 (Victorian Government Gazette S485 2/12/2010). The portfolio was split in March 2013 and Manufacturing became its own portfolio (VPRS 17566). The government function of Trade moved to the newly established portfolio of Employment and Trade (VPRS17537) (Victorian Government Gazette S89 13/3/2013). Whether the function of Exports moved to another portfolio is subject to further research.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series)."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1510201,7 +1510206,7 @@
       "North Melbourne"
     ],
     "recordkeeping_system": [
-      "The Departmental Cabinet-in-Confidence Records series of the Baillieu/Napthine Government have been arranged according to Ministerial Portfolios, with a separate series for each portfolio.  Some series contain digital records.    Departmental Cabinet-in-Confidence Records typically were managed within the Department's electronic and document records management system.  These systems varied from Department to Department."
+      "The Departmental Cabinet-in-Confidence Records series of the Baillieu/Napthine Government have been arranged according to Ministerial Portfolios, with a separate series for each portfolio. Some series contain digital records. Departmental Cabinet-in-Confidence Records typically were managed within the Department&#39;s electronic and document records management system. These systems varied from Department to Department."
     ],
     "resp_agency_id": [
       "2989"
@@ -1510245,7 +1510250,7 @@
     "start_dt": "2010",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614292252,
+    "timestamp": 1796703434,
     "title": "Departmental Cabinet-in-Confidence Working Records, Baillieu Government [Manufacturing, Exports and Trade]"
   },
   {
@@ -1672924,6 +1672929,108 @@
     "status": "Published",
     "timestamp": 1756270672,
     "title": "Town Planning Committee Minutes"
+  },
+  {
+    "_id": "D614F17A-3D87-11EE-BADD-1DDE1675840C",
+    "_version_": 1884025260350636032,
+    "category": "Series",
+    "citation": "VPRS 19537",
+    "citation_sort": "19537",
+    "contents.date_range": [
+      "[1976 TO 1987]"
+    ],
+    "contents.end_dt": [
+      1987
+    ],
+    "contents.start_dt": [
+      1976
+    ],
+    "creating_agents.creating_agency_id": [
+      4324
+    ],
+    "creating_agents.date_ranges": [
+      "[1976 TO 1987]"
+    ],
+    "creating_agents.end_dt": [
+      1987
+    ],
+    "creating_agents.end_dt_qual": null,
+    "creating_agents.start_dt": [
+      1976
+    ],
+    "creating_agents.start_dt_qual": null,
+    "creating_agents.title": [
+      "Eaglehawk Courts (previously known as Eagle Hawk Hamlets Courts, 1856 \u2013 1857)"
+    ],
+    "date_descriptor": null,
+    "date_range": [
+      "[1976 TO 1987]"
+    ],
+    "end_dt": "1987",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "function_content": [
+      "<p style=\"margin:0cm 0cm 8pt\"><span style=\"font-size:11pt\"><span style=\"line-height:107%\"><span style=\"font-family:Calibri,sans-serif\">This series consists of Maintenance Act and Family Law Act Registers created by the Court of Petty Sessions in Eaglehawk.</span></span></span></p>\r\n\r\n<p style=\"margin:0cm 0cm 8pt\"><span style=\"font-size:11pt\"><span style=\"line-height:107%\"><span style=\"font-family:Calibri,sans-serif\">Courts of Petty Sessions heard cases under the Maintenance Act 1928 (Vic), which established provisions for maintenance support required to be paid by husbands who had left their wives and/or children without any means of support. Orders were subsequently granted under the Maintenance Act 1965 (Vic) and then the Commonwealth Family Law Act 1975. </span></span></span></p>\r\n\r\n<p style=\"margin:0cm 0cm 8pt\"><span style=\"font-size:11pt\"><span style=\"line-height:107%\"><span style=\"font-family:Calibri,sans-serif\">Maintenance Act and Family Law Act Registers give details of the names of the complainant (usually the wife) and the defendant (usually the husband), the nature of the matter before the court, and the court&rsquo;s decision.</span></span></span></p>\r\n\r\n<p style=\"margin:0cm 0cm 8pt\"><span style=\"font-size:11pt\"><span style=\"line-height:107%\"><span style=\"font-family:Calibri,sans-serif\">Most courts maintained a separate register for maintenance and family law matters, although the register was in the same format as all other petty sessions court registers. Maintenance and Family Law Registers were used to record three types of maintenance matters: applications for the court to set a level of maintenance; applications for the court to vary the level of maintenance; and applications for the court to enforce payments to be made where maintenance orders had been breached. Failure to comply resulted in the imprisonment of the defendant.</span></span></span><br />\r\n<br />\r\nIn addition to registers, this series contains a record titled Family Law Act - Record of Proceedings, which covers a circuit court sitting in Eaglehawk, Elmore, Inglewood, Pyramid Hill, hearing cases in the Commonwealth Family Law Act jurisdiction and contains similar information to the other registers.</p>\r\n"
+    ],
+    "how_to_use": [
+      "<p style=\"margin:0cm 0cm 8pt\"><span style=\"font-size:11pt\"><span style=\"line-height:107%\"><span style=\"font-family:Calibri,sans-serif\">Researchers should consult the record item list to identify the register&nbsp;of interest by its date range. </span></span></span></p>\r\n"
+    ],
+    "identifier.PID.id": "D614F17A-3D87-11EE-BADD-1DDE1675840C",
+    "identifier.PROV_ACM.id": "VPRS 19537",
+    "jurisdictional_coverage": [
+      "Victoria"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "recordkeeping_system": [
+      "<p style=\"margin:0cm 0cm 8pt\"><span style=\"font-size:11pt\"><span style=\"line-height:107%\"><span style=\"font-family:Calibri,sans-serif\">Cases were recorded in Maintenance and Family Law Registers in chronological order by date of hearing. Each case was entered in the register in chronological order and numbered. Where the case was a new application for maintenance, an annual numbering system was used in which case numbers recommenced at 1 at the beginning of each year. Where the case referred to a maintenance order previously granted by the same court, the original case number and the year were written in the register. A new number was not allocated to these cases.</span></span></span></p>\r\n"
+    ],
+    "resp_agency_id": [
+      "5113"
+    ],
+    "resp_agency_title": [
+      "Magistrates' Court of Victoria"
+    ],
+    "resp_agency_title_facet": [
+      "Magistrates' Court of Victoria"
+    ],
+    "responsible_agents.date_ranges": [
+      "[1976 TO 3000]"
+    ],
+    "responsible_agents.end_dt": [
+      3000
+    ],
+    "responsible_agents.end_dt_qual": null,
+    "responsible_agents.resp_agency_id": [
+      5113
+    ],
+    "responsible_agents.start_dt": [
+      1976
+    ],
+    "responsible_agents.start_dt_qual": null,
+    "responsible_agents.title": [
+      "Magistrates' Court of Victoria"
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "series_id": "19537",
+    "series_in_custody.date_range": [
+      "[1976 TO 1987]"
+    ],
+    "series_in_custody.end_dt": [
+      1987
+    ],
+    "series_in_custody.start_dt": [
+      1976
+    ],
+    "start_dt": "1976",
+    "start_dt_qual": "By",
+    "status": "Published",
+    "timestamp": 1796680392,
+    "title": "Magistrates Court Maintenance Act and Family Law Act Registers"
   },
   {
     "_id": "D5788811-3FC4-11EE-BADD-2FF9BE4A0858",
@@ -1993186,6 +1993293,103 @@
     "status": "Published",
     "timestamp": 1796099633,
     "title": "Miscellaneous Records, Electrical Supply Department"
+  },
+  {
+    "_id": "EB1F11F6-DC8C-11F1-827D-1390857F8CBA",
+    "_version_": 1884025260354830338,
+    "category": "Series",
+    "citation": "VPRS 23041",
+    "citation_sort": "23041",
+    "contents.date_range": [
+      "1973"
+    ],
+    "contents.end_dt": [
+      1973
+    ],
+    "contents.start_dt": [
+      1973
+    ],
+    "creating_agents.creating_agency_id": [
+      2787,
+      723
+    ],
+    "creating_agents.date_ranges": [
+      "1895",
+      "1973"
+    ],
+    "creating_agents.end_dt": [
+      1895,
+      1973
+    ],
+    "creating_agents.end_dt_qual": null,
+    "creating_agents.start_dt": [
+      1895,
+      1973
+    ],
+    "creating_agents.start_dt_qual": null,
+    "creating_agents.title": [
+      "Victorian Water Supply Department",
+      "State Rivers and Water Supply Commission (SRWSC)"
+    ],
+    "date_descriptor": null,
+    "date_range": [
+      "[1895 TO 1973]"
+    ],
+    "end_dt": "1973",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "function_content": [
+      "This series is a single plan that records a survey conducted for a reservoir that was part of a proposed Walhalla hydroelectric scheme on the Thomson and Aberfeldy Rivers. It was the first hydroelectric scheme proposed in Victoria but did not materialise. Newspaper reports at the time suggest there was considerable local opposition to it.<br />\r\n<br />\r\nThe plan itself is dated 22 June 1895, and was believed to have been originally received by the Victorian Water Supply Department (VA 2787) and later inherited by the State Rivers and Water Supply Commission (VA 723) after the latter agency was created in 1906. No information appears to exist that explains how either agency managed its plans during this period. Markings on the plan clearly establish that the Commission microfilmed it on 12 February 1973. By this stage, or probably because of the microfilming, the plan was allocated the control symbol 70525. VPRS 16621 contains aperture cards for the plans that were copied which includes this plan, captured across three separate cards all numbered 70525 (the cards are housed within VPRS 16621/P1, box 24).<br />\r\n<br />\r\nThe series description for VPRS 16621 indicates that the hard copy plans that had been microfilmed were subsequently culled or retained according to their importance at the time. In 1995 the remaining hardcopy General Plans (which had not been culled after microfilming) were transferred to the newly created Regional Water Authorities i.e. Wimmera-Mallee Rural Water Authority (VA 3749), Southern Rural Water Authority (VA3751), South West Region Water Authority (VA 3753), Gippsland Region Rural Water Authority (VA 3754), Sunraysia Region Rural Water Authority (VA3755), Barwon Region Water Authority (VA 3756), Goulburn-Murray Region Water Authority (VA 3757), and Coliban Region Water Authority (VA 3996). None of these plans are in PROV custody at the time the Walhalla plan was received and it is unclear whether all or any of these authorities have retained the plan numbers numbering originally placed on them. It appears that plans not required/sent to these authorities were destroyed. This particular plan was believed to have been rescued from this fate and was eventually given to a private individual who transferred it to PROV.<br />\r\n<br />\r\nGiven the circumstances of the transfer and the uncertainty about whether the hardcopy plan system still exists, it was decided to register this plan as a series in its own right.&nbsp;<br />\r\n&nbsp;"
+    ],
+    "how_to_use": null,
+    "identifier.PID.id": "EB1F11F6-DC8C-11F1-827D-1390857F8CBA",
+    "identifier.PROV_ACM.id": "VPRS 23041",
+    "jurisdictional_coverage": [
+      "Victoria"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "recordkeeping_system": null,
+    "resp_agency_id": [
+      "5285"
+    ],
+    "resp_agency_title": [
+      "Department of Energy, Environment and Climate Action "
+    ],
+    "resp_agency_title_facet": [
+      "Department of Energy, Environment and Climate Action "
+    ],
+    "responsible_agents.date_ranges": null,
+    "responsible_agents.end_dt": null,
+    "responsible_agents.end_dt_qual": null,
+    "responsible_agents.resp_agency_id": [
+      5285
+    ],
+    "responsible_agents.start_dt": null,
+    "responsible_agents.start_dt_qual": null,
+    "responsible_agents.title": [
+      "Department of Energy, Environment and Climate Action "
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "series_id": "23041",
+    "series_in_custody.date_range": [
+      "1895"
+    ],
+    "series_in_custody.end_dt": [
+      1895
+    ],
+    "series_in_custody.start_dt": [
+      1895
+    ],
+    "start_dt": "1895",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796682674,
+    "title": "Walhalla Hydro-Electric Power Scheme Plan of Reservoir"
   },
   {
     "_id": "5E3D0DFC-DEF1-11F1-922D-C793DFC74948",
