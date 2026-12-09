@@ -1044277,7 +1044277,7 @@
   },
   {
     "_id": "1D5DD4ED-F1AF-11E9-AE98-D1AE2772FE95",
-    "_version_": 1816040165233131520,
+    "_version_": 1884115858561695744,
     "category": "Series",
     "citation": "VPRS 12573",
     "citation_sort": "12573",
@@ -1044336,35 +1044336,30 @@
       "Minutes of meetings were arranged chronologically in sequential meeting number order."
     ],
     "resp_agency_id": [
-      "4968"
+      "5286"
     ],
     "resp_agency_title": [
-      "Public Transport Victoria"
+      "Department of Transport and Planning"
     ],
     "resp_agency_title_facet": [
-      "Public Transport Victoria"
+      "Department of Transport and Planning"
     ],
     "responsible_agents.date_ranges": [
-      "[2012 TO 3000]",
-      "[2015 TO 3000]"
+      "[2023 TO 3000]"
     ],
     "responsible_agents.end_dt": [
-      3000,
       3000
     ],
     "responsible_agents.end_dt_qual": null,
     "responsible_agents.resp_agency_id": [
-      4968,
-      5034
+      5286
     ],
     "responsible_agents.start_dt": [
-      2012,
-      2015
+      2023
     ],
     "responsible_agents.start_dt_qual": null,
     "responsible_agents.title": [
-      "Public Transport Victoria",
-      "Department of Economic Development, Jobs, Transport and Resources"
+      "Department of Transport and Planning"
     ],
     "rights_status": [
       "Open"
@@ -1044382,7 +1044377,7 @@
     "start_dt": "1983",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614291060,
+    "timestamp": 1796766677,
     "title": "Minutes, Corporate Group"
   },
   {
@@ -1068080,7 +1068075,7 @@
   },
   {
     "_id": "2257C9A9-F1AF-11E9-AE98-CF144179A445",
-    "_version_": 1816040168590671872,
+    "_version_": 1884115858558550016,
     "category": "Series",
     "citation": "VPRS 12809",
     "citation_sort": "12809",
@@ -1068149,35 +1068144,30 @@
       "This is an artificially created series comprising collection of records of officers of the Strategic Planning and Development Group. The officers include John Close, Western Longford, Jim North  and John Lind."
     ],
     "resp_agency_id": [
-      "4968"
+      "5286"
     ],
     "resp_agency_title": [
-      "Public Transport Victoria"
+      "Department of Transport and Planning"
     ],
     "resp_agency_title_facet": [
-      "Public Transport Victoria"
+      "Department of Transport and Planning"
     ],
     "responsible_agents.date_ranges": [
-      "[2014 TO 3000]",
-      "[2015 TO 3000]"
+      "[2023 TO 3000]"
     ],
     "responsible_agents.end_dt": [
-      3000,
       3000
     ],
     "responsible_agents.end_dt_qual": null,
     "responsible_agents.resp_agency_id": [
-      4968,
-      5034
+      5286
     ],
     "responsible_agents.start_dt": [
-      2014,
-      2015
+      2023
     ],
     "responsible_agents.start_dt_qual": null,
     "responsible_agents.title": [
-      "Public Transport Victoria",
-      "Department of Economic Development, Jobs, Transport and Resources"
+      "Department of Transport and Planning"
     ],
     "rights_status": [
       "Closed",
@@ -1068196,7 +1068186,7 @@
     "start_dt": "1978",
     "start_dt_qual": "?",
     "status": "Published",
-    "timestamp": 1614291368,
+    "timestamp": 1796766644,
     "title": "General Files, Corporate Development Division"
   },
   {
@@ -1069301,7 +1069291,7 @@
   },
   {
     "_id": "2267F654-F1AF-11E9-AE98-9FBD0306C116",
-    "_version_": 1816040168699723776,
+    "_version_": 1884115858557501440,
     "category": "Series",
     "citation": "VPRS 12820",
     "citation_sort": "12820",
@@ -1069355,35 +1069345,30 @@
     ],
     "recordkeeping_system": null,
     "resp_agency_id": [
-      "4968"
+      "5286"
     ],
     "resp_agency_title": [
-      "Public Transport Victoria"
+      "Department of Transport and Planning"
     ],
     "resp_agency_title_facet": [
-      "Public Transport Victoria"
+      "Department of Transport and Planning"
     ],
     "responsible_agents.date_ranges": [
-      "[2014 TO 3000]",
-      "[2015 TO 3000]"
+      "[2023 TO 3000]"
     ],
     "responsible_agents.end_dt": [
-      3000,
       3000
     ],
     "responsible_agents.end_dt_qual": null,
     "responsible_agents.resp_agency_id": [
-      4968,
-      5034
+      5286
     ],
     "responsible_agents.start_dt": [
-      2014,
-      2015
+      2023
     ],
     "responsible_agents.start_dt_qual": null,
     "responsible_agents.title": [
-      "Public Transport Victoria",
-      "Department of Economic Development, Jobs, Transport and Resources"
+      "Department of Transport and Planning"
     ],
     "rights_status": [
       "Closed"
@@ -1069401,7 +1069386,7 @@
     "start_dt": "1983",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614291390,
+    "timestamp": 1796766621,
     "title": "General Subject Files, Chairman"
   },
   {
@@ -1127705,7 +1127690,7 @@
   },
   {
     "_id": "2E645976-F1AF-11E9-AE98-8D247542F142",
-    "_version_": 1816040165254103040,
+    "_version_": 1884115858562744320,
     "category": "Series",
     "citation": "VPRS 13417",
     "citation_sort": "13417",
@@ -1127764,35 +1127749,30 @@
       "This is an artificially created series."
     ],
     "resp_agency_id": [
-      "4968"
+      "5286"
     ],
     "resp_agency_title": [
-      "Public Transport Victoria"
+      "Department of Transport and Planning"
     ],
     "resp_agency_title_facet": [
-      "Public Transport Victoria"
+      "Department of Transport and Planning"
     ],
     "responsible_agents.date_ranges": [
-      "[2014 TO 3000]",
-      "[2015 TO 3000]"
+      "[2023 TO 3000]"
     ],
     "responsible_agents.end_dt": [
-      3000,
       3000
     ],
     "responsible_agents.end_dt_qual": null,
     "responsible_agents.resp_agency_id": [
-      4968,
-      5034
+      5286
     ],
     "responsible_agents.start_dt": [
-      2014,
-      2015
+      2023
     ],
     "responsible_agents.start_dt_qual": null,
     "responsible_agents.title": [
-      "Public Transport Victoria",
-      "Department of Economic Development, Jobs, Transport and Resources"
+      "Department of Transport and Planning"
     ],
     "rights_status": [
       "Closed",
@@ -1127811,7 +1127791,7 @@
     "start_dt": "1983",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614291063,
+    "timestamp": 1796766708,
     "title": "General Files, Financial Reports and Manuals, Finance and Administration"
   },
   {
@@ -1129820,7 +1129800,7 @@
   },
   {
     "_id": "2E837A4B-F1AF-11E9-AE98-3F7F5A840E31",
-    "_version_": 1816040165360009216,
+    "_version_": 1884115858560647168,
     "category": "Series",
     "citation": "VPRS 13438",
     "citation_sort": "13438",
@@ -1129884,35 +1129864,30 @@
       "Files were arranged under a double number filing sequence. For example, 300.00 Infrastructure Management Division - General, 300.01 Briefing Notes and Correspondence, etc.<br/><br/>At the time of transfer (November 2002) no index was located.  Further research is required to document the record keeping system."
     ],
     "resp_agency_id": [
-      "4968"
+      "5286"
     ],
     "resp_agency_title": [
-      "Public Transport Victoria"
+      "Department of Transport and Planning"
     ],
     "resp_agency_title_facet": [
-      "Public Transport Victoria"
+      "Department of Transport and Planning"
     ],
     "responsible_agents.date_ranges": [
-      "[2014 TO 3000]",
-      "[2015 TO 3000]"
+      "[2023 TO 3000]"
     ],
     "responsible_agents.end_dt": [
-      3000,
       3000
     ],
     "responsible_agents.end_dt_qual": null,
     "responsible_agents.resp_agency_id": [
-      4968,
-      5034
+      5286
     ],
     "responsible_agents.start_dt": [
-      2014,
-      2015
+      2023
     ],
     "responsible_agents.start_dt_qual": null,
     "responsible_agents.title": [
-      "Public Transport Victoria",
-      "Department of Economic Development, Jobs, Transport and Resources"
+      "Department of Transport and Planning"
     ],
     "rights_status": [
       "Closed",
@@ -1129931,7 +1129906,7 @@
     "start_dt": "1979",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614291073,
+    "timestamp": 1796766662,
     "title": "General Managers' Files, Engineering Services,  Infrastructure Division, Two Number System"
   },
   {
@@ -1510155,15 +1510130,15 @@
   },
   {
     "_id": "81E4D853-F1AF-11E9-AE98-812E589BA841",
-    "_version_": 1884025260400967680,
+    "_version_": 1884115857900044288,
     "category": "Series",
     "citation": "VPRS 17541",
     "citation_sort": "17541",
     "contents.date_range": [
-      "[2011 TO 2012]"
+      "[2011 TO 2013]"
     ],
     "contents.end_dt": [
-      2012
+      2013
     ],
     "contents.start_dt": [
       2011
@@ -1510239,10 +1510214,10 @@
     ],
     "series_id": "17541",
     "series_in_custody.date_range": [
-      "[2011 TO 2012]"
+      "[2011 TO 2013]"
     ],
     "series_in_custody.end_dt": [
-      2012
+      2013
     ],
     "series_in_custody.start_dt": [
       2011
@@ -1510250,12 +1510225,12 @@
     "start_dt": "2010",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1796703434,
+    "timestamp": 1796758893,
     "title": "Departmental Cabinet-in-Confidence Working Records, Baillieu Government [Manufacturing, Exports and Trade]"
   },
   {
     "_id": "81E5E9C4-F1AF-11E9-AE98-DB015F031B11",
-    "_version_": 1816040175820603392,
+    "_version_": 1884115857903190016,
     "category": "Series",
     "citation": "VPRS 17542",
     "citation_sort": "17542",
@@ -1510299,7 +1510274,7 @@
     "entity": "Record",
     "format": "Physical",
     "function_content": [
-      "This series comprises of Cabinet-in-Confidence records related to a specific Ministerial Portfolio created within a Department / Agency to assist:<br/><br/>- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br/><br/>- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br/><br/>Cabinet-in-Confidence related papers include:<br/><br/>- any original,  draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br/>- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br/><br/>Examples include:<br/>- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br/>- Ministerial briefing notes, memos or speaking notes,<br/>- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br/>- relevant legal opinions,<br/>- correspondence identifying Cabinet-in-Confidence information,<br/>- internal distribution lists for Cabinet-in-Confidence material,  and<br/>- Cabinet or Cabinet Committee memberships and meeting schedules.<br/><br/>For Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br/><br/>Note: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series)."
+      "This series comprises of Cabinet-in-Confidence records related to a specific Ministerial Portfolio created within a Department / Agency to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nThis portfolio was created by the newly elected Baillieu Government in December 2010 (Victorian Government Gazette S485 2/12/2010). It ceased after the defeat of the Napthine Government in 2014."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1510311,7 +1510286,7 @@
       "North Melbourne"
     ],
     "recordkeeping_system": [
-      "The Departmental Cabinet-in-Confidence Records series of the Baillieu/Napthine Government have been arranged according to Ministerial Portfolios, with a separate series for each portfolio.  Some series contain digital records.    Departmental Cabinet-in-Confidence Records typically were managed within the Department's electronic and document records management system.  These systems varied from Department to Department."
+      "The Departmental Cabinet-in-Confidence Records series of the Baillieu/Napthine Government have been arranged according to Ministerial Portfolios, with a separate series for each portfolio. Some series contain digital records. Departmental Cabinet-in-Confidence Records typically were managed within the Department&#39;s electronic and document records management system. These systems varied from Department to Department."
     ],
     "resp_agency_id": [
       "2989"
@@ -1510355,12 +1510330,12 @@
     "start_dt": "2010",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614292253,
+    "timestamp": 1796759046,
     "title": "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Aviation Industry]"
   },
   {
     "_id": "81E74955-F1AF-11E9-AE98-FD618B224672",
-    "_version_": 1842898012219637760,
+    "_version_": 1884115857904238592,
     "category": "Series",
     "citation": "VPRS 17543",
     "citation_sort": "17543",
@@ -1510404,7 +1510379,7 @@
     "entity": "Record",
     "format": "Digital and physical",
     "function_content": [
-      "This series comprises of Cabinet-in-Confidence records related to a specific Ministerial Portfolio created within a Department / Agency to assist:<br/><br/>- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br/><br/>- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br/><br/>Cabinet-in-Confidence related papers include:<br/><br/>- any original,  draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br/>- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br/><br/>Examples include:<br/>- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br/>- Ministerial briefing notes, memos or speaking notes,<br/>- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br/>- relevant legal opinions,<br/>- correspondence identifying Cabinet-in-Confidence information,<br/>- internal distribution lists for Cabinet-in-Confidence material,  and<br/>- Cabinet or Cabinet Committee memberships and meeting schedules.<br/><br/>For Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br/><br/>Note: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series)."
+      "This series comprises of Cabinet-in-Confidence records related to a specific Ministerial Portfolio created within a Department / Agency to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nThis portfolio was created by the newly elected Baillieu Government in December 2010 (Victorian Government Gazette S485 2/12/2010). It ceased after the defeat of the Napthine Government in 2014."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1510416,7 +1510391,7 @@
       "North Melbourne"
     ],
     "recordkeeping_system": [
-      "The Departmental Cabinet-in-Confidence Records series of the Baillieu/Napthine Government have been arranged according to Ministerial Portfolios, with a separate series for each portfolio.  Some series contain digital records.    Departmental Cabinet-in-Confidence Records typically were managed within the Department's electronic and document records management system.  These systems varied from Department to Department."
+      "The Departmental Cabinet-in-Confidence Records series of the Baillieu/Napthine Government have been arranged according to Ministerial Portfolios, with a separate series for each portfolio. Some series contain digital records. Departmental Cabinet-in-Confidence Records typically were managed within the Department&#39;s electronic and document records management system. These systems varied from Department to Department."
     ],
     "resp_agency_id": [
       "2989"
@@ -1510460,7 +1510435,7 @@
     "start_dt": "2010",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1757498408,
+    "timestamp": 1796759161,
     "title": "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Regional and Rural Development]"
   },
   {

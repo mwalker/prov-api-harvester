@@ -345571,7 +345571,7 @@
   },
   {
     "_id": "31855320-F1B0-11E9-AE98-03C129E748F5",
-    "_version_": 1816040181837332481,
+    "_version_": 1884115857902141440,
     "category": "Consignment",
     "citation": "VPRS 5332/P0000",
     "citation_sort": "0000VPRS 5332/P0000",
@@ -345583,23 +345583,19 @@
     "contents.end_dt": [
       1980
     ],
-    "contents.end_dt_qual": [
-      "?"
-    ],
+    "contents.end_dt_qual": null,
     "contents.start_dt": [
       1855
     ],
-    "contents.start_dt_qual": [
-      "?"
-    ],
-    "control_symbol_from": null,
-    "control_symbol_to": null,
+    "contents.start_dt_qual": null,
+    "control_symbol_from": "1855/443",
+    "control_symbol_to": "1980/1856",
     "date_range": [
       "[1855 TO 1980]"
     ],
     "description": null,
     "end_dt": "1980",
-    "end_dt_qual": null,
+    "end_dt_qual": "?",
     "entity": "Record",
     "format": "Physical",
     "identifier.PID.id": "31855320-F1B0-11E9-AE98-03C129E748F5",
@@ -345608,7 +345604,7 @@
       "VPRS5332"
     ],
     "is_part_of_series.title": [
-      "Execution Books"
+      "Civil Execution Books"
     ],
     "location": [
       "North Melbourne"
@@ -345617,19 +345613,18 @@
       "VPRS5332"
     ],
     "parents.titles": [
-      "Execution Books"
+      "Civil Execution Books"
     ],
     "quantity": [
       60
     ],
     "rights_status": [
-      "Not set",
       "Open"
     ],
     "start_dt": "1855",
-    "start_dt_qual": null,
+    "start_dt_qual": "?",
     "status": "Published",
-    "timestamp": 1614299027,
+    "timestamp": 1796758977,
     "title": "Consignment 5332/P0000"
   },
   {
@@ -352477,7 +352472,7 @@
   },
   {
     "_id": "34910CFF-F1B0-11E9-AE98-1FAB74645CD7",
-    "_version_": 1877959038675714048,
+    "_version_": 1884115860065353728,
     "category": "Consignment",
     "citation": "VPRS 5443/P0000",
     "citation_sort": "0000VPRS 5443/P0000",
@@ -352510,7 +352505,7 @@
       "VPRS5443"
     ],
     "is_part_of_series.title": [
-      "Pleasant Creek Cross Reef Mining Company Wages and Receipt Books"
+      "Pleasant Creek Cross Reef Mining Company Wages and Receipt Books [CANCELLED, SEE VPRS 5430/C1]"
     ],
     "location": [
       "North Melbourne"
@@ -352519,7 +352514,7 @@
       "VPRS5443"
     ],
     "parents.titles": [
-      "Pleasant Creek Cross Reef Mining Company Wages and Receipt Books"
+      "Pleasant Creek Cross Reef Mining Company Wages and Receipt Books [CANCELLED, SEE VPRS 5430/C1]"
     ],
     "quantity": [
       1
@@ -352530,7 +352525,7 @@
     "start_dt": "1869",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1790904907,
+    "timestamp": 1796790288,
     "title": "Consignment 5443/P0000"
   },
   {
@@ -888172,6 +888167,64 @@
     "title": "Consignment 11935/P0004"
   },
   {
+    "_id": "8F306494-D98F-11F1-827D-B5D36C4AA2A1",
+    "_version_": 1884115859735052289,
+    "category": "Consignment",
+    "citation": "VPRS 11936/C1",
+    "citation_sort": "0000VPRS 11936/C1",
+    "consignment_category": "AMS",
+    "consignment_id": "C1",
+    "contents.date_range": [
+      "1982"
+    ],
+    "contents.end_dt": [
+      1982
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      1982
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "1982"
+    ],
+    "description": null,
+    "end_dt": "1982",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "identifier.PID.id": "8F306494-D98F-11F1-827D-B5D36C4AA2A1",
+    "identifier.PROV_ACM.id": "VPRS 11936/C1",
+    "is_part_of_series.id": [
+      "VPRS11936"
+    ],
+    "is_part_of_series.title": [
+      "Cabinet Committee Records, Cain/Kirner Government"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS11936"
+    ],
+    "parents.titles": [
+      "Cabinet Committee Records, Cain/Kirner Government"
+    ],
+    "quantity": [
+      2
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "start_dt": "1982",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796783242,
+    "title": "Consignment 11936/C1"
+  },
+  {
     "_id": "0A3A506B-F1B1-11E9-AE98-C3B8E1C22E95",
     "_version_": 1853131707518025729,
     "category": "Consignment",
@@ -1086001,6 +1086054,64 @@
     "title": "Consignment 14564/P0001"
   },
   {
+    "_id": "2D71287A-D8CA-11F1-827D-C714E61389CD",
+    "_version_": 1884115859736100865,
+    "category": "Consignment",
+    "citation": "VPRS 14565/C2",
+    "citation_sort": "0000VPRS 14565/C2",
+    "consignment_category": "AMS",
+    "consignment_id": "C2",
+    "contents.date_range": [
+      "[1994 TO 1998]"
+    ],
+    "contents.end_dt": [
+      1998
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      1994
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[1994 TO 1998]"
+    ],
+    "description": "Estray mailed to Charlie Farrugia, Senior Collection Advisor by Sam Bateman, Bureau of Meteorology in January 2026.",
+    "end_dt": "1998",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "identifier.PID.id": "2D71287A-D8CA-11F1-827D-C714E61389CD",
+    "identifier.PROV_ACM.id": "VPRS 14565/C2",
+    "is_part_of_series.id": [
+      "VPRS14565"
+    ],
+    "is_part_of_series.title": [
+      "General Correspondence Files, Annual Single Number System II"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS14565"
+    ],
+    "parents.titles": [
+      "General Correspondence Files, Annual Single Number System II"
+    ],
+    "quantity": [
+      3
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "start_dt": "1994",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796784459,
+    "title": "Consignment 14565/C2 Estray mailed to Charlie Farrugia, Senior Collection Advisor by Sam Bateman, Bureau of Meteorology in January 2026."
+  },
+  {
     "_id": "5F8BBEAB-F1B1-11E9-AE98-85D78F999C46",
     "_version_": 1816040204679512064,
     "category": "Consignment",
@@ -1142323,6 +1142434,64 @@
     "status": "Published",
     "timestamp": 1614301055,
     "title": "Consignment 15611/P0001"
+  },
+  {
+    "_id": "7C1002A4-F1B1-11E9-AE98-3D7C68797AB9",
+    "_version_": 1884115859737149440,
+    "category": "Consignment",
+    "citation": "VPRS 15612/P0001",
+    "citation_sort": "0000VPRS 15612/P0001",
+    "consignment_category": "AMS ACM",
+    "consignment_id": "P0001",
+    "contents.date_range": [
+      "[1982 TO 1983]"
+    ],
+    "contents.end_dt": [
+      1983
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      1982
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": "401",
+    "control_symbol_to": "3035",
+    "date_range": [
+      "[1982 TO 1983]"
+    ],
+    "description": null,
+    "end_dt": "1983",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "identifier.PID.id": "7C1002A4-F1B1-11E9-AE98-3D7C68797AB9",
+    "identifier.PROV_ACM.id": "VPRS 15612/P0001",
+    "is_part_of_series.id": [
+      "VPRS15612"
+    ],
+    "is_part_of_series.title": [
+      "Building Approval Register"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS15612"
+    ],
+    "parents.titles": [
+      "Building Approval Register"
+    ],
+    "quantity": [
+      1
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "start_dt": "1982",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796787301,
+    "title": "Consignment 15612/P0001"
   },
   {
     "_id": "7C116235-F1B1-11E9-AE98-B93BBF9CAB98",
@@ -1267254,7 +1267423,7 @@
   },
   {
     "_id": "B84C8A06-F1B1-11E9-AE98-55CEC1594828",
-    "_version_": 1816040212416954368,
+    "_version_": 1884115857906335745,
     "category": "Consignment",
     "citation": "VPRS 17543/P0005",
     "citation_sort": "0000VPRS 17543/P0005",
@@ -1267276,7 +1267445,7 @@
     "date_range": [
       "[2010 TO 2013]"
     ],
-    "description": null,
+    "description": "Records transferred from the Department of Transport, Planning and Local Infrastructure",
     "end_dt": "2013",
     "end_dt_qual": null,
     "entity": "Record",
@@ -1267305,8 +1267474,8 @@
     "start_dt": "2010",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614302469,
-    "title": "Consignment 17543/P0005"
+    "timestamp": 1796759458,
+    "title": "Consignment 17543/P0005 Records transferred from the Department of Transport, Planning and Local Infrastructure"
   },
   {
     "_id": "B84DE997-F1B1-11E9-AE98-BDFCA15779F2",
