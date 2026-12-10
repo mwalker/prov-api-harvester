@@ -329925,8 +329925,214 @@
     "title": "Sand And Gravel Licence Receipt Butts"
   },
   {
+    "_id": "7AAE7DF0-F1AE-11E9-AE98-47F9ED00FF59",
+    "_version_": 1884206454733275136,
+    "category": "Series",
+    "citation": "VPRS 4432",
+    "citation_sort": "04432",
+    "contents.date_range": null,
+    "contents.end_dt": null,
+    "contents.start_dt": null,
+    "creating_agents.creating_agency_id": [
+      869
+    ],
+    "creating_agents.date_ranges": [
+      "[1753 TO 3000]"
+    ],
+    "creating_agents.end_dt": [
+      3000
+    ],
+    "creating_agents.end_dt_qual": null,
+    "creating_agents.start_dt": [
+      1753
+    ],
+    "creating_agents.start_dt_qual": null,
+    "creating_agents.title": [
+      "Public Works Department, Ballarat"
+    ],
+    "date_descriptor": null,
+    "date_range": [
+      "[1899 TO 1938]"
+    ],
+    "end_dt": "1938",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "function_content": [
+      "These records were received with minimal documentation. The plans in this series appear to be Public Works Department records. Further research is required to establish exact function and content of the plans."
+    ],
+    "how_to_use": null,
+    "identifier.PID.id": "7AAE7DF0-F1AE-11E9-AE98-47F9ED00FF59",
+    "identifier.PROV_ACM.id": "VPRS 4432",
+    "jurisdictional_coverage": null,
+    "location": [
+      "North Melbourne"
+    ],
+    "recordkeeping_system": null,
+    "resp_agency_id": null,
+    "resp_agency_title": null,
+    "resp_agency_title_facet": null,
+    "responsible_agents.date_ranges": null,
+    "responsible_agents.end_dt": null,
+    "responsible_agents.end_dt_qual": null,
+    "responsible_agents.resp_agency_id": null,
+    "responsible_agents.start_dt": null,
+    "responsible_agents.start_dt_qual": null,
+    "responsible_agents.title": null,
+    "rights_status": [
+      "Open"
+    ],
+    "series_id": "4432",
+    "series_in_custody.date_range": null,
+    "series_in_custody.end_dt": null,
+    "series_in_custody.start_dt": null,
+    "start_dt": "1899",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796870479,
+    "title": "Evansford School Plans"
+  },
+  {
+    "_id": "7AAFDD81-F1AE-11E9-AE98-D3137705EA29",
+    "_version_": 1884206454713352193,
+    "category": "Series",
+    "citation": "VPRS 4433",
+    "citation_sort": "04433",
+    "contents.date_range": null,
+    "contents.end_dt": null,
+    "contents.start_dt": null,
+    "creating_agents.creating_agency_id": [
+      869
+    ],
+    "creating_agents.date_ranges": [
+      "[1753 TO 3000]"
+    ],
+    "creating_agents.end_dt": [
+      3000
+    ],
+    "creating_agents.end_dt_qual": null,
+    "creating_agents.start_dt": [
+      1753
+    ],
+    "creating_agents.start_dt_qual": null,
+    "creating_agents.title": [
+      "Public Works Department, Ballarat"
+    ],
+    "date_descriptor": null,
+    "date_range": [
+      "[1939 TO 1951]"
+    ],
+    "end_dt": "1951",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "function_content": [
+      "These records were received with minimal documentation. The plans in this series appear to be Public Works Department records. Further research is required to establish exact function and content of the plans."
+    ],
+    "how_to_use": null,
+    "identifier.PID.id": "7AAFDD81-F1AE-11E9-AE98-D3137705EA29",
+    "identifier.PROV_ACM.id": "VPRS 4433",
+    "jurisdictional_coverage": [
+      "Victoria"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "recordkeeping_system": null,
+    "resp_agency_id": null,
+    "resp_agency_title": null,
+    "resp_agency_title_facet": null,
+    "responsible_agents.date_ranges": null,
+    "responsible_agents.end_dt": null,
+    "responsible_agents.end_dt_qual": null,
+    "responsible_agents.resp_agency_id": null,
+    "responsible_agents.start_dt": null,
+    "responsible_agents.start_dt_qual": null,
+    "responsible_agents.title": null,
+    "rights_status": [
+      "Open"
+    ],
+    "series_id": "4433",
+    "series_in_custody.date_range": null,
+    "series_in_custody.end_dt": null,
+    "series_in_custody.start_dt": null,
+    "start_dt": "1939",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796869209,
+    "title": "Arnold Bridge School Plans"
+  },
+  {
+    "_id": "7AB311D3-F1AE-11E9-AE98-137F7144C65F",
+    "_version_": 1884206454723837952,
+    "category": "Series",
+    "citation": "VPRS 4435",
+    "citation_sort": "04435",
+    "contents.date_range": null,
+    "contents.end_dt": null,
+    "contents.start_dt": null,
+    "creating_agents.creating_agency_id": [
+      869
+    ],
+    "creating_agents.date_ranges": [
+      "[1753 TO 3000]"
+    ],
+    "creating_agents.end_dt": [
+      3000
+    ],
+    "creating_agents.end_dt_qual": null,
+    "creating_agents.start_dt": [
+      1753
+    ],
+    "creating_agents.start_dt_qual": null,
+    "creating_agents.title": [
+      "Public Works Department, Ballarat"
+    ],
+    "date_descriptor": null,
+    "date_range": [
+      "[1926 TO 1936]"
+    ],
+    "end_dt": "1936",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "function_content": [
+      "These records were received with minimal documentation. The plans in this series appear to be Public Works Department records. Further research is required to establish exact function and content of the plans."
+    ],
+    "how_to_use": null,
+    "identifier.PID.id": "7AB311D3-F1AE-11E9-AE98-137F7144C65F",
+    "identifier.PROV_ACM.id": "VPRS 4435",
+    "jurisdictional_coverage": null,
+    "location": [
+      "North Melbourne"
+    ],
+    "recordkeeping_system": null,
+    "resp_agency_id": null,
+    "resp_agency_title": null,
+    "resp_agency_title_facet": null,
+    "responsible_agents.date_ranges": null,
+    "responsible_agents.end_dt": null,
+    "responsible_agents.end_dt_qual": null,
+    "responsible_agents.resp_agency_id": null,
+    "responsible_agents.start_dt": null,
+    "responsible_agents.start_dt_qual": null,
+    "responsible_agents.title": null,
+    "rights_status": [
+      "Open"
+    ],
+    "series_id": "4435",
+    "series_in_custody.date_range": null,
+    "series_in_custody.end_dt": null,
+    "series_in_custody.start_dt": null,
+    "start_dt": "1926",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796869820,
+    "title": "Cape Cope School Plans"
+  },
+  {
     "_id": "7AB5F805-F1AE-11E9-AE98-D138B168F91C",
-    "_version_": 1816040149706866688,
+    "_version_": 1884206454703915008,
     "category": "Series",
     "citation": "VPRS 4437",
     "citation_sort": "04437",
@@ -329948,13 +330154,17 @@
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Physical",
-    "function_content": null,
+    "function_content": [
+      "These records were received with minimal documentation. The plans in this series appear to be Public Works Department records. Further research is required to establish exact function and content of the plans.<br />\r\n&nbsp;"
+    ],
     "how_to_use": null,
     "identifier.PID.id": "7AB5F805-F1AE-11E9-AE98-D138B168F91C",
     "identifier.PROV_ACM.id": "VPRS 4437",
-    "jurisdictional_coverage": null,
+    "jurisdictional_coverage": [
+      "Victoria"
+    ],
     "location": [
-      "Ballarat"
+      "North Melbourne"
     ],
     "recordkeeping_system": null,
     "resp_agency_id": null,
@@ -329977,8 +330187,282 @@
     "start_dt": "1753",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614289827,
+    "timestamp": 1796869053,
     "title": "Amphitheatre School Plans"
+  },
+  {
+    "_id": "7AB77EA6-F1AE-11E9-AE98-31686C5419D5",
+    "_version_": 1884206454735372289,
+    "category": "Series",
+    "citation": "VPRS 4438",
+    "citation_sort": "04438",
+    "contents.date_range": null,
+    "contents.end_dt": null,
+    "contents.start_dt": null,
+    "creating_agents.creating_agency_id": [
+      869
+    ],
+    "creating_agents.date_ranges": [
+      "[1753 TO 3000]"
+    ],
+    "creating_agents.end_dt": [
+      3000
+    ],
+    "creating_agents.end_dt_qual": null,
+    "creating_agents.start_dt": [
+      1753
+    ],
+    "creating_agents.start_dt_qual": null,
+    "creating_agents.title": [
+      "Public Works Department, Ballarat"
+    ],
+    "date_descriptor": null,
+    "date_range": [
+      "[1918 TO 1971]"
+    ],
+    "end_dt": "1971",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "function_content": [
+      "These records were received with minimal documentation. The plans in this series appear to be Public Works Department records. Further research is required to establish exact function and content of the plans."
+    ],
+    "how_to_use": null,
+    "identifier.PID.id": "7AB77EA6-F1AE-11E9-AE98-31686C5419D5",
+    "identifier.PROV_ACM.id": "VPRS 4438",
+    "jurisdictional_coverage": null,
+    "location": [
+      "North Melbourne"
+    ],
+    "recordkeeping_system": null,
+    "resp_agency_id": null,
+    "resp_agency_title": null,
+    "resp_agency_title_facet": null,
+    "responsible_agents.date_ranges": null,
+    "responsible_agents.end_dt": null,
+    "responsible_agents.end_dt_qual": null,
+    "responsible_agents.resp_agency_id": null,
+    "responsible_agents.start_dt": null,
+    "responsible_agents.start_dt_qual": null,
+    "responsible_agents.title": null,
+    "rights_status": [
+      "Open"
+    ],
+    "series_id": "4438",
+    "series_in_custody.date_range": null,
+    "series_in_custody.end_dt": null,
+    "series_in_custody.start_dt": null,
+    "start_dt": "1918",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796870888,
+    "title": "Lexton School Plans"
+  },
+  {
+    "_id": "7AB8DE37-F1AE-11E9-AE98-85A735D62872",
+    "_version_": 1884206454696574976,
+    "category": "Series",
+    "citation": "VPRS 4439",
+    "citation_sort": "04439",
+    "contents.date_range": null,
+    "contents.end_dt": null,
+    "contents.start_dt": null,
+    "creating_agents.creating_agency_id": [
+      869
+    ],
+    "creating_agents.date_ranges": [
+      "[1753 TO 3000]"
+    ],
+    "creating_agents.end_dt": [
+      3000
+    ],
+    "creating_agents.end_dt_qual": null,
+    "creating_agents.start_dt": [
+      1753
+    ],
+    "creating_agents.start_dt_qual": null,
+    "creating_agents.title": [
+      "Public Works Department, Ballarat"
+    ],
+    "date_descriptor": null,
+    "date_range": [
+      "[1915 TO 1958]"
+    ],
+    "end_dt": "1958",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "function_content": [
+      "These records were received with minimal documentation. The plans in this series appear to be Public Works Department records. Further research is required to establish exact function and content of the plans."
+    ],
+    "how_to_use": null,
+    "identifier.PID.id": "7AB8DE37-F1AE-11E9-AE98-85A735D62872",
+    "identifier.PROV_ACM.id": "VPRS 4439",
+    "jurisdictional_coverage": null,
+    "location": [
+      "North Melbourne"
+    ],
+    "recordkeeping_system": null,
+    "resp_agency_id": null,
+    "resp_agency_title": null,
+    "resp_agency_title_facet": null,
+    "responsible_agents.date_ranges": null,
+    "responsible_agents.end_dt": null,
+    "responsible_agents.end_dt_qual": null,
+    "responsible_agents.resp_agency_id": null,
+    "responsible_agents.start_dt": null,
+    "responsible_agents.start_dt_qual": null,
+    "responsible_agents.title": null,
+    "rights_status": [
+      "Open"
+    ],
+    "series_id": "4439",
+    "series_in_custody.date_range": null,
+    "series_in_custody.end_dt": null,
+    "series_in_custody.start_dt": null,
+    "start_dt": "1915",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796868018,
+    "title": "Majorca School Plans"
+  },
+  {
+    "_id": "7ABA64D8-F1AE-11E9-AE98-614BAE0D55ED",
+    "_version_": 1884206454728032256,
+    "category": "Series",
+    "citation": "VPRS 4440",
+    "citation_sort": "04440",
+    "contents.date_range": null,
+    "contents.end_dt": null,
+    "contents.start_dt": null,
+    "creating_agents.creating_agency_id": [
+      869
+    ],
+    "creating_agents.date_ranges": [
+      "[1753 TO 3000]"
+    ],
+    "creating_agents.end_dt": [
+      3000
+    ],
+    "creating_agents.end_dt_qual": null,
+    "creating_agents.start_dt": [
+      1753
+    ],
+    "creating_agents.start_dt_qual": null,
+    "creating_agents.title": [
+      "Public Works Department, Ballarat"
+    ],
+    "date_descriptor": null,
+    "date_range": [
+      "1922"
+    ],
+    "end_dt": "1922",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "function_content": [
+      "These records were received with minimal documentation. The plans in this series appear to be Public Works Department records. Further research is required to establish exact function and content of the plans."
+    ],
+    "how_to_use": null,
+    "identifier.PID.id": "7ABA64D8-F1AE-11E9-AE98-614BAE0D55ED",
+    "identifier.PROV_ACM.id": "VPRS 4440",
+    "jurisdictional_coverage": null,
+    "location": [
+      "North Melbourne"
+    ],
+    "recordkeeping_system": null,
+    "resp_agency_id": null,
+    "resp_agency_title": null,
+    "resp_agency_title_facet": null,
+    "responsible_agents.date_ranges": null,
+    "responsible_agents.end_dt": null,
+    "responsible_agents.end_dt_qual": null,
+    "responsible_agents.resp_agency_id": null,
+    "responsible_agents.start_dt": null,
+    "responsible_agents.start_dt_qual": null,
+    "responsible_agents.title": null,
+    "rights_status": [
+      "Open"
+    ],
+    "series_id": "4440",
+    "series_in_custody.date_range": null,
+    "series_in_custody.end_dt": null,
+    "series_in_custody.start_dt": null,
+    "start_dt": "1922",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796870131,
+    "title": "Coonooer West School Plans"
+  },
+  {
+    "_id": "7ABBC469-F1AE-11E9-AE98-CB473C2871E3",
+    "_version_": 1884206454742712320,
+    "category": "Series",
+    "citation": "VPRS 4441",
+    "citation_sort": "04441",
+    "contents.date_range": null,
+    "contents.end_dt": null,
+    "contents.start_dt": null,
+    "creating_agents.creating_agency_id": [
+      869
+    ],
+    "creating_agents.date_ranges": [
+      "[1753 TO 3000]"
+    ],
+    "creating_agents.end_dt": [
+      3000
+    ],
+    "creating_agents.end_dt_qual": null,
+    "creating_agents.start_dt": [
+      1753
+    ],
+    "creating_agents.start_dt_qual": null,
+    "creating_agents.title": [
+      "Public Works Department, Ballarat"
+    ],
+    "date_descriptor": null,
+    "date_range": [
+      "[1924 TO 1954]"
+    ],
+    "end_dt": "1954",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "function_content": [
+      "These records were received with minimal documentation. The plans in this series appear to be Public Works Department records. Further research is required to establish exact function and content of the plans."
+    ],
+    "how_to_use": null,
+    "identifier.PID.id": "7ABBC469-F1AE-11E9-AE98-CB473C2871E3",
+    "identifier.PROV_ACM.id": "VPRS 4441",
+    "jurisdictional_coverage": [
+      "Victoria"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "recordkeeping_system": null,
+    "resp_agency_id": null,
+    "resp_agency_title": null,
+    "resp_agency_title_facet": null,
+    "responsible_agents.date_ranges": null,
+    "responsible_agents.end_dt": null,
+    "responsible_agents.end_dt_qual": null,
+    "responsible_agents.resp_agency_id": null,
+    "responsible_agents.start_dt": null,
+    "responsible_agents.start_dt_qual": null,
+    "responsible_agents.title": null,
+    "rights_status": [
+      "Open"
+    ],
+    "series_id": "4441",
+    "series_in_custody.date_range": null,
+    "series_in_custody.end_dt": null,
+    "series_in_custody.start_dt": null,
+    "start_dt": "1924",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796871127,
+    "title": "Traynor's Lagoon School Plans"
   },
   {
     "_id": "7ABD4B0A-F1AE-11E9-AE98-150FD22DE121",
@@ -412844,13 +413328,19 @@
   },
   {
     "_id": "8EE9EF55-F1AE-11E9-AE98-494F61EA5EC3",
-    "_version_": 1816060721105993729,
+    "_version_": 1884206454611640320,
     "category": "Series",
     "citation": "VPRS 5430",
     "citation_sort": "05430",
-    "contents.date_range": null,
-    "contents.end_dt": null,
-    "contents.start_dt": null,
+    "contents.date_range": [
+      "[1865 TO 1901]"
+    ],
+    "contents.end_dt": [
+      1901
+    ],
+    "contents.start_dt": [
+      1865
+    ],
     "creating_agents.creating_agency_id": [
       917
     ],
@@ -412866,18 +413356,24 @@
     ],
     "creating_agents.start_dt_qual": null,
     "creating_agents.title": [
-      "Stawell Courts"
+      "Stawell Courts (previously known as Pleasant Creek Courts, 1857 \u2013 1870)"
     ],
-    "date_descriptor": null,
+    "date_descriptor": [
+      "Accumulated"
+    ],
     "date_range": [
-      "[1865 TO 1900]"
+      "[1865 TO 1901]"
     ],
-    "end_dt": "1900",
+    "end_dt": "1901",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Physical",
-    "function_content": null,
-    "how_to_use": null,
+    "function_content": [
+      "The title of this series was originally: Mining Company Share Registers.<br />\r\n<br />\r\nA review of the P0 consignment of this series and other mining company records that were serialised into other separate series concluded that these records should all be reserialised as a single series of mining records deposited with the Clerk of the Court of Mines at Stawell Courts, rather than as multiple series.<br />\r\n<br />\r\nFor this reason, all of the records from the P0 consignment of this series (VPRS 5430) and the series list below have been reprocessed into the new C1 consignment of VPRS 5430:<br />\r\nVPRS 5431/P0&nbsp;Mining Company Receipt Registers<br />\r\nVPRS 5432/P0&nbsp;Mining Company Cash Books<br />\r\nVPRS 5433/P0&nbsp;Mining Company Minute Books<br />\r\nVPRS 5434/P0&nbsp;Mining Company Transfer Registers<br />\r\nVPRS 5435/P0&nbsp;Mining Company Journals<br />\r\nVPRS 5436/P0&nbsp;Mining Company Ledgers<br />\r\nVPRS 5437/P0&nbsp;Mining Company Share Payment Call Books<br />\r\nVPRS 5438/P0&nbsp;Mining Company Drainage Book<br />\r\nVPRS 5439/P0&nbsp;Mining Company Day Books<br />\r\nVPRS 5440/P0&nbsp;Mining Company Account Books<br />\r\nVPRS 5441/P0&nbsp;Mining Company Letter Book<br />\r\nVPRS 5442/P0&nbsp;Mining Company Agreements Rules and Regulations<br />\r\nVPRS 5443/P0&nbsp;Pleasant Creek Cross Reef Mining Company Wages and Receipt Books<br />\r\n<br />\r\nAll of the above records were most likely received by the Clerk of the Court of Mines presiding in the location of each company&#39;s operations, which was located at Stawell Courts. These records were most likely deposited with the clerk in the relevant Court of Mines jurisdiction under section 23 or section 70 of the <em>Mining Companies Act 1871</em>. Section 23 required a company&#39;s manager to deposit the company&#39;s register of shareholders and any other books or documents in his possession with the clerk of the local Court of Mines when the company they managed had ceased to carry on business for 6 months without the company being wound up. Section 70 states that when a winding up order is made the property of the company &#39;shall vest in the clerk&#39; of the Court of Mines."
+    ],
+    "how_to_use": [
+      "Consult the records description list which lists the records alphabetically by the name of the respective mining company, and select the record(s) that you would like to view in the reading room."
+    ],
     "identifier.PID.id": "8EE9EF55-F1AE-11E9-AE98-494F61EA5EC3",
     "identifier.PROV_ACM.id": "VPRS 5430",
     "jurisdictional_coverage": [
@@ -412886,15 +413382,17 @@
     "location": [
       "North Melbourne"
     ],
-    "recordkeeping_system": null,
+    "recordkeeping_system": [
+      "The original recordkeeping system is not evident in the extant records, however they most likely would have been deposited with the Clerk of the Court of Mines at Stawell Courts at intervals by mining companies as they were wound up in fulfilment of the provisions of the&nbsp;<em>Mining Companies Act 1871</em>."
+    ],
     "resp_agency_id": [
       "917"
     ],
     "resp_agency_title": [
-      "Stawell Courts"
+      "Stawell Courts (previously known as Pleasant Creek Courts, 1857 \u2013 1870)"
     ],
     "resp_agency_title_facet": [
-      "Stawell Courts"
+      "Stawell Courts (previously known as Pleasant Creek Courts, 1857 \u2013 1870)"
     ],
     "responsible_agents.date_ranges": [
       "[1895 TO 3000]"
@@ -412911,20 +413409,26 @@
     ],
     "responsible_agents.start_dt_qual": null,
     "responsible_agents.title": [
-      "Stawell Courts"
+      "Stawell Courts (previously known as Pleasant Creek Courts, 1857 \u2013 1870)"
     ],
     "rights_status": [
       "Open"
     ],
     "series_id": "5430",
-    "series_in_custody.date_range": null,
-    "series_in_custody.end_dt": null,
-    "series_in_custody.start_dt": null,
+    "series_in_custody.date_range": [
+      "[1865 TO 1901]"
+    ],
+    "series_in_custody.end_dt": [
+      1901
+    ],
+    "series_in_custody.start_dt": [
+      1865
+    ],
     "start_dt": "1865",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1664408477,
-    "title": "Mining Company Share Registers"
+    "timestamp": 1796859178,
+    "title": " Mining Company Records Deposited with the Clerk of the Stawell Court of Mines"
   },
   {
     "_id": "8EEE3518-F1AE-11E9-AE98-2997E92D5E2D",
