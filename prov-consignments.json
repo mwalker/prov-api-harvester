@@ -64969,6 +64969,64 @@
     "title": "Consignment 840/P0000"
   },
   {
+    "_id": "88A69ADF-D8C6-11F1-827D-9D8AD6C59326",
+    "_version_": 1884297050903805952,
+    "category": "Consignment",
+    "citation": "VPRS 841/C1",
+    "citation_sort": "0000VPRS 841/C1",
+    "consignment_category": "AMS",
+    "consignment_id": "C1",
+    "contents.date_range": [
+      "[1904 TO 1905]"
+    ],
+    "contents.end_dt": [
+      1905
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      1904
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[1904 TO 1905]"
+    ],
+    "description": null,
+    "end_dt": "1905",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "identifier.PID.id": "88A69ADF-D8C6-11F1-827D-9D8AD6C59326",
+    "identifier.PROV_ACM.id": "VPRS 841/C1",
+    "is_part_of_series.id": [
+      "VPRS841"
+    ],
+    "is_part_of_series.title": [
+      "Registers of Inward and Outward Communications [also known as Minute Books]"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS841"
+    ],
+    "parents.titles": [
+      "Registers of Inward and Outward Communications [also known as Minute Books]"
+    ],
+    "quantity": [
+      2
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "start_dt": "1904",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796945889,
+    "title": "Consignment 841/C1"
+  },
+  {
     "_id": "B990B4C9-F1AF-11E9-AE98-27CE3A453E4F",
     "_version_": 1816040181984133121,
     "category": "Consignment",
@@ -287198,30 +287256,30 @@
   },
   {
     "_id": "1AA72315-F1B0-11E9-AE98-93FFBEA3A5A1",
-    "_version_": 1816040181728280578,
+    "_version_": 1884297050876542976,
     "category": "Consignment",
     "citation": "VPRS 4432/P0000",
     "citation_sort": "0000VPRS 4432/P0000",
     "consignment_category": "AMS ACM",
     "consignment_id": "P0000",
     "contents.date_range": [
-      "[1753 TO 3000]"
+      "[1899 TO 1938]"
     ],
     "contents.end_dt": [
-      3000
+      1938
     ],
     "contents.end_dt_qual": null,
     "contents.start_dt": [
-      1753
+      1899
     ],
     "contents.start_dt_qual": null,
     "control_symbol_from": null,
     "control_symbol_to": null,
     "date_range": [
-      "[1753 TO 3000]"
+      "[1899 TO 1938]"
     ],
     "description": null,
-    "end_dt": "3000",
+    "end_dt": "1938",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Physical",
@@ -287234,7 +287292,7 @@
       "Evansford School Plans"
     ],
     "location": [
-      "Ballarat"
+      "North Melbourne"
     ],
     "parents.ids": [
       "VPRS4432"
@@ -287248,38 +287306,38 @@
     "rights_status": [
       "Open"
     ],
-    "start_dt": "1753",
+    "start_dt": "1899",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299003,
+    "timestamp": 1796926289,
     "title": "Consignment 4432/P0000"
   },
   {
     "_id": "1AA8A9B6-F1B0-11E9-AE98-33C5A97D8498",
-    "_version_": 1816040181731426306,
+    "_version_": 1884297050874445824,
     "category": "Consignment",
     "citation": "VPRS 4433/P0000",
     "citation_sort": "0000VPRS 4433/P0000",
     "consignment_category": "AMS ACM",
     "consignment_id": "P0000",
     "contents.date_range": [
-      "[1753 TO 3000]"
+      "[1939 TO 1951]"
     ],
     "contents.end_dt": [
-      3000
+      1951
     ],
     "contents.end_dt_qual": null,
     "contents.start_dt": [
-      1753
+      1939
     ],
     "contents.start_dt_qual": null,
     "control_symbol_from": null,
     "control_symbol_to": null,
     "date_range": [
-      "[1753 TO 3000]"
+      "[1939 TO 1951]"
     ],
     "description": null,
-    "end_dt": "3000",
+    "end_dt": "1951",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Physical",
@@ -287292,7 +287350,7 @@
       "Arnold Bridge School Plans"
     ],
     "location": [
-      "Ballarat"
+      "North Melbourne"
     ],
     "parents.ids": [
       "VPRS4433"
@@ -287306,38 +287364,38 @@
     "rights_status": [
       "Open"
     ],
-    "start_dt": "1753",
+    "start_dt": "1939",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299004,
+    "timestamp": 1796926229,
     "title": "Consignment 4433/P0000"
   },
   {
     "_id": "1AAA3057-F1B0-11E9-AE98-6F9E58E68767",
-    "_version_": 1816040181733523456,
+    "_version_": 1884297050875494401,
     "category": "Consignment",
     "citation": "VPRS 4434/P0000",
     "citation_sort": "0000VPRS 4434/P0000",
     "consignment_category": "AMS ACM",
     "consignment_id": "P0000",
     "contents.date_range": [
-      "[1753 TO 3000]"
+      "[1915 TO 1938]"
     ],
     "contents.end_dt": [
-      3000
+      1938
     ],
     "contents.end_dt_qual": null,
     "contents.start_dt": [
-      1753
+      1915
     ],
     "contents.start_dt_qual": null,
     "control_symbol_from": null,
     "control_symbol_to": null,
     "date_range": [
-      "[1753 TO 3000]"
+      "[1915 TO 1938]"
     ],
     "description": null,
-    "end_dt": "3000",
+    "end_dt": "1938",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Physical",
@@ -287350,7 +287408,7 @@
       "Emu School Plans"
     ],
     "location": [
-      "Ballarat"
+      "North Melbourne"
     ],
     "parents.ids": [
       "VPRS4434"
@@ -287364,38 +287422,38 @@
     "rights_status": [
       "Open"
     ],
-    "start_dt": "1753",
+    "start_dt": "1915",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299005,
+    "timestamp": 1796926271,
     "title": "Consignment 4434/P0000"
   },
   {
     "_id": "1AABB6F8-F1B0-11E9-AE98-9385BBA8CB34",
-    "_version_": 1884206454726983681,
+    "_version_": 1884297050874445825,
     "category": "Consignment",
     "citation": "VPRS 4435/P0000",
     "citation_sort": "0000VPRS 4435/P0000",
     "consignment_category": "AMS ACM",
     "consignment_id": "P0000",
     "contents.date_range": [
-      "[1753 TO 3000]"
+      "[1926 TO 1936]"
     ],
     "contents.end_dt": [
-      3000
+      1936
     ],
     "contents.end_dt_qual": null,
     "contents.start_dt": [
-      1753
+      1926
     ],
     "contents.start_dt_qual": null,
     "control_symbol_from": null,
     "control_symbol_to": null,
     "date_range": [
-      "[1753 TO 3000]"
+      "[1926 TO 1936]"
     ],
     "description": null,
-    "end_dt": "3000",
+    "end_dt": "1936",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Physical",
@@ -287422,10 +287480,10 @@
     "rights_status": [
       "Open"
     ],
-    "start_dt": "1753",
+    "start_dt": "1926",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1796869970,
+    "timestamp": 1796926234,
     "title": "Consignment 4435/P0000"
   },
   {
@@ -287546,30 +287604,30 @@
   },
   {
     "_id": "1AB071EB-F1B0-11E9-AE98-5F0E8E1CC5D8",
-    "_version_": 1816040181739814912,
+    "_version_": 1884297050878640128,
     "category": "Consignment",
     "citation": "VPRS 4438/P0000",
     "citation_sort": "0000VPRS 4438/P0000",
     "consignment_category": "AMS ACM",
     "consignment_id": "P0000",
     "contents.date_range": [
-      "[1753 TO 3000]"
+      "[1918 TO 1971]"
     ],
     "contents.end_dt": [
-      3000
+      1971
     ],
     "contents.end_dt_qual": null,
     "contents.start_dt": [
-      1753
+      1918
     ],
     "contents.start_dt_qual": null,
     "control_symbol_from": null,
     "control_symbol_to": null,
     "date_range": [
-      "[1753 TO 3000]"
+      "[1918 TO 1971]"
     ],
     "description": null,
-    "end_dt": "3000",
+    "end_dt": "1971",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Physical",
@@ -287582,7 +287640,7 @@
       "Lexton School Plans"
     ],
     "location": [
-      "Ballarat"
+      "North Melbourne"
     ],
     "parents.ids": [
       "VPRS4438"
@@ -287596,38 +287654,38 @@
     "rights_status": [
       "Open"
     ],
-    "start_dt": "1753",
+    "start_dt": "1918",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299007,
+    "timestamp": 1796926309,
     "title": "Consignment 4438/P0000"
   },
   {
     "_id": "1AB21F9C-F1B0-11E9-AE98-DF01E9554E1E",
-    "_version_": 1816040181739814913,
+    "_version_": 1884297050878640129,
     "category": "Consignment",
     "citation": "VPRS 4439/P0000",
     "citation_sort": "0000VPRS 4439/P0000",
     "consignment_category": "AMS ACM",
     "consignment_id": "P0000",
     "contents.date_range": [
-      "[1753 TO 3000]"
+      "[1915 TO 1958]"
     ],
     "contents.end_dt": [
-      3000
+      1958
     ],
     "contents.end_dt_qual": null,
     "contents.start_dt": [
-      1753
+      1915
     ],
     "contents.start_dt_qual": null,
     "control_symbol_from": null,
     "control_symbol_to": null,
     "date_range": [
-      "[1753 TO 3000]"
+      "[1915 TO 1958]"
     ],
     "description": null,
-    "end_dt": "3000",
+    "end_dt": "1958",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Physical",
@@ -287640,7 +287698,7 @@
       "Majorca School Plans"
     ],
     "location": [
-      "Ballarat"
+      "North Melbourne"
     ],
     "parents.ids": [
       "VPRS4439"
@@ -287654,38 +287712,38 @@
     "rights_status": [
       "Open"
     ],
-    "start_dt": "1753",
+    "start_dt": "1915",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299007,
+    "timestamp": 1796926327,
     "title": "Consignment 4439/P0000"
   },
   {
     "_id": "1AB3A63D-F1B0-11E9-AE98-91C5ADF68AD2",
-    "_version_": 1816040181739814914,
+    "_version_": 1884297050875494400,
     "category": "Consignment",
     "citation": "VPRS 4440/P0000",
     "citation_sort": "0000VPRS 4440/P0000",
     "consignment_category": "AMS ACM",
     "consignment_id": "P0000",
     "contents.date_range": [
-      "[1753 TO 3000]"
+      "1922"
     ],
     "contents.end_dt": [
-      3000
+      1922
     ],
     "contents.end_dt_qual": null,
     "contents.start_dt": [
-      1753
+      1922
     ],
     "contents.start_dt_qual": null,
     "control_symbol_from": null,
     "control_symbol_to": null,
     "date_range": [
-      "[1753 TO 3000]"
+      "1922"
     ],
     "description": null,
-    "end_dt": "3000",
+    "end_dt": "1922",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Physical",
@@ -287698,7 +287756,7 @@
       "Coonooer West School Plans"
     ],
     "location": [
-      "Ballarat"
+      "North Melbourne"
     ],
     "parents.ids": [
       "VPRS4440"
@@ -287712,38 +287770,38 @@
     "rights_status": [
       "Open"
     ],
-    "start_dt": "1753",
+    "start_dt": "1922",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299007,
+    "timestamp": 1796926252,
     "title": "Consignment 4440/P0000"
   },
   {
     "_id": "1AB505CE-F1B0-11E9-AE98-D56164D9EB4D",
-    "_version_": 1816040181740863488,
+    "_version_": 1884297050879688704,
     "category": "Consignment",
     "citation": "VPRS 4441/P0000",
     "citation_sort": "0000VPRS 4441/P0000",
     "consignment_category": "AMS ACM",
     "consignment_id": "P0000",
     "contents.date_range": [
-      "[1753 TO 3000]"
+      "[1924 TO 1954]"
     ],
     "contents.end_dt": [
-      3000
+      1954
     ],
     "contents.end_dt_qual": null,
     "contents.start_dt": [
-      1753
+      1924
     ],
     "contents.start_dt_qual": null,
     "control_symbol_from": null,
     "control_symbol_to": null,
     "date_range": [
-      "[1753 TO 3000]"
+      "[1924 TO 1954]"
     ],
     "description": null,
-    "end_dt": "3000",
+    "end_dt": "1954",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Physical",
@@ -287756,7 +287814,7 @@
       "Traynor's Lagoon School Plans"
     ],
     "location": [
-      "Ballarat"
+      "North Melbourne"
     ],
     "parents.ids": [
       "VPRS4441"
@@ -287770,10 +287828,10 @@
     "rights_status": [
       "Open"
     ],
-    "start_dt": "1753",
+    "start_dt": "1924",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299007,
+    "timestamp": 1796926346,
     "title": "Consignment 4441/P0000"
   },
   {
@@ -1086055,7 +1086113,7 @@
   },
   {
     "_id": "2D71287A-D8CA-11F1-827D-C714E61389CD",
-    "_version_": 1884115859736100865,
+    "_version_": 1884297050909048832,
     "category": "Consignment",
     "citation": "VPRS 14565/C2",
     "citation_sort": "0000VPRS 14565/C2",
@@ -1086077,7 +1086135,7 @@
     "date_range": [
       "[1994 TO 1998]"
     ],
-    "description": "Estray mailed to Charlie Farrugia, Senior Collection Advisor by Sam Bateman, Bureau of Meteorology in January 2026.",
+    "description": null,
     "end_dt": "1998",
     "end_dt_qual": null,
     "entity": "Record",
@@ -1086108,8 +1086166,8 @@
     "start_dt": "1994",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1796784459,
-    "title": "Consignment 14565/C2 Estray mailed to Charlie Farrugia, Senior Collection Advisor by Sam Bateman, Bureau of Meteorology in January 2026."
+    "timestamp": 1796949881,
+    "title": "Consignment 14565/C2"
   },
   {
     "_id": "5F8BBEAB-F1B1-11E9-AE98-85D78F999C46",
@@ -1267423,7 +1267481,7 @@
   },
   {
     "_id": "B84C8A06-F1B1-11E9-AE98-55CEC1594828",
-    "_version_": 1884115857906335745,
+    "_version_": 1884297050912194560,
     "category": "Consignment",
     "citation": "VPRS 17543/P0005",
     "citation_sort": "0000VPRS 17543/P0005",
@@ -1267474,12 +1267532,12 @@
     "start_dt": "2010",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1796759458,
+    "timestamp": 1796950012,
     "title": "Consignment 17543/P0005 Records transferred from the Department of Transport, Planning and Local Infrastructure"
   },
   {
     "_id": "B84DE997-F1B1-11E9-AE98-BDFCA15779F2",
-    "_version_": 1816040212418002944,
+    "_version_": 1884297050953089024,
     "category": "Consignment",
     "citation": "VPRS 17544/P0005",
     "citation_sort": "0000VPRS 17544/P0005",
@@ -1267530,7 +1267588,7 @@
     "start_dt": "2010",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614302469,
+    "timestamp": 1796953747,
     "title": "Consignment 17544/P0005"
   },
   {
@@ -1370381,7 +1370439,7 @@
   },
   {
     "_id": "5E5344A7-E09F-11EC-AEFA-9B1764060533",
-    "_version_": 1883662873233719297,
+    "_version_": 1884297051013906432,
     "category": "Consignment",
     "citation": "VPRS 19094/C1",
     "citation_sort": "0000VPRS 19094/C1",
@@ -1370435,8 +1370493,242 @@
     "start_dt": "2018",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1796397127,
+    "timestamp": 1796961698,
     "title": "Consignment 19094/C1 Records from Content Manager"
+  },
+  {
+    "_id": "0562C1E3-E0A0-11EC-AEFA-73AE67EC8780",
+    "_version_": 1884297051014955008,
+    "category": "Consignment",
+    "citation": "VPRS 19094/C2",
+    "citation_sort": "0000VPRS 19094/C2",
+    "consignment_category": "AMS",
+    "consignment_id": "C2",
+    "contents.date_range": [
+      "[2018 TO 2019]"
+    ],
+    "contents.end_dt": [
+      2019
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2018
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[2018 TO 2019]"
+    ],
+    "description": "Digitised copies of unregistered physical records",
+    "end_dt": "2019",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Digital and physical",
+    "identifier.PID.id": "0562C1E3-E0A0-11EC-AEFA-73AE67EC8780",
+    "identifier.PROV_ACM.id": "VPRS 19094/C2",
+    "is_part_of_series.id": [
+      "VPRS19094"
+    ],
+    "is_part_of_series.title": [
+      "Records of the Victorian Treaty Advancement Commission"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS19094"
+    ],
+    "parents.titles": [
+      "Records of the Victorian Treaty Advancement Commission"
+    ],
+    "quantity": [
+      315
+    ],
+    "rights_status": [
+      "Closed",
+      "Open"
+    ],
+    "start_dt": "2018",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796961760,
+    "title": "Consignment 19094/C2 Digitised copies of unregistered physical records"
+  },
+  {
+    "_id": "ED8FBF91-E0A1-11EC-AEFA-D7A53AFA62C8",
+    "_version_": 1884297051014955009,
+    "category": "Consignment",
+    "citation": "VPRS 19094/C4",
+    "citation_sort": "0000VPRS 19094/C4",
+    "consignment_category": "AMS",
+    "consignment_id": "C4",
+    "contents.date_range": [
+      "[2018 TO 2019]"
+    ],
+    "contents.end_dt": [
+      2019
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2018
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[2018 TO 2019]"
+    ],
+    "description": "Closed unregistered physical records",
+    "end_dt": "2019",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Digital and physical",
+    "identifier.PID.id": "ED8FBF91-E0A1-11EC-AEFA-D7A53AFA62C8",
+    "identifier.PROV_ACM.id": "VPRS 19094/C4",
+    "is_part_of_series.id": [
+      "VPRS19094"
+    ],
+    "is_part_of_series.title": [
+      "Records of the Victorian Treaty Advancement Commission"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS19094"
+    ],
+    "parents.titles": [
+      "Records of the Victorian Treaty Advancement Commission"
+    ],
+    "quantity": [
+      201
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "start_dt": "2018",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796961967,
+    "title": "Consignment 19094/C4 Closed unregistered physical records"
+  },
+  {
+    "_id": "2F4B4A4B-E87E-11ED-8BFF-B5B6A720A28F",
+    "_version_": 1884297051001323521,
+    "category": "Consignment",
+    "citation": "VPRS 19094/C5",
+    "citation_sort": "0000VPRS 19094/C5",
+    "consignment_category": "AMS",
+    "consignment_id": "C5",
+    "contents.date_range": [
+      "2019"
+    ],
+    "contents.end_dt": [
+      2019
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2019
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "2019"
+    ],
+    "description": "Closed unregistered physical records",
+    "end_dt": "2019",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Digital and physical",
+    "identifier.PID.id": "2F4B4A4B-E87E-11ED-8BFF-B5B6A720A28F",
+    "identifier.PROV_ACM.id": "VPRS 19094/C5",
+    "is_part_of_series.id": [
+      "VPRS19094"
+    ],
+    "is_part_of_series.title": [
+      "Records of the Victorian Treaty Advancement Commission"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS19094"
+    ],
+    "parents.titles": [
+      "Records of the Victorian Treaty Advancement Commission"
+    ],
+    "quantity": [
+      35
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "start_dt": "2019",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796960358,
+    "title": "Consignment 19094/C5 Closed unregistered physical records"
+  },
+  {
+    "_id": "DA439089-C68F-11F1-827D-DFD4B284C789",
+    "_version_": 1884297051000274945,
+    "category": "Consignment",
+    "citation": "VPRS 19094/C6",
+    "citation_sort": "0000VPRS 19094/C6",
+    "consignment_category": "AMS",
+    "consignment_id": "C6",
+    "contents.date_range": [
+      "2017"
+    ],
+    "contents.end_dt": [
+      2017
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2017
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "2017"
+    ],
+    "description": null,
+    "end_dt": "2017",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Digital and physical",
+    "identifier.PID.id": "DA439089-C68F-11F1-827D-DFD4B284C789",
+    "identifier.PROV_ACM.id": "VPRS 19094/C6",
+    "is_part_of_series.id": [
+      "VPRS19094"
+    ],
+    "is_part_of_series.title": [
+      "Records of the Victorian Treaty Advancement Commission"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS19094"
+    ],
+    "parents.titles": [
+      "Records of the Victorian Treaty Advancement Commission"
+    ],
+    "quantity": [
+      173
+    ],
+    "rights_status": [
+      "Closed",
+      "Open"
+    ],
+    "start_dt": "2017",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1796960202,
+    "title": "Consignment 19094/C6"
   },
   {
     "_id": "21589201-B487-11EC-AC5A-D3A630B85F17",
