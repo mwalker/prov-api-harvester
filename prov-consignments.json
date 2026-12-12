@@ -1260763,6 +1260763,62 @@
     "title": "Consignment 17513/P0004"
   },
   {
+    "_id": "B4DFEC6C-F1B1-11E9-AE98-810285E9D75E",
+    "_version_": 1884387647942557696,
+    "category": "Consignment",
+    "citation": "VPRS 17513/P0005",
+    "citation_sort": "0000VPRS 17513/P0005",
+    "consignment_category": "AMS ACM",
+    "consignment_id": "P0005",
+    "contents.date_range": [
+      "[2010 TO 2014]"
+    ],
+    "contents.end_dt": [
+      2014
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2010
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[2010 TO 2014]"
+    ],
+    "description": null,
+    "end_dt": "2014",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Digital",
+    "identifier.PID.id": "B4DFEC6C-F1B1-11E9-AE98-810285E9D75E",
+    "identifier.PROV_ACM.id": "VPRS 17513/P0005",
+    "is_part_of_series.id": [
+      "VPRS17513"
+    ],
+    "is_part_of_series.title": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Attorney-General]"
+    ],
+    "location": null,
+    "parents.ids": [
+      "VPRS17513"
+    ],
+    "parents.titles": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Attorney-General]"
+    ],
+    "quantity": [
+      35235
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "start_dt": "2010",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1797008381,
+    "title": "Consignment 17513/P0005"
+  },
+  {
     "_id": "B4E19A1D-F1B1-11E9-AE98-8D6BF6349C40",
     "_version_": 1816040211415564288,
     "category": "Consignment",
@@ -1260993,6 +1261049,62 @@
     "status": "Published",
     "timestamp": 1614302417,
     "title": "Consignment 17514/P0004"
+  },
+  {
+    "_id": "B4E71861-F1B1-11E9-AE98-DD055E885144",
+    "_version_": 1884387647945703424,
+    "category": "Consignment",
+    "citation": "VPRS 17514/P0005",
+    "citation_sort": "0000VPRS 17514/P0005",
+    "consignment_category": "AMS ACM",
+    "consignment_id": "P0005",
+    "contents.date_range": [
+      "[2010 TO 2014]"
+    ],
+    "contents.end_dt": [
+      2014
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2010
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[2010 TO 2014]"
+    ],
+    "description": null,
+    "end_dt": "2014",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Digital",
+    "identifier.PID.id": "B4E71861-F1B1-11E9-AE98-DD055E885144",
+    "identifier.PROV_ACM.id": "VPRS 17514/P0005",
+    "is_part_of_series.id": [
+      "VPRS17514"
+    ],
+    "is_part_of_series.title": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Bushfire Response]"
+    ],
+    "location": null,
+    "parents.ids": [
+      "VPRS17514"
+    ],
+    "parents.titles": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Bushfire Response]"
+    ],
+    "quantity": [
+      898
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "start_dt": "2010",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1797008451,
+    "title": "Consignment 17514/P0005"
   },
   {
     "_id": "B4E89F02-F1B1-11E9-AE98-65694CE7A3DC",
@@ -1261227,6 +1261339,62 @@
     "title": "Consignment 17515/P0004"
   },
   {
+    "_id": "B4EE9276-F1B1-11E9-AE98-8B8F392C709C",
+    "_version_": 1884387647945703425,
+    "category": "Consignment",
+    "citation": "VPRS 17515/P0005",
+    "citation_sort": "0000VPRS 17515/P0005",
+    "consignment_category": "AMS ACM",
+    "consignment_id": "P0005",
+    "contents.date_range": [
+      "[2010 TO 2014]"
+    ],
+    "contents.end_dt": [
+      2014
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2010
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[2010 TO 2014]"
+    ],
+    "description": null,
+    "end_dt": "2014",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Digital",
+    "identifier.PID.id": "B4EE9276-F1B1-11E9-AE98-8B8F392C709C",
+    "identifier.PROV_ACM.id": "VPRS 17515/P0005",
+    "is_part_of_series.id": [
+      "VPRS17515"
+    ],
+    "is_part_of_series.title": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Consumer Affairs]"
+    ],
+    "location": null,
+    "parents.ids": [
+      "VPRS17515"
+    ],
+    "parents.titles": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Consumer Affairs]"
+    ],
+    "quantity": [
+      4429
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "start_dt": "2010",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1797008471,
+    "title": "Consignment 17515/P0005"
+  },
+  {
     "_id": "B4EFF207-F1B1-11E9-AE98-199E56C7D7D6",
     "_version_": 1816040212344602625,
     "category": "Consignment",
@@ -1261459,6 +1261627,62 @@
     "title": "Consignment 17516/P0004"
   },
   {
+    "_id": "B4F5975B-F1B1-11E9-AE98-4D7C4135C8AF",
+    "_version_": 1884387647960383488,
+    "category": "Consignment",
+    "citation": "VPRS 17516/P0005",
+    "citation_sort": "0000VPRS 17516/P0005",
+    "consignment_category": "AMS ACM",
+    "consignment_id": "P0005",
+    "contents.date_range": [
+      "[2010 TO 2014]"
+    ],
+    "contents.end_dt": [
+      2014
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2010
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[2010 TO 2014]"
+    ],
+    "description": null,
+    "end_dt": "2014",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Digital",
+    "identifier.PID.id": "B4F5975B-F1B1-11E9-AE98-4D7C4135C8AF",
+    "identifier.PROV_ACM.id": "VPRS 17516/P0005",
+    "is_part_of_series.id": [
+      "VPRS17516"
+    ],
+    "is_part_of_series.title": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Corrections]"
+    ],
+    "location": null,
+    "parents.ids": [
+      "VPRS17516"
+    ],
+    "parents.titles": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Corrections]"
+    ],
+    "quantity": [
+      1058
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "start_dt": "2010",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1797008499,
+    "title": "Consignment 17516/P0005"
+  },
+  {
     "_id": "B4F6F6EC-F1B1-11E9-AE98-CDE05F39A21D",
     "_version_": 1816040212349845504,
     "category": "Consignment",
@@ -1261573,6 +1261797,62 @@
     "status": "Published",
     "timestamp": 1614302420,
     "title": "Consignment 17517/P0002"
+  },
+  {
+    "_id": "B4F9DD1E-F1B1-11E9-AE98-D7B70F49A73C",
+    "_version_": 1884387647997083649,
+    "category": "Consignment",
+    "citation": "VPRS 17517/P0005",
+    "citation_sort": "0000VPRS 17517/P0005",
+    "consignment_category": "AMS ACM",
+    "consignment_id": "P0005",
+    "contents.date_range": [
+      "[2011 TO 2014]"
+    ],
+    "contents.end_dt": [
+      2014
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2011
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[2011 TO 2014]"
+    ],
+    "description": null,
+    "end_dt": "2014",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Digital",
+    "identifier.PID.id": "B4F9DD1E-F1B1-11E9-AE98-D7B70F49A73C",
+    "identifier.PROV_ACM.id": "VPRS 17517/P0005",
+    "is_part_of_series.id": [
+      "VPRS17517"
+    ],
+    "is_part_of_series.title": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Crime Prevention]"
+    ],
+    "location": null,
+    "parents.ids": [
+      "VPRS17517"
+    ],
+    "parents.titles": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Crime Prevention]"
+    ],
+    "quantity": [
+      254
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "start_dt": "2011",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1797008543,
+    "title": "Consignment 17517/P0005"
   },
   {
     "_id": "B4FB63BF-F1B1-11E9-AE98-1F191BB49C5F",
@@ -1261806,6 +1262086,62 @@
     "status": "Published",
     "timestamp": 1614302420,
     "title": "Consignment 17518/P0004"
+  },
+  {
+    "_id": "B5E12FE3-F1B1-11E9-AE98-4942C08A9799",
+    "_version_": 1884387647998132224,
+    "category": "Consignment",
+    "citation": "VPRS 17518/P0005",
+    "citation_sort": "0000VPRS 17518/P0005",
+    "consignment_category": "AMS ACM",
+    "consignment_id": "P0005",
+    "contents.date_range": [
+      "[2010 TO 2014]"
+    ],
+    "contents.end_dt": [
+      2014
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2010
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[2010 TO 2014]"
+    ],
+    "description": null,
+    "end_dt": "2014",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Digital",
+    "identifier.PID.id": "B5E12FE3-F1B1-11E9-AE98-4942C08A9799",
+    "identifier.PROV_ACM.id": "VPRS 17518/P0005",
+    "is_part_of_series.id": [
+      "VPRS17518"
+    ],
+    "is_part_of_series.title": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Liquor and Gaming Regulation previously Gaming Regulation from 2010 to 2014)"
+    ],
+    "location": null,
+    "parents.ids": [
+      "VPRS17518"
+    ],
+    "parents.titles": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Liquor and Gaming Regulation previously Gaming Regulation from 2010 to 2014)"
+    ],
+    "quantity": [
+      1633
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "start_dt": "2010",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1797008545,
+    "title": "Consignment 17518/P0005"
   },
   {
     "_id": "A3D79F6C-450A-11ED-B1A7-957D24F852A9",
@@ -1262098,6 +1262434,62 @@
     "title": "Consignment 17519/P0004"
   },
   {
+    "_id": "B5E85BD8-F1B1-11E9-AE98-B5A4BBC647F9",
+    "_version_": 1884387647999180800,
+    "category": "Consignment",
+    "citation": "VPRS 17519/P0005",
+    "citation_sort": "0000VPRS 17519/P0005",
+    "consignment_category": "AMS ACM",
+    "consignment_id": "P0005",
+    "contents.date_range": [
+      "[2010 TO 2014]"
+    ],
+    "contents.end_dt": [
+      2014
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2010
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[2010 TO 2014]"
+    ],
+    "description": null,
+    "end_dt": "2014",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Digital",
+    "identifier.PID.id": "B5E85BD8-F1B1-11E9-AE98-B5A4BBC647F9",
+    "identifier.PROV_ACM.id": "VPRS 17519/P0005",
+    "is_part_of_series.id": [
+      "VPRS17519"
+    ],
+    "is_part_of_series.title": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Police and Emergency Services]"
+    ],
+    "location": null,
+    "parents.ids": [
+      "VPRS17519"
+    ],
+    "parents.titles": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Police and Emergency Services]"
+    ],
+    "quantity": [
+      3262
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "start_dt": "2010",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1797008565,
+    "title": "Consignment 17519/P0005"
+  },
+  {
     "_id": "B5E9E279-F1B1-11E9-AE98-3BA40B6ADB68",
     "_version_": 1816040212359282688,
     "category": "Consignment",
@@ -1262328,6 +1262720,62 @@
     "status": "Published",
     "timestamp": 1614302422,
     "title": "Consignment 17520/P0004"
+  },
+  {
+    "_id": "B5EF60BD-F1B1-11E9-AE98-7B645FCBFA5E",
+    "_version_": 1884387647999180801,
+    "category": "Consignment",
+    "citation": "VPRS 17520/P0005",
+    "citation_sort": "0000VPRS 17520/P0005",
+    "consignment_category": "AMS ACM",
+    "consignment_id": "P0005",
+    "contents.date_range": [
+      "[2010 TO 2014]"
+    ],
+    "contents.end_dt": [
+      2014
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2010
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[2010 TO 2014]"
+    ],
+    "description": null,
+    "end_dt": "2014",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Digital",
+    "identifier.PID.id": "B5EF60BD-F1B1-11E9-AE98-7B645FCBFA5E",
+    "identifier.PROV_ACM.id": "VPRS 17520/P0005",
+    "is_part_of_series.id": [
+      "VPRS17520"
+    ],
+    "is_part_of_series.title": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Racing]"
+    ],
+    "location": null,
+    "parents.ids": [
+      "VPRS17520"
+    ],
+    "parents.titles": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Racing]"
+    ],
+    "quantity": [
+      279
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "start_dt": "2010",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1797008588,
+    "title": "Consignment 17520/P0005"
   },
   {
     "_id": "B5F0E75E-F1B1-11E9-AE98-C3BECA185B13",
@@ -1268228,6 +1268676,62 @@
     "status": "Published",
     "timestamp": 1614302472,
     "title": "Consignment 17548/P0001"
+  },
+  {
+    "_id": "B8628316-F1B1-11E9-AE98-472E9928DBBD",
+    "_version_": 1884387648001277952,
+    "category": "Consignment",
+    "citation": "VPRS 17548/P0002",
+    "citation_sort": "0000VPRS 17548/P0002",
+    "consignment_category": "AMS ACM",
+    "consignment_id": "P0002",
+    "contents.date_range": [
+      "[2011 TO 2013]"
+    ],
+    "contents.end_dt": [
+      2013
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2011
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[2011 TO 2013]"
+    ],
+    "description": null,
+    "end_dt": "2013",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Digital",
+    "identifier.PID.id": "B8628316-F1B1-11E9-AE98-472E9928DBBD",
+    "identifier.PROV_ACM.id": "VPRS 17548/P0002",
+    "is_part_of_series.id": [
+      "VPRS17548"
+    ],
+    "is_part_of_series.title": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Minister responsible for IBAC]"
+    ],
+    "location": null,
+    "parents.ids": [
+      "VPRS17548"
+    ],
+    "parents.titles": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Minister responsible for IBAC]"
+    ],
+    "quantity": [
+      596
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "start_dt": "2011",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1797008606,
+    "title": "Consignment 17548/P0002"
   },
   {
     "_id": "B863E2A7-F1B1-11E9-AE98-775D0B8EE970",
