@@ -26531,13 +26531,13 @@
   },
   {
     "_id": "8BA3D331-F3AA-11E9-AE98-0192757F90EB",
-    "_version_": 1883934662940688384,
+    "_version_": 1884750036022067212,
     "category": "Agency",
     "citation": "VA 2444",
     "date_range": [
       "[1884 TO 1995]"
     ],
-    "description": "Kara Kara (VA 2444) was originally created as a District, then known as St. Arnaud, on 25th June 1861. It was then proclaimed St. Arnaud Shire on 14th November 1864. Its name changed from St. Arnaud Shire to Kara Kara Shire on 20th October 1884.<br />\r\n<br />\r\nOn 20 January 1995, most of the Shire of Kara Kara (VA 2444) was abolished, and merged with Shire of Stawell (VA 642), Town of St. Arnaud (VA 2502), City of Stawell (VA 556), the Grampians National Park within the Shire of Wimmera and part of the Shires of Ararat (VA 2376), Avoca (VA 536), Donald (VA 2411) and Dunmunkle (VA 2424) to form the Shire of Northern Grampians Shire Council (VA 3715).&nbsp;This was part of a state-wide program of local government reform enacted between 1993 and 1995. The reform process reduced the number of councils from 210 to 78 under the Local Government Act 1989.",
+    "description": "Kara Kara (VA 2444) was originally part of the municipal district known as St Arnaud, which was created on 25 June 1861, which was then proclaimed St. Arnaud Shire on 14 November 1864. Kara Kara Shire was then severed from St Arnaud Shire on 20 October 1884.<br />\r\n<br />\r\nOn 20 January 1995, most of the Shire of Kara Kara (VA 2444) was abolished, and merged with the Shire of Stawell (VA 642), the Town of St Arnaud (VA 2502), the City of Stawell (VA 556), the Grampians National Park within the Shire of Wimmera and parts of the shires of Ararat (VA 2376), Avoca (VA 536), Donald (VA 2411) and Dunmunkle (VA 2424) to form the Shire of Northern Grampians Shire Council (VA 3715).&nbsp;This was part of a state-wide program of local government reform enacted between 1993 and 1995. The reform process reduced the number of councils from 210 to 78 under the Local Government Act 1989.",
     "end_dt": "1995",
     "end_dt_qual": null,
     "entity": "Agent",
@@ -26560,7 +26560,7 @@
     "start_dt": "1884",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1796603809,
+    "timestamp": 1797363352,
     "title": "Kara Kara (Shire 1884-1995)"
   },
   {
@@ -44863,7 +44863,7 @@
   },
   {
     "_id": "DCFD056E-F3AA-11E9-AE98-11E379A1E316",
-    "_version_": 1829127273600516096,
+    "_version_": 1884568842195173377,
     "category": "Agency",
     "citation": "VA 3212",
     "date_range": [
@@ -44892,7 +44892,7 @@
     "start_dt": "1882",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1744266099,
+    "timestamp": 1797256234,
     "title": "Bullioh (Primary School No. 2495; previously known as Tallangatta Creek North)"
   },
   {
@@ -53397,7 +53397,7 @@
   },
   {
     "_id": "06733009-F3AB-11E9-AE98-A9E0E93A5AB3",
-    "_version_": 1839092943557754880,
+    "_version_": 1884568842197270528,
     "category": "Agency",
     "citation": "VA 3464",
     "date_range": [
@@ -53426,7 +53426,7 @@
     "start_dt": "1878",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1753858089,
+    "timestamp": 1797256254,
     "title": "Stewarton (Primary School No. 2094)"
   },
   {
@@ -56865,7 +56865,7 @@
   },
   {
     "_id": "14EC2BED-F3AB-11E9-AE98-75687F71A568",
-    "_version_": 1839092943187607552,
+    "_version_": 1884568842196221952,
     "category": "Agency",
     "citation": "VA 3566",
     "date_range": [
@@ -56894,7 +56894,7 @@
     "start_dt": "1912",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1753858033,
+    "timestamp": 1797256245,
     "title": "Castle Donnington (Primary School No.3762)"
   },
   {
@@ -83393,7 +83393,7 @@
   },
   {
     "_id": "8CB8F6F5-F3AB-11E9-AE98-F70E35EEC153",
-    "_version_": 1839092941711212544,
+    "_version_": 1884568842198319104,
     "category": "Agency",
     "citation": "VA 4423",
     "date_range": [
@@ -83422,7 +83422,7 @@
     "start_dt": "1959",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1753857847,
+    "timestamp": 1797256264,
     "title": "Archer's Estate (Primary School No. 4828)"
   },
   {
@@ -88901,7 +88901,7 @@
   },
   {
     "_id": "A4838363-F3AB-11E9-AE98-15FE1FA4B72C",
-    "_version_": 1866996806206881792,
+    "_version_": 1884568842198319105,
     "category": "Agency",
     "citation": "VA 4588",
     "date_range": [
@@ -88930,7 +88930,7 @@
     "start_dt": "1859",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1780478450,
+    "timestamp": 1797256274,
     "title": "Edgecombe (Primary School No. 277; previously known as Green Hills 1859-1877)"
   },
   {

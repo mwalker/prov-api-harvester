@@ -348237,30 +348237,30 @@
   },
   {
     "_id": "3299A981-F1B0-11E9-AE98-AFE70AC70D3E",
-    "_version_": 1816040188000862209,
+    "_version_": 1884659441275502592,
     "category": "Consignment",
     "citation": "VPRS 5367/P0000",
     "citation_sort": "0000VPRS 5367/P0000",
     "consignment_category": "AMS ACM",
     "consignment_id": "P0000",
     "contents.date_range": [
-      "[1889 TO 1959]"
+      "[1899 TO 1967]"
     ],
     "contents.end_dt": [
-      1959
+      1967
     ],
     "contents.end_dt_qual": null,
     "contents.start_dt": [
-      1889
+      1899
     ],
     "contents.start_dt_qual": null,
     "control_symbol_from": null,
     "control_symbol_to": null,
     "date_range": [
-      "[1889 TO 1959]"
+      "[1899 TO 1967]"
     ],
     "description": null,
-    "end_dt": "1959",
+    "end_dt": "1967",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Physical",
@@ -348270,7 +348270,7 @@
       "VPRS5367"
     ],
     "is_part_of_series.title": [
-      "Court Book"
+      "Court Books"
     ],
     "location": [
       "North Melbourne"
@@ -348279,7 +348279,7 @@
       "VPRS5367"
     ],
     "parents.titles": [
-      "Court Book"
+      "Court Books"
     ],
     "quantity": [
       3
@@ -348287,10 +348287,10 @@
     "rights_status": [
       "Open"
     ],
-    "start_dt": "1889",
+    "start_dt": "1899",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299497,
+    "timestamp": 1797294088,
     "title": "Consignment 5367/P0000"
   },
   {
@@ -348879,30 +348879,30 @@
   },
   {
     "_id": "3373B5DC-F1B0-11E9-AE98-71DADE35A9E1",
-    "_version_": 1816040188009250817,
+    "_version_": 1884659441330028544,
     "category": "Consignment",
     "citation": "VPRS 5377/P0000",
     "citation_sort": "0000VPRS 5377/P0000",
     "consignment_category": "AMS ACM",
     "consignment_id": "P0000",
     "contents.date_range": [
-      "[1855 TO 1866]"
+      "[1853 TO 1885]"
     ],
     "contents.end_dt": [
-      1866
+      1885
     ],
     "contents.end_dt_qual": null,
     "contents.start_dt": [
-      1855
+      1853
     ],
     "contents.start_dt_qual": null,
     "control_symbol_from": null,
     "control_symbol_to": null,
     "date_range": [
-      "[1855 TO 1886]"
+      "[1853 TO 1885]"
     ],
     "description": null,
-    "end_dt": "1886",
+    "end_dt": "1885",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Physical",
@@ -348912,7 +348912,7 @@
       "VPRS5377"
     ],
     "is_part_of_series.title": [
-      "Rule Book"
+      "Register of Rules Nisi, Civil Jurisdiction"
     ],
     "location": [
       "North Melbourne"
@@ -348921,7 +348921,7 @@
       "VPRS5377"
     ],
     "parents.titles": [
-      "Rule Book"
+      "Register of Rules Nisi, Civil Jurisdiction"
     ],
     "quantity": [
       1
@@ -348929,10 +348929,10 @@
     "rights_status": [
       "Open"
     ],
-    "start_dt": "1855",
+    "start_dt": "1853",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299499,
+    "timestamp": 1797311255,
     "title": "Consignment 5377/P0000"
   },
   {
@@ -940657,7 +940657,7 @@
   },
   {
     "_id": "1FB547A8-F1B1-11E9-AE98-F90B59CEDE5C",
-    "_version_": 1816061996719669248,
+    "_version_": 1884659441274454016,
     "category": "Consignment",
     "citation": "VPRS 12643/P0012",
     "citation_sort": "0000VPRS 12643/P0012",
@@ -940690,7 +940690,7 @@
       "VPRS12643"
     ],
     "is_part_of_series.title": [
-      "Cabinet Office Records, Multiple Number System"
+      "Cabinet Office Submissions, Agendas, and Briefs"
     ],
     "location": [
       "North Melbourne"
@@ -940699,7 +940699,7 @@
       "VPRS12643"
     ],
     "parents.titles": [
-      "Cabinet Office Records, Multiple Number System"
+      "Cabinet Office Submissions, Agendas, and Briefs"
     ],
     "quantity": [
       2376
@@ -940710,7 +940710,7 @@
     "start_dt": "2014",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1699413379,
+    "timestamp": 1797294047,
     "title": "Consignment 12643/P0012"
   },
   {
@@ -1263010,6 +1263010,62 @@
     "title": "Consignment 17521/P0004"
   },
   {
+    "_id": "B5F6B3C2-F1B1-11E9-AE98-21ED15AF7418",
+    "_version_": 1884750036077641729,
+    "category": "Consignment",
+    "citation": "VPRS 17521/P0005",
+    "citation_sort": "0000VPRS 17521/P0005",
+    "consignment_category": "AMS ACM",
+    "consignment_id": "P0005",
+    "contents.date_range": [
+      "[2011 TO 2014]"
+    ],
+    "contents.end_dt": [
+      2014
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2011
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[2011 TO 2014]"
+    ],
+    "description": null,
+    "end_dt": "2014",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Digital",
+    "identifier.PID.id": "B5F6B3C2-F1B1-11E9-AE98-21ED15AF7418",
+    "identifier.PROV_ACM.id": "VPRS 17521/P0005",
+    "is_part_of_series.id": [
+      "VPRS17521"
+    ],
+    "is_part_of_series.title": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government  [Aboriginal Affairs]"
+    ],
+    "location": null,
+    "parents.ids": [
+      "VPRS17521"
+    ],
+    "parents.titles": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government  [Aboriginal Affairs]"
+    ],
+    "quantity": [
+      584
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "start_dt": "2011",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1797377860,
+    "title": "Consignment 17521/P0005"
+  },
+  {
     "_id": "B5F83A63-F1B1-11E9-AE98-030068E6D20D",
     "_version_": 1816040212362428418,
     "category": "Consignment",
@@ -1263474,6 +1263530,62 @@
     "title": "Consignment 17524/P0004"
   },
   {
+    "_id": "B604E49C-F1B1-11E9-AE98-B1AB71D9710B",
+    "_version_": 1884750036186693632,
+    "category": "Consignment",
+    "citation": "VPRS 17524/P0005",
+    "citation_sort": "0000VPRS 17524/P0005",
+    "consignment_category": "AMS ACM",
+    "consignment_id": "P0005",
+    "contents.date_range": [
+      "[2011 TO 2014]"
+    ],
+    "contents.end_dt": [
+      2014
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2011
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[2011 TO 2014]"
+    ],
+    "description": null,
+    "end_dt": "2014",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Digital",
+    "identifier.PID.id": "B604E49C-F1B1-11E9-AE98-B1AB71D9710B",
+    "identifier.PROV_ACM.id": "VPRS 17524/P0005",
+    "is_part_of_series.id": [
+      "VPRS17524"
+    ],
+    "is_part_of_series.title": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Multicultural Affairs and Citizenship]"
+    ],
+    "location": null,
+    "parents.ids": [
+      "VPRS17524"
+    ],
+    "parents.titles": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Multicultural Affairs and Citizenship]"
+    ],
+    "quantity": [
+      115
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "start_dt": "2011",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1797382272,
+    "title": "Consignment 17524/P0005"
+  },
+  {
     "_id": "B606442D-F1B1-11E9-AE98-A9BA8F679754",
     "_version_": 1816040212366622720,
     "category": "Consignment",
@@ -1263646,6 +1263758,62 @@
     "status": "Published",
     "timestamp": 1614302426,
     "title": "Consignment 17525/P0003"
+  },
+  {
+    "_id": "B60AD810-F1B1-11E9-AE98-094AE30DD395",
+    "_version_": 1884750036199276545,
+    "category": "Consignment",
+    "citation": "VPRS 17525/P0005",
+    "citation_sort": "0000VPRS 17525/P0005",
+    "consignment_category": "AMS ACM",
+    "consignment_id": "P0005",
+    "contents.date_range": [
+      "[2011 TO 2014]"
+    ],
+    "contents.end_dt": [
+      2014
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2011
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[2011 TO 2014]"
+    ],
+    "description": null,
+    "end_dt": "2014",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Digital",
+    "identifier.PID.id": "B60AD810-F1B1-11E9-AE98-094AE30DD395",
+    "identifier.PROV_ACM.id": "VPRS 17525/P0005",
+    "is_part_of_series.id": [
+      "VPRS17525"
+    ],
+    "is_part_of_series.title": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Veterans' Affairs]"
+    ],
+    "location": null,
+    "parents.ids": [
+      "VPRS17525"
+    ],
+    "parents.titles": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Veterans' Affairs]"
+    ],
+    "quantity": [
+      42
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "start_dt": "2011",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1797382669,
+    "title": "Consignment 17525/P0005"
   },
   {
     "_id": "B60C37A1-F1B1-11E9-AE98-3BC5F6B711BE",
@@ -1263878,6 +1264046,62 @@
     "status": "Published",
     "timestamp": 1614302427,
     "title": "Consignment 17526/P0004"
+  },
+  {
+    "_id": "B6120405-F1B1-11E9-AE98-6922A7A83871",
+    "_version_": 1884750036200325120,
+    "category": "Consignment",
+    "citation": "VPRS 17526/P0005",
+    "citation_sort": "0000VPRS 17526/P0005",
+    "consignment_category": "AMS ACM",
+    "consignment_id": "P0005",
+    "contents.date_range": [
+      "[2011 TO 2014]"
+    ],
+    "contents.end_dt": [
+      2014
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2011
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[2011 TO 2014]"
+    ],
+    "description": null,
+    "end_dt": "2014",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Digital",
+    "identifier.PID.id": "B6120405-F1B1-11E9-AE98-6922A7A83871",
+    "identifier.PROV_ACM.id": "VPRS 17526/P0005",
+    "is_part_of_series.id": [
+      "VPRS17526"
+    ],
+    "is_part_of_series.title": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Arts]"
+    ],
+    "location": null,
+    "parents.ids": [
+      "VPRS17526"
+    ],
+    "parents.titles": [
+      "Departmental Cabinet-in-Confidence Working Records, Baillieu/Napthine Government [Arts]"
+    ],
+    "quantity": [
+      696
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "start_dt": "2011",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1797382960,
+    "title": "Consignment 17526/P0005"
   },
   {
     "_id": "B6136396-F1B1-11E9-AE98-2354ADDD6859",
@@ -1589446,6 +1589670,122 @@
     "status": "Published",
     "timestamp": 1791785448,
     "title": "Consignment 22910/C1"
+  },
+  {
+    "_id": "347BF188-C20C-11F1-9CAC-9FB777B82A74",
+    "_version_": 1884750036202422273,
+    "category": "Consignment",
+    "citation": "VPRS 22955/C1",
+    "citation_sort": "0000VPRS 22955/C1",
+    "consignment_category": "AMS",
+    "consignment_id": "C1",
+    "contents.date_range": [
+      "[1984 TO 2017]"
+    ],
+    "contents.end_dt": [
+      2017
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      1984
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[1984 TO 2017]"
+    ],
+    "description": null,
+    "end_dt": "2017",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "identifier.PID.id": "347BF188-C20C-11F1-9CAC-9FB777B82A74",
+    "identifier.PROV_ACM.id": "VPRS 22955/C1",
+    "is_part_of_series.id": [
+      "VPRS22955"
+    ],
+    "is_part_of_series.title": [
+      "Annual Reports\r\n"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS22955"
+    ],
+    "parents.titles": [
+      "Annual Reports\r\n"
+    ],
+    "quantity": [
+      16
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "start_dt": "1984",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1797385067,
+    "title": "Consignment 22955/C1"
+  },
+  {
+    "_id": "9807096A-C20C-11F1-9CAC-3BA5C8047EF6",
+    "_version_": 1884750036212908032,
+    "category": "Consignment",
+    "citation": "VPRS 22956/C1",
+    "citation_sort": "0000VPRS 22956/C1",
+    "consignment_category": "AMS",
+    "consignment_id": "C1",
+    "contents.date_range": [
+      "[2003 TO 2005]"
+    ],
+    "contents.end_dt": [
+      2005
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2003
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[2003 TO 2005]"
+    ],
+    "description": null,
+    "end_dt": "2005",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "identifier.PID.id": "9807096A-C20C-11F1-9CAC-3BA5C8047EF6",
+    "identifier.PROV_ACM.id": "VPRS 22956/C1",
+    "is_part_of_series.id": [
+      "VPRS22956"
+    ],
+    "is_part_of_series.title": [
+      "School Charters"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS22956"
+    ],
+    "parents.titles": [
+      "School Charters"
+    ],
+    "quantity": [
+      1
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "start_dt": "2003",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1797395845,
+    "title": "Consignment 22956/C1"
   },
   {
     "_id": "EE93EB21-CDD7-11F1-827D-935A8F5E8A88",
