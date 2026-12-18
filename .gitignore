@@ -7,7 +7,4 @@
 # macOS
 .DS_Store
 
-# aider
-.aider*
-
 *.tar.gz

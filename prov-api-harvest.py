@@ -73,6 +73,7 @@ PARAMS = {
 }
 
 MAX_CONSECUTIVE_FAILURES = 6
+MAX_FORBIDDEN_RETRIES = 1
 BASE_WAIT_TIME = 63  # seconds
 
 
@@ -98,6 +99,7 @@ def fetch_data(url, debug_level=0):
         TooManyFailedRequestsError: If the maximum number of retries is exceeded.
     """
     consecutive_failures = 0
+    forbidden_failures = 0
     while consecutive_failures < MAX_CONSECUTIVE_FAILURES:
         try:
             if debug_level >= 1:
@@ -109,9 +111,19 @@ def fetch_data(url, debug_level=0):
             consecutive_failures += 1
             wait_time = BASE_WAIT_TIME * consecutive_failures
 
-            if isinstance(
-                    e,
-                    requests.exceptions.HTTPError) and e.response.status_code == 429:
+            status_code = (e.response.status_code
+                           if isinstance(e, requests.exceptions.HTTPError)
+                           and e.response is not None else None)
+
+            if status_code == 403:
+                forbidden_failures += 1
+                if forbidden_failures > MAX_FORBIDDEN_RETRIES:
+                    raise TooManyFailedRequestsError(
+                        f"Access forbidden (403) after {forbidden_failures} attempts. Exiting.") from e
+                print(
+                    f"Access forbidden (403). Retry {forbidden_failures}/{MAX_FORBIDDEN_RETRIES}. Waiting {wait_time} seconds before retrying...",
+                    file=sys.stderr)
+            elif status_code == 429:
                 print(
                     f"Rate limit exceeded (429). Attempt {consecutive_failures}/{MAX_CONSECUTIVE_FAILURES}. Waiting {wait_time} seconds before retrying...",
                     file=sys.stderr)
