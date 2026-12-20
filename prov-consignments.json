@@ -605497,6 +605497,65 @@
     "title": "Consignment 8933/P0170 SVB Series 170 Castlemaine Savings Bank : Minute Book of the Trustees"
   },
   {
+    "_id": "99B588EA-F1B0-11E9-AE98-B99E628698B9",
+    "_version_": 1884931230884954112,
+    "category": "Consignment",
+    "citation": "VPRS 8933/P0171",
+    "citation_sort": "0000VPRS 8933/P0171",
+    "consignment_category": "AMS ACM",
+    "consignment_id": "P0171",
+    "contents.date_range": [
+      "[1855 TO 1951]"
+    ],
+    "contents.end_dt": [
+      1951
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      1855
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": "171-1",
+    "control_symbol_to": "171-3",
+    "date_range": [
+      "[1975 TO 1995]"
+    ],
+    "description": "SBV Series 171 Letter Books : Castlemaine Branch",
+    "end_dt": "1995",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "identifier.PID.id": "99B588EA-F1B0-11E9-AE98-B99E628698B9",
+    "identifier.PROV_ACM.id": "VPRS 8933/P0171",
+    "is_part_of_series.id": [
+      "VPRS8933"
+    ],
+    "is_part_of_series.title": [
+      "State Bank of Victoria Archives - Main Collection"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS8933"
+    ],
+    "parents.titles": [
+      "State Bank of Victoria Archives - Main Collection"
+    ],
+    "quantity": [
+      3
+    ],
+    "rights_status": [
+      "Open",
+      "Closed"
+    ],
+    "start_dt": "1975",
+    "start_dt_qual": "Circa",
+    "status": "Published",
+    "timestamp": 1797551677,
+    "title": "Consignment 8933/P0171 SBV Series 171 Letter Books : Castlemaine Branch"
+  },
+  {
     "_id": "99B7369B-F1B0-11E9-AE98-69E2CCBB8B41",
     "_version_": 1853222295342940162,
     "category": "Consignment",
@@ -1111832,7 +1111891,7 @@
   },
   {
     "_id": "6B22359D-F1B1-11E9-AE98-8B0EFD3F5BB4",
-    "_version_": 1816040208219504641,
+    "_version_": 1884931230878662656,
     "category": "Consignment",
     "citation": "VPRS 14969/P0001",
     "citation_sort": "0000VPRS 14969/P0001",
@@ -1111884,13 +1111943,13 @@
       782
     ],
     "rights_status": [
-      "Not set",
-      "Open"
+      "Open",
+      "Not set"
     ],
     "start_dt": "1912",
     "start_dt_qual": "Circa",
     "status": "Published",
-    "timestamp": 1614301286,
+    "timestamp": 1797549957,
     "title": "Consignment 14969/P0001 Dead Plans"
   },
   {
@@ -1313651,7 +1313710,7 @@
   },
   {
     "_id": "CAD590C5-F1B1-11E9-AE98-B72FE66E4D21",
-    "_version_": 1816040211238354944,
+    "_version_": 1884931231003443200,
     "category": "Consignment",
     "citation": "VPRS 18228/P0001",
     "citation_sort": "0000VPRS 18228/P0001",
@@ -1313702,12 +1313761,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614301914,
+    "timestamp": 1797572159,
     "title": "Consignment 18228/P0001"
   },
   {
     "_id": "CAD6A236-F1B1-11E9-AE98-736D82468E49",
-    "_version_": 1816040211254083585,
+    "_version_": 1884931230934237184,
     "category": "Consignment",
     "citation": "VPRS 18229/P0001",
     "citation_sort": "0000VPRS 18229/P0001",
@@ -1313733,7 +1313792,7 @@
     "end_dt": "2016",
     "end_dt_qual": null,
     "entity": "Record",
-    "format": null,
+    "format": "Digital",
     "identifier.PID.id": "CAD6A236-F1B1-11E9-AE98-736D82468E49",
     "identifier.PROV_ACM.id": "VPRS 18229/P0001",
     "is_part_of_series.id": [
@@ -1313750,18 +1313809,20 @@
       "Commissioners' Records [Administrative and Investigative Records Collection]"
     ],
     "quantity": [
-      0
+      905
     ],
-    "rights_status": null,
+    "rights_status": [
+      "Closed"
+    ],
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614301929,
+    "timestamp": 1797564187,
     "title": "Consignment 18229/P0001"
   },
   {
     "_id": "CAD828D7-F1B1-11E9-AE98-D5F87A945DE4",
-    "_version_": 1816040211254083586,
+    "_version_": 1884931230939480064,
     "category": "Consignment",
     "citation": "VPRS 18230/P0001",
     "citation_sort": "0000VPRS 18230/P0001",
@@ -1313812,12 +1313873,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614301929,
+    "timestamp": 1797564653,
     "title": "Consignment 18230/P0001"
   },
   {
     "_id": "CAD98868-F1B1-11E9-AE98-C310407352AC",
-    "_version_": 1816040211256180736,
+    "_version_": 1884931230941577216,
     "category": "Consignment",
     "citation": "VPRS 18231/P0001",
     "citation_sort": "0000VPRS 18231/P0001",
@@ -1313860,7 +1313921,7 @@
       "Legal Team Records [Administrative and Investigative Records Collection]"
     ],
     "quantity": [
-      52
+      655
     ],
     "rights_status": [
       "Closed"
@@ -1313868,12 +1313929,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614301930,
+    "timestamp": 1797564726,
     "title": "Consignment 18231/P0001"
   },
   {
     "_id": "CADB3619-F1B1-11E9-AE98-D584FBE0522A",
-    "_version_": 1816040211256180737,
+    "_version_": 1884931230946820096,
     "category": "Consignment",
     "citation": "VPRS 18232/P0001",
     "citation_sort": "0000VPRS 18232/P0001",
@@ -1313924,12 +1313985,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614301931,
+    "timestamp": 1797564980,
     "title": "Consignment 18232/P0001"
   },
   {
     "_id": "CADC6E9A-F1B1-11E9-AE98-A1AA2D44D393",
-    "_version_": 1816040211258277889,
+    "_version_": 1884931230948917248,
     "category": "Consignment",
     "citation": "VPRS 18233/P0001",
     "citation_sort": "0000VPRS 18233/P0001",
@@ -1313955,7 +1314016,7 @@
     "end_dt": "2016",
     "end_dt_qual": null,
     "entity": "Record",
-    "format": null,
+    "format": "Digital",
     "identifier.PID.id": "CADC6E9A-F1B1-11E9-AE98-A1AA2D44D393",
     "identifier.PROV_ACM.id": "VPRS 18233/P0001",
     "is_part_of_series.id": [
@@ -1313972,18 +1314033,20 @@
       "Research Team Records [Administrative and Investigative Records Collection]"
     ],
     "quantity": [
-      0
+      2133
     ],
-    "rights_status": null,
+    "rights_status": [
+      "Closed"
+    ],
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614301942,
+    "timestamp": 1797565153,
     "title": "Consignment 18233/P0001"
   },
   {
     "_id": "CADDCE2B-F1B1-11E9-AE98-E5BC85027BD2",
-    "_version_": 1816040211259326464,
+    "_version_": 1884931230951014400,
     "category": "Consignment",
     "citation": "VPRS 18234/P0001",
     "citation_sort": "0000VPRS 18234/P0001",
@@ -1314034,12 +1314097,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614301942,
+    "timestamp": 1797565270,
     "title": "Consignment 18234/P0001"
   },
   {
     "_id": "CADFA2EC-F1B1-11E9-AE98-59166DAF4792",
-    "_version_": 1816040211259326465,
+    "_version_": 1884931230952062976,
     "category": "Consignment",
     "citation": "VPRS 18235/P0001",
     "citation_sort": "0000VPRS 18235/P0001",
@@ -1314090,12 +1314153,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614301943,
+    "timestamp": 1797565357,
     "title": "Consignment 18235/P0001"
   },
   {
     "_id": "CAE1027D-F1B1-11E9-AE98-035B9A6F910F",
-    "_version_": 1816040211259326466,
+    "_version_": 1884931230983520256,
     "category": "Consignment",
     "citation": "VPRS 18236/P0001",
     "citation_sort": "0000VPRS 18236/P0001",
@@ -1314148,12 +1314211,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614301943,
+    "timestamp": 1797572076,
     "title": "Consignment 18236/P0001"
   },
   {
     "_id": "CAE23AFE-F1B1-11E9-AE98-654880B7AFAE",
-    "_version_": 1816040211260375040,
+    "_version_": 1884931230954160128,
     "category": "Consignment",
     "citation": "VPRS 18237/P0001",
     "citation_sort": "0000VPRS 18237/P0001",
@@ -1314204,12 +1314267,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614301943,
+    "timestamp": 1797565535,
     "title": "Consignment 18237/P0001"
   },
   {
     "_id": "CAE39A8F-F1B1-11E9-AE98-715B93F7DD90",
-    "_version_": 1816040211264569344,
+    "_version_": 1884931230955208704,
     "category": "Consignment",
     "citation": "VPRS 18237/P0003",
     "citation_sort": "0000VPRS 18237/P0003",
@@ -1314260,12 +1314323,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614301990,
+    "timestamp": 1797565625,
     "title": "Consignment 18237/P0003"
   },
   {
     "_id": "CAE52130-F1B1-11E9-AE98-9532E11399FC",
-    "_version_": 1816040211264569345,
+    "_version_": 1884931230957305856,
     "category": "Consignment",
     "citation": "VPRS 18238/P0001",
     "citation_sort": "0000VPRS 18238/P0001",
@@ -1314316,12 +1314379,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614301990,
+    "timestamp": 1797565918,
     "title": "Consignment 18238/P0001"
   },
   {
     "_id": "CAE680C1-F1B1-11E9-AE98-D9DFD8662252",
-    "_version_": 1816040211264569346,
+    "_version_": 1884931230959403008,
     "category": "Consignment",
     "citation": "VPRS 18239/P0001",
     "citation_sort": "0000VPRS 18239/P0001",
@@ -1314364,7 +1314427,7 @@
       "Email [Senior Officers of the Commission]"
     ],
     "quantity": [
-      20152
+      188856
     ],
     "rights_status": [
       "Closed"
@@ -1314372,12 +1314435,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614301991,
+    "timestamp": 1797568993,
     "title": "Consignment 18239/P0001"
   },
   {
     "_id": "CAE7E052-F1B1-11E9-AE98-2B6DD19B6DA6",
-    "_version_": 1816040211266666496,
+    "_version_": 1884931230960451584,
     "category": "Consignment",
     "citation": "VPRS 18240/P0001",
     "citation_sort": "0000VPRS 18240/P0001",
@@ -1314428,12 +1314491,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614302047,
+    "timestamp": 1797571624,
     "title": "Consignment 18240/P0001"
   },
   {
     "_id": "CAE93FE3-F1B1-11E9-AE98-2116F2F27349",
-    "_version_": 1816040211266666497,
+    "_version_": 1884931230962548736,
     "category": "Consignment",
     "citation": "VPRS 18241/P0001",
     "citation_sort": "0000VPRS 18241/P0001",
@@ -1314484,12 +1314547,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614302047,
+    "timestamp": 1797571660,
     "title": "Consignment 18241/P0001"
   },
   {
     "_id": "CAEA9F74-F1B1-11E9-AE98-2D2662DFAA3C",
-    "_version_": 1816040211267715073,
+    "_version_": 1884931230963597312,
     "category": "Consignment",
     "citation": "VPRS 18242/P0001",
     "citation_sort": "0000VPRS 18242/P0001",
@@ -1314540,12 +1314603,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614302051,
+    "timestamp": 1797571713,
     "title": "Consignment 18242/P0001"
   },
   {
     "_id": "CAEBFF05-F1B1-11E9-AE98-97EF0DE9B070",
-    "_version_": 1816040211268763648,
+    "_version_": 1884931230965694464,
     "category": "Consignment",
     "citation": "VPRS 18243/P0001",
     "citation_sort": "0000VPRS 18243/P0001",
@@ -1314596,12 +1314659,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614302052,
+    "timestamp": 1797571747,
     "title": "Consignment 18243/P0001"
   },
   {
     "_id": "CAED5E96-F1B1-11E9-AE98-B1042031F7C7",
-    "_version_": 1816040211268763649,
+    "_version_": 1884931230966743040,
     "category": "Consignment",
     "citation": "VPRS 18244/P0001",
     "citation_sort": "0000VPRS 18244/P0001",
@@ -1314652,12 +1314715,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614302052,
+    "timestamp": 1797571799,
     "title": "Consignment 18244/P0001"
   },
   {
     "_id": "CAEEE537-F1B1-11E9-AE98-67AE55A7B9D2",
-    "_version_": 1816040211268763650,
+    "_version_": 1884931230968840192,
     "category": "Consignment",
     "citation": "VPRS 18245/P0001",
     "citation_sort": "0000VPRS 18245/P0001",
@@ -1314708,12 +1314771,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614302055,
+    "timestamp": 1797571835,
     "title": "Consignment 18245/P0001"
   },
   {
     "_id": "CBCCC218-F1B1-11E9-AE98-97D8752FA54F",
-    "_version_": 1816040211269812224,
+    "_version_": 1884931230970937344,
     "category": "Consignment",
     "citation": "VPRS 18246/P0001",
     "citation_sort": "0000VPRS 18246/P0001",
@@ -1314764,12 +1314827,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614302055,
+    "timestamp": 1797571868,
     "title": "Consignment 18246/P0001"
   },
   {
     "_id": "CBCEBDE9-F1B1-11E9-AE98-3F7927279B53",
-    "_version_": 1816040211269812225,
+    "_version_": 1884931230971985920,
     "category": "Consignment",
     "citation": "VPRS 18247/P0001",
     "citation_sort": "0000VPRS 18247/P0001",
@@ -1314795,7 +1314858,7 @@
     "end_dt": "2016",
     "end_dt_qual": null,
     "entity": "Record",
-    "format": "Digital",
+    "format": "Digital and physical",
     "identifier.PID.id": "CBCEBDE9-F1B1-11E9-AE98-3F7927279B53",
     "identifier.PROV_ACM.id": "VPRS 18247/P0001",
     "is_part_of_series.id": [
@@ -1314804,7 +1314867,9 @@
     "is_part_of_series.title": [
       "CourtBooks"
     ],
-    "location": null,
+    "location": [
+      "North Melbourne"
+    ],
     "parents.ids": [
       "VPRS18247"
     ],
@@ -1314812,7 +1314877,7 @@
       "CourtBooks"
     ],
     "quantity": [
-      116
+      2811
     ],
     "rights_status": [
       "Closed"
@@ -1314820,12 +1314885,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614302055,
+    "timestamp": 1797571933,
     "title": "Consignment 18247/P0001"
   },
   {
     "_id": "CBD0B9BA-F1B1-11E9-AE98-7DCDB0B5F1E3",
-    "_version_": 1816040211270860800,
+    "_version_": 1884931230984568832,
     "category": "Consignment",
     "citation": "VPRS 18247/P0002",
     "citation_sort": "0000VPRS 18247/P0002",
@@ -1314851,7 +1314916,7 @@
     "end_dt": "2016",
     "end_dt_qual": null,
     "entity": "Record",
-    "format": "Physical",
+    "format": "Digital and physical",
     "identifier.PID.id": "CBD0B9BA-F1B1-11E9-AE98-7DCDB0B5F1E3",
     "identifier.PROV_ACM.id": "VPRS 18247/P0002",
     "is_part_of_series.id": [
@@ -1314870,7 +1314935,7 @@
       "CourtBooks"
     ],
     "quantity": [
-      220
+      333
     ],
     "rights_status": [
       "Closed"
@@ -1314878,12 +1314943,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614302056,
+    "timestamp": 1797572095,
     "title": "Consignment 18247/P0002"
   },
   {
     "_id": "CBD2194B-F1B1-11E9-AE98-634583F3CD36",
-    "_version_": 1816040211270860801,
+    "_version_": 1884931230977228800,
     "category": "Consignment",
     "citation": "VPRS 18248/P0001",
     "citation_sort": "0000VPRS 18248/P0001",
@@ -1314934,7 +1314999,7 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614302056,
+    "timestamp": 1797571974,
     "title": "Consignment 18248/P0001"
   },
   {
@@ -1315229,7 +1315294,7 @@
   },
   {
     "_id": "CBDACBE1-F1B1-11E9-AE98-6D41677F2BE8",
-    "_version_": 1816040211272957953,
+    "_version_": 1884931230978277376,
     "category": "Consignment",
     "citation": "VPRS 18253/P0001",
     "citation_sort": "0000VPRS 18253/P0001",
@@ -1315280,7 +1315345,7 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614302065,
+    "timestamp": 1797572008,
     "title": "Consignment 18253/P0001"
   },
   {
@@ -1315401,7 +1315466,7 @@
   },
   {
     "_id": "CBDFFC04-F1B1-11E9-AE98-37C68C84831B",
-    "_version_": 1816040211274006529,
+    "_version_": 1884931230981423104,
     "category": "Consignment",
     "citation": "VPRS 18256/P0001",
     "citation_sort": "0000VPRS 18256/P0001",
@@ -1315452,12 +1315517,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614302066,
+    "timestamp": 1797572059,
     "title": "Consignment 18256/P0001"
   },
   {
     "_id": "CBE182A5-F1B1-11E9-AE98-6367351694E6",
-    "_version_": 1816040211275055104,
+    "_version_": 1884931230986665984,
     "category": "Consignment",
     "citation": "VPRS 18257/P0001",
     "citation_sort": "0000VPRS 18257/P0001",
@@ -1315510,7 +1315575,7 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614302066,
+    "timestamp": 1797572113,
     "title": "Consignment 18257/P0001"
   },
   {
