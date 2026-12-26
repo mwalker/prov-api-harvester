@@ -1149995,6 +1149995,64 @@
     "title": "Consignment 15687/P0015 Executed Contracts &#39;EC&#39; sequence."
   },
   {
+    "_id": "7F5CE335-F1B1-11E9-AE98-3BF5D8E67E10",
+    "_version_": 1885384215389798402,
+    "category": "Consignment",
+    "citation": "VPRS 15687/P0016",
+    "citation_sort": "0000VPRS 15687/P0016",
+    "consignment_category": "AMS ACM",
+    "consignment_id": "P0016",
+    "contents.date_range": [
+      "[2003 TO 2006]"
+    ],
+    "contents.end_dt": [
+      2006
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2003
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[2003 TO 2006]"
+    ],
+    "description": "Hardcopy File &#39;HF&#39; sequence.",
+    "end_dt": "2006",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "identifier.PID.id": "7F5CE335-F1B1-11E9-AE98-3BF5D8E67E10",
+    "identifier.PROV_ACM.id": "VPRS 15687/P0016",
+    "is_part_of_series.id": [
+      "VPRS15687"
+    ],
+    "is_part_of_series.title": [
+      "General Subject Files, Alpha-numeric System"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS15687"
+    ],
+    "parents.titles": [
+      "General Subject Files, Alpha-numeric System"
+    ],
+    "quantity": [
+      5
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "start_dt": "2003",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1798010525,
+    "title": "Consignment 15687/P0016 Hardcopy File &#39;HF&#39; sequence."
+  },
+  {
     "_id": "7F5E42C6-F1B1-11E9-AE98-0BC6894C3ACD",
     "_version_": 1816040208241524737,
     "category": "Consignment",
@@ -1412450,6 +1412508,62 @@
     "title": "Consignment 19772/C1"
   },
   {
+    "_id": "381C8486-9E27-11EE-BADD-C946C9700777",
+    "_version_": 1885203020649594880,
+    "category": "Consignment",
+    "citation": "VPRS 19773/C1",
+    "citation_sort": "0000VPRS 19773/C1",
+    "consignment_category": "AMS",
+    "consignment_id": "C1",
+    "contents.date_range": [
+      "[2021 TO 2024]"
+    ],
+    "contents.end_dt": [
+      2024
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      2021
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[2021 TO 2024]"
+    ],
+    "description": null,
+    "end_dt": "2024",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Digital",
+    "identifier.PID.id": "381C8486-9E27-11EE-BADD-C946C9700777",
+    "identifier.PROV_ACM.id": "VPRS 19773/C1",
+    "is_part_of_series.id": [
+      "VPRS19773"
+    ],
+    "is_part_of_series.title": [
+      "Document Management System Folder and File Listing"
+    ],
+    "location": null,
+    "parents.ids": [
+      "VPRS19773"
+    ],
+    "parents.titles": [
+      "Document Management System Folder and File Listing"
+    ],
+    "quantity": [
+      2
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "start_dt": "2021",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1797824080,
+    "title": "Consignment 19773/C1"
+  },
+  {
     "_id": "76ED4C38-9E27-11EE-BADD-5950DC8E7202",
     "_version_": 1875965905349902338,
     "category": "Consignment",
@@ -1436343,6 +1436457,64 @@
     "status": "Published",
     "timestamp": 1745885846,
     "title": "Consignment 20111/C1"
+  },
+  {
+    "_id": "2FBA2E4D-C20D-11F1-9CAC-5D7AE9B5FE1B",
+    "_version_": 1885384214790012928,
+    "category": "Consignment",
+    "citation": "VPRS 20111/C2",
+    "citation_sort": "0000VPRS 20111/C2",
+    "consignment_category": "AMS",
+    "consignment_id": "C2",
+    "contents.date_range": [
+      "[1983 TO 2022]"
+    ],
+    "contents.end_dt": [
+      2022
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      1983
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[1983 TO 2022]"
+    ],
+    "description": null,
+    "end_dt": "2022",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "identifier.PID.id": "2FBA2E4D-C20D-11F1-9CAC-5D7AE9B5FE1B",
+    "identifier.PROV_ACM.id": "VPRS 20111/C2",
+    "is_part_of_series.id": [
+      "VPRS20111"
+    ],
+    "is_part_of_series.title": [
+      "School Council Papers\r\n"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS20111"
+    ],
+    "parents.titles": [
+      "School Council Papers\r\n"
+    ],
+    "quantity": [
+      36
+    ],
+    "rights_status": [
+      "Open"
+    ],
+    "start_dt": "1983",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1797984480,
+    "title": "Consignment 20111/C2"
   },
   {
     "_id": "F8AE16EA-08EB-11EF-BADD-6D964DC8235B",
@@ -1589851,6 +1590023,64 @@
     "status": "Published",
     "timestamp": 1797395845,
     "title": "Consignment 22956/C1"
+  },
+  {
+    "_id": "A998C23F-C20D-11F1-9CAC-C7EF34AD9B2C",
+    "_version_": 1885474811327545344,
+    "category": "Consignment",
+    "citation": "VPRS 22957/C1",
+    "citation_sort": "0000VPRS 22957/C1",
+    "consignment_category": "AMS",
+    "consignment_id": "C1",
+    "contents.date_range": [
+      "[1979 TO 2014]"
+    ],
+    "contents.end_dt": [
+      2014
+    ],
+    "contents.end_dt_qual": null,
+    "contents.start_dt": [
+      1979
+    ],
+    "contents.start_dt_qual": null,
+    "control_symbol_from": null,
+    "control_symbol_to": null,
+    "date_range": [
+      "[1979 TO 2014]"
+    ],
+    "description": null,
+    "end_dt": "2014",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "identifier.PID.id": "A998C23F-C20D-11F1-9CAC-C7EF34AD9B2C",
+    "identifier.PROV_ACM.id": "VPRS 22957/C1",
+    "is_part_of_series.id": [
+      "VPRS22957"
+    ],
+    "is_part_of_series.title": [
+      "School Photographs"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "parents.ids": [
+      "VPRS22957"
+    ],
+    "parents.titles": [
+      "School Photographs"
+    ],
+    "quantity": [
+      27
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "start_dt": "1979",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1798074901,
+    "title": "Consignment 22957/C1"
   },
   {
     "_id": "EE93EB21-CDD7-11F1-827D-935A8F5E8A88",

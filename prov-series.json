@@ -59525,7 +59525,7 @@
   },
   {
     "_id": "AC07CFB5-F1AD-11E9-AE98-53ED27276309",
-    "_version_": 1816040179821969408,
+    "_version_": 1885474811329642496,
     "category": "Series",
     "citation": "VPRS 696",
     "citation_sort": "00696",
@@ -59562,7 +59562,7 @@
     "creating_agents.start_dt_qual": null,
     "creating_agents.title": [
       "Registrar-General's Department",
-      "Office of the Registrar-General and the Office of Titles, (known as Land Victoria 2001 to 2014; Land Use Victoria 2014 - ct.)",
+      "Office of the Registrar-General and the Office of Titles (known as Land Victoria 2001 - 2014; Land Use Victoria 2014 - ct.)",
       "Office of the Government Statist and Actuary"
     ],
     "date_descriptor": null,
@@ -59628,12 +59628,12 @@
     "start_dt": "1853",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614298622,
+    "timestamp": 1798075555,
     "title": "Registers Of Metropolitan Births"
   },
   {
     "_id": "AC095656-F1AD-11E9-AE98-9F51EC8F747C",
-    "_version_": 1816040179823017984,
+    "_version_": 1885474811330691080,
     "category": "Series",
     "citation": "VPRS 697",
     "citation_sort": "00697",
@@ -59670,7 +59670,7 @@
     "creating_agents.start_dt_qual": null,
     "creating_agents.title": [
       "Registrar-General's Department",
-      "Office of the Registrar-General and the Office of Titles, (known as Land Victoria 2001 to 2014; Land Use Victoria 2014 - ct.)",
+      "Office of the Registrar-General and the Office of Titles (known as Land Victoria 2001 - 2014; Land Use Victoria 2014 - ct.)",
       "Office of the Government Statist and Actuary"
     ],
     "date_descriptor": null,
@@ -59723,6 +59723,7 @@
       "Registry of Births, Deaths and Marriages (including 1983-1986 Assistant Government Statist, Registration of Births, Deaths and Marriages)"
     ],
     "rights_status": [
+      "Open",
       "Closed"
     ],
     "series_id": "697",
@@ -59738,7 +59739,7 @@
     "start_dt": "1853",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614298622,
+    "timestamp": 1798075586,
     "title": "Registers of Metropolitan Deaths"
   },
   {
@@ -381826,7 +381827,7 @@
   },
   {
     "_id": "87B10692-F1AE-11E9-AE98-FD293D274CF6",
-    "_version_": 1816040145704452096,
+    "_version_": 1885474811334885380,
     "category": "Series",
     "citation": "VPRS 5059",
     "citation_sort": "05059",
@@ -381921,12 +381922,12 @@
     "start_dt": "1932",
     "start_dt_qual": "?",
     "status": "Published",
-    "timestamp": 1614289584,
+    "timestamp": 1798075622,
     "title": "Register of Births in the District of Melbourne (Duplicates)"
   },
   {
     "_id": "87B2B443-F1AE-11E9-AE98-9DB71B783506",
-    "_version_": 1816040146772951040,
+    "_version_": 1885474811332788225,
     "category": "Series",
     "citation": "VPRS 5060",
     "citation_sort": "05060",
@@ -382021,7 +382022,7 @@
     "start_dt": "1932",
     "start_dt_qual": "?",
     "status": "Published",
-    "timestamp": 1614289588,
+    "timestamp": 1798075609,
     "title": "Register of Deaths in the District of Melbourne (Duplicates)"
   },
   {
@@ -463279,7 +463280,7 @@
   },
   {
     "_id": "9C7CF853-F1AE-11E9-AE98-8391B9B3834A",
-    "_version_": 1856936767551176704,
+    "_version_": 1885384214889627648,
     "category": "Series",
     "citation": "VPRS 6101",
     "citation_sort": "06101",
@@ -463389,12 +463390,12 @@
     "start_dt": "1853",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1770864145,
+    "timestamp": 1797990992,
     "title": "Registers of Country Births"
   },
   {
     "_id": "9C7ECD14-F1AE-11E9-AE98-6FED1E3FBD86",
-    "_version_": 1837733985554268169,
+    "_version_": 1885384214886481920,
     "category": "Series",
     "citation": "VPRS 6102",
     "citation_sort": "06102",
@@ -463503,7 +463504,7 @@
     "start_dt": "1853",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1752558507,
+    "timestamp": 1797990963,
     "title": "Registers of Country Deaths"
   },
   {
@@ -1052074,15 +1052075,15 @@
   },
   {
     "_id": "1E85B263-F1AF-11E9-AE98-E9AC20EF3401",
-    "_version_": 1873247996829761546,
+    "_version_": 1885384214927376384,
     "category": "Series",
     "citation": "VPRS 12643",
     "citation_sort": "12643",
     "contents.date_range": [
-      "[1991 TO 2025]"
+      "[1991 TO 2026]"
     ],
     "contents.end_dt": [
-      2025
+      2026
     ],
     "contents.start_dt": [
       1991
@@ -1052113,7 +1052114,7 @@
     "entity": "Record",
     "format": "Digital and physical",
     "function_content": [
-      "This series comprises files containing Cabinet Office records of Cabinet meetings. They include Cabinet and Cabinet Committee submissions, agendas and briefs, and general and administrative records. These are the master copy of the documents considered by Cabinet and Cabinet Committees.&nbsp;<br />\r\n<br />\r\nThe series commenced in 1999 to provide for file-level control, storage and retrieval of classes of records which had previously been controlled only at document level. Although filed, stored and retrieved in files in this series, the Cabinet records continued to be identified and managed as individual documents via the Cabinet Office&#39;s computerised workflow management system, CABNET.<br />\r\n<br />\r\nThe predecessor series to this series were VPRS 11944 Cabinet and Cabinet Committee Submissions, VPRS 12339 Submissions Relating to Appointments and VPRS 12340 Agenda and Premier&#39;s Briefing Papers II.<br />\r\n<br />\r\nIn 1999, it was decided to combine Cabinet and Cabinet Committee submissions, agendas, and briefing papers in centrally registered files rather than loose in folders. Cabinet decisions, however, continued to be filed separately in bound volumes in VPRS 12341 Cabinet Record II, VPRS 17316 Cabinet Record III, and VPRS 17567 Cabinet Record IV. From VPRS 18594 Cabinet Record V, Cabinet decisions have been recorded digitally.<br />\r\n<br />\r\nSince the Baillieu/Napthine government, departmental versions of Cabinet submissions and supporting records have been serialised by PROV at the portfolio level. There will be some overlap between this series and the series for each portfolio, however this series only contains the final submissions, agendas, and briefs that were submitted for Cabinet consideration. Other supporting or development records to a submission may have been captured in the records of the specific portfolio where a submission was generated. Each of these series are titled with the name of the government and portfolio, e.g. VPRS 17853 Departmental Cabinet-in-Confidence Working Records, Andrews/Allan Government [Premier]. Cabinet working records for earlier governments were captured at Department level.<br />\r\n<br />\r\nPlease note that this series does include some Cabinet records from the second term of the Kennett Government, 1996-1999. These records were registered into this recordkeeping system which commenced in 1999."
+      "This series comprises files containing Cabinet Office records of Cabinet meetings. They include Cabinet and Cabinet Committee submissions, agendas and briefs, and general and administrative records. These are the master copy of the documents considered by Cabinet and Cabinet Committees.&nbsp;<br />\r\n<br />\r\nThe series commenced in 1999 to provide for file-level control, storage and retrieval of classes of records which had previously been controlled only at document level. Although filed, stored and retrieved in files in this series, the Cabinet records continued to be identified and managed as individual documents via the Cabinet Office&#39;s computerised workflow management system, CABNET.<br />\r\n<br />\r\nThe predecessor series to this series were VPRS 11944 Cabinet and Cabinet Committee Submissions, VPRS 12339 Submissions Relating to Appointments and VPRS 12340 Agenda and Premier&#39;s Briefing Papers II.<br />\r\n<br />\r\nIn 1999, it was decided to combine Cabinet and Cabinet Committee submissions, agendas, and briefing papers in centrally registered files rather than loose in folders. Cabinet decisions, however, continued to be filed separately in bound volumes in VPRS 12341 Cabinet Record II, VPRS 17316 Cabinet Record III, and VPRS 17567 Cabinet Record IV. From VPRS 18594 Cabinet Record V, Cabinet decisions have been recorded digitally.<br />\r\n<br />\r\nSince the Baillieu/Napthine government, departmental versions of Cabinet submissions and supporting records have been serialised by PROV at the portfolio level. There will be some overlap between this series and the series for each portfolio, however this series contains the final submissions, agendas, and briefs that were submitted for Cabinet consideration. Other supporting or development records to a submission may have been captured in the records of the specific portfolio where a submission was generated. Each of these series are titled with the name of the government and portfolio, e.g. VPRS 17853 Departmental Cabinet-in-Confidence Working Records, Andrews/Allan/Carroll Government [Premier]. Cabinet working records for earlier governments were captured at Department level.<br />\r\n<br />\r\nPlease note that this series does include some Cabinet records from the second term of the Kennett Government, 1996-1999. These records were registered into this recordkeeping system which commenced in 1999."
     ],
     "how_to_use": [
       "Researchers can keyword search or browse the record item list to identify the file/s required. Files are generally titled according to the topic of the submission.<br />\r\n<br />\r\nSome records in this series were found to be duplicates and therefore sentenced as temporary records, under Public Record Office Standard 13/06 Variation 1, class 1.2.2 and destroyed in 2016. (VPRS 12643/P0001)"
@@ -1052160,10 +1052161,10 @@
     ],
     "series_id": "12643",
     "series_in_custody.date_range": [
-      "[1999 TO 2025]"
+      "[1999 TO 2026]"
     ],
     "series_in_custody.end_dt": [
-      2025
+      2026
     ],
     "series_in_custody.start_dt": [
       1999
@@ -1052171,7 +1052172,7 @@
     "start_dt": "1999",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1786429393,
+    "timestamp": 1797999841,
     "title": "Cabinet Office Submissions, Agendas, and Briefs"
   },
   {
@@ -1538768,15 +1538769,15 @@
   },
   {
     "_id": "881159E2-F1AF-11E9-AE98-11FC7862F1AA",
-    "_version_": 1877687248517857281,
+    "_version_": 1885384214773235712,
     "category": "Series",
     "citation": "VPRS 17853",
     "citation_sort": "17853",
     "contents.date_range": [
-      "[2014 TO 2025]"
+      "[2014 TO 2026]"
     ],
     "contents.end_dt": [
-      2025
+      2026
     ],
     "contents.start_dt": [
       2014
@@ -1538785,10 +1538786,10 @@
       1039
     ],
     "creating_agents.date_ranges": [
-      "[2014 TO 3000]"
+      "[2014 TO 2026]"
     ],
     "creating_agents.end_dt": [
-      3000
+      2026
     ],
     "creating_agents.end_dt_qual": null,
     "creating_agents.start_dt": [
@@ -1538800,14 +1538801,14 @@
     ],
     "date_descriptor": null,
     "date_range": [
-      "[2014 TO 3000]"
+      "[2014 TO 2026]"
     ],
-    "end_dt": "3000",
+    "end_dt": "2026",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Digital",
     "function_content": [
-      "This series comprises Cabinet-in-Confidence records related to the Premier&#39;s Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Premier and Cabinet (VA 1039) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nNote: The P0001 consignment of this series includes records dating from Aug-Dec 2013, possibly earlier, from the Baillieu/Napthine government. They appear to have been added to the Department&#39;s record keeping system in 2015/2016.&nbsp; The reason for this is not known - they may have been overlooked for transfer at the end of the Baillieu/Napthine government or were perhaps required for use or reference by the Andrews Government during 2015/16."
+      "This series comprises Cabinet-in-Confidence records related to the Premier&#39;s Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Premier and Cabinet (VA 1039) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nThis portfolio was established in 2014 following the state election (Victoria Government Gazette S 431, 4 December 2024).<br />\r\n<br />\r\nThis portfolio ended with the change in government following the November 2026 state election (Victoria Government Gazette S 728, 30 November 2026).<br />\r\n<br />\r\nNote: The P0001 consignment of this series includes records dating from Aug-Dec 2013, possibly earlier, from the Baillieu/Napthine government. They appear to have been added to the Department&#39;s record keeping system in 2015/2016.&nbsp; The reason for this is not known - they may have been overlooked for transfer at the end of the Baillieu/Napthine government or were perhaps required for use or reference by the Andrews Government during 2015/16."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1538852,10 +1538853,10 @@
     ],
     "series_id": "17853",
     "series_in_custody.date_range": [
-      "[2014 TO 2025]"
+      "[2014 TO 2026]"
     ],
     "series_in_custody.end_dt": [
-      2025
+      2026
     ],
     "series_in_custody.start_dt": [
       2014
@@ -1538863,20 +1538864,20 @@
     "start_dt": "2014",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1790670919,
+    "timestamp": 1797976149,
     "title": "Departmental Cabinet-in-Confidence Working Records, Andrews/Allan/Carroll Government [Premier]"
   },
   {
     "_id": "88144014-F1AF-11E9-AE98-B5354A258039",
-    "_version_": 1877687248521003009,
+    "_version_": 1885384214779527168,
     "category": "Series",
     "citation": "VPRS 17855",
     "citation_sort": "17855",
     "contents.date_range": [
-      "[2014 TO 2025]"
+      "[2014 TO 2026]"
     ],
     "contents.end_dt": [
-      2025
+      2026
     ],
     "contents.start_dt": [
       2014
@@ -1538885,10 +1538886,10 @@
       1039
     ],
     "creating_agents.date_ranges": [
-      "[2014 TO 3000]"
+      "[2014 TO 2026]"
     ],
     "creating_agents.end_dt": [
-      3000
+      2026
     ],
     "creating_agents.end_dt_qual": null,
     "creating_agents.start_dt": [
@@ -1538900,14 +1538901,14 @@
     ],
     "date_descriptor": null,
     "date_range": [
-      "[2014 TO 3000]"
+      "[2014 TO 2026]"
     ],
-    "end_dt": "3000",
+    "end_dt": "2026",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Digital",
     "function_content": [
-      "This series comprises Cabinet-in-Confidence records related to the Treaty and First Peoples Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Premier and Cabinet (VA 1039) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nOn 27 June 2022 the name of this portfolio was changed from its original name of Aboriginal Affairs to Treaty and First Peoples (Victoria Government Gazette, Special Gazette Number S319, 27 June 2022).<br />\r\n<br />\r\nThis portfolio was again renamed in April 2026, this time to First Peoples (Victoria Government Gazette S191, 15 April 2026)."
+      "This series comprises Cabinet-in-Confidence records related to the Treaty and First Peoples Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Premier and Cabinet (VA 1039) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nOn 27 June 2022 the name of this portfolio was changed from its original name of Aboriginal Affairs to Treaty and First Peoples (Victoria Government Gazette, Special Gazette Number S319, 27 June 2022).<br />\r\n<br />\r\nThis portfolio was again renamed in April 2026, this time to First Peoples (Victoria Government Gazette S191, 15 April 2026).<br />\r\n<br />\r\nThis portfolio ended with the change in government following the November 2026 state election (Victoria Government Gazette S 728, 30 November 2026)."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1538952,10 +1538953,10 @@
     ],
     "series_id": "17855",
     "series_in_custody.date_range": [
-      "[2014 TO 2025]"
+      "[2014 TO 2026]"
     ],
     "series_in_custody.end_dt": [
-      2025
+      2026
     ],
     "series_in_custody.start_dt": [
       2014
@@ -1538963,20 +1538964,20 @@
     "start_dt": "2014",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1790677564,
+    "timestamp": 1797976258,
     "title": "Departmental Cabinet-in-Confidence Working Records, Andrews/Allan Government [First Peoples (previously Treaty and First Peoples; previously Aboriginal Affairs)]"
   },
   {
     "_id": "88163BE5-F1AF-11E9-AE98-13FC620F16FB",
-    "_version_": 1877687248522051584,
+    "_version_": 1885384214782672896,
     "category": "Series",
     "citation": "VPRS 17856",
     "citation_sort": "17856",
     "contents.date_range": [
-      "[2014 TO 2025]"
+      "[2014 TO 2026]"
     ],
     "contents.end_dt": [
-      2025
+      2026
     ],
     "contents.start_dt": [
       2014
@@ -1538987,11 +1538988,11 @@
     ],
     "creating_agents.date_ranges": [
       "[2021 TO 2024]",
-      "[2014 TO 3000]"
+      "[2014 TO 2026]"
     ],
     "creating_agents.end_dt": [
       2024,
-      3000
+      2026
     ],
     "creating_agents.end_dt_qual": null,
     "creating_agents.start_dt": [
@@ -1539005,14 +1539006,14 @@
     ],
     "date_descriptor": null,
     "date_range": [
-      "[2014 TO 3000]"
+      "[2014 TO 2026]"
     ],
-    "end_dt": "3000",
+    "end_dt": "2026",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Digital",
     "function_content": [
-      "This series comprises Cabinet-in-Confidence records related to the Multicultural Affairs Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Premier and Cabinet (VA 1039) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nAs part of machinery of government changes which split the Department of Health and Human Services (VA 5037) into the Department of Health IV (VA 5255) and the Department of Families, Fairness and Housing (VA 5256), this portfolio was moved from the Department of Premier and Cabinet (VA 1039) to DFFH in February 2021 (Victoria Government Gazette No. S41, 27 January 2021). On 1 February 2024, this portfolio returned to DPC (Victoria Government Gazette No. S540, 10 October 2023).<br />\r\n<br />\r\nThe name of this portfolio was changed to Multicultural and Multifaith Victoria in April 2026 (Victoria Government Gazette No. S191, 15 April 2026).<br />\r\n<br />\r\nThis portfolio was again renamed, this time back to its original title Multicultural Affairs, in August 2026 (Victoria Government Gazette No. S431, 4 August 2026)."
+      "This series comprises Cabinet-in-Confidence records related to the Multicultural Affairs Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Premier and Cabinet (VA 1039) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nAs part of machinery of government changes which split the Department of Health and Human Services (VA 5037) into the Department of Health IV (VA 5255) and the Department of Families, Fairness and Housing (VA 5256), this portfolio was moved from the Department of Premier and Cabinet (VA 1039) to DFFH in February 2021 (Victoria Government Gazette No. S41, 27 January 2021). On 1 February 2024, this portfolio returned to DPC (Victoria Government Gazette No. S540, 10 October 2023).<br />\r\n<br />\r\nThe name of this portfolio was changed to Multicultural and Multifaith Victoria in April 2026 (Victoria Government Gazette No. S191, 15 April 2026).<br />\r\n<br />\r\nThis portfolio was again renamed, this time back to its original title Multicultural Affairs, in August 2026 (Victoria Government Gazette No. S431, 4 August 2026).<br />\r\n<br />\r\nThis portfolio ended with the change in government following the November 2026 state election (Victoria Government Gazette S 728, 30 November 2026)."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1539057,10 +1539058,10 @@
     ],
     "series_id": "17856",
     "series_in_custody.date_range": [
-      "[2014 TO 2025]"
+      "[2014 TO 2026]"
     ],
     "series_in_custody.end_dt": [
-      2025
+      2026
     ],
     "series_in_custody.start_dt": [
       2014
@@ -1539068,7 +1539069,7 @@
     "start_dt": "2014",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1790677590,
+    "timestamp": 1797976297,
     "title": "Departmental Cabinet-in-Confidence Working Records, Andrews/Allan/Carroll Government [Multicultural Affairs (previously Multicultural and Multifaith Victoria)]"
   },
   {
@@ -1573178,7 +1573179,7 @@
   },
   {
     "_id": "8F57B021-F1AF-11E9-AE98-078C68E14C6D",
-    "_version_": 1816048570311114752,
+    "_version_": 1885203020623380480,
     "category": "Series",
     "citation": "VPRS 18228",
     "citation_sort": "18228",
@@ -1573217,26 +1573218,26 @@
     "entity": "Record",
     "format": "Digital",
     "function_content": [
-      "This series contains the full set of redacted and unredacted written submissions to the Royal Commission into Family Violence. The submissions in this series were managed in the Commission's legal discovery / case management system (known as Ringtail). The submissions in this series could be considered the authoritative/official version supporting the Commission's hearings and final report. Each submission includes a dump of the metadata that was stored against it within the legal discovery / case management system.<br/><br/>Note that some submissions in this series are subject to an order prohibiting the publication of any information that may enable the identity of the person who has given information or evidence to the Commission to be ascertained. Submissions that are known to be subject to an order have been flagged as such.<br/><br/>A set of redacted (blacked out) submissions were published to the Commission's website during the course of the Commission. These can be found in VPRS 18241 Submissions [Published].<br/><br/>Submissions were received from individuals and organisations and were considered by the Commission to be critical to its task of investigating issues relating to its terms of reference. An issues paper was released on 31 March 2015 to guide their preparation (see VPRS 18245 Terms of Reference and Procedural Records). There was no prescribed format - they could be typed or handwritten or made orally if there was difficulty writing - in which case the submission was written up by a member of the Commission's staff. Nearly 1000 submissions were received up to the closing date of 29th May 2015.<br/><br/>Details about the role played by submissions in the Commission's work is available in Volume 1, Section 1 (The Royal Commission and its Work) of the Commission's final report.<br/><br/>The key information recorded for each submission in this series includes:<br/>* The name of the person / organisation making the submission.<br/>* The title of the submission.<br/>* The date the submission was imported to the case management / legal discovery system.<br/>* The submission covers sheet date.<br/>* A flag indicating if the submission was subject to an order prohibiting publication of any information that could identify the submittor (and the text of the order if applicable)<br/>* An export of all the metadata that was stored against the submission within the case management / legal discovery system.<br/><br/>Related 'submissions' series include:<br/>* VPRS 18241 Submissions [Published]. This series consists of the redacted submissions that were publicly available during the course of the Commission.<br/>* VPRS 18240 Legal Discovery / Case Management System Metadata Export. This series consists of a consolidated metadata export from the Commission's legal discovery / case management system.<br/>* VPRS 18245 Terms of Reference and Procedural Records. The issues paper and coversheet proforma referred to above can be found in this series.<br/>* VPRS 18238 Extracts from Submissions and Community Consultation Records [Research and Analysis System]. This series consists of extracts from submissions, marked up to indicate text that was of interest to the Commission's research and analysis.<br/>* VPRS 18230 Community Consultation and Engagement Records [Administrative and Investigative Records Collection]. This series contains the unredacted 'raw' submissions as they were first received, including covering correspondence if there was any (only occasionally substantive in nature). Submissions were processed (reviewed for redaction, checked if defamatory etc.) from here into the Commission's legal discovery / case management system.<br/>* VPRS 18239 Email [Senior Officers of the Commission]. This series may contain 'raw' submissions and covering correspondence that were emailed to the Commission."
+      "This series contains the full set of redacted and unredacted written submissions to the Royal Commission into Family Violence. The submissions in this series were managed in the Commission&#39;s legal discovery / case management system (known as Ringtail). The submissions in this series could be considered the authoritative/official version supporting the Commission&#39;s hearings and final report. Each submission includes a dump of the metadata that was stored against it within the legal discovery / case management system.<br />\r\n<br />\r\nNote that some submissions in this series are subject to an order prohibiting the publication of any information that may enable the identity of the person who has given information or evidence to the Commission to be ascertained. Submissions that are known to be subject to an order have been flagged as such.<br />\r\n<br />\r\nA set of redacted (blacked out) submissions were published to the Commission&#39;s website during the course of the Commission. These can be found in VPRS 18241 Submissions [Published].<br />\r\n<br />\r\nSubmissions were received from individuals and organisations and were considered by the Commission to be critical to its task of investigating issues relating to its terms of reference. An issues paper was released on 31 March 2015 to guide their preparation (see VPRS 18245 Terms of Reference and Procedural Records). There was no prescribed format - they could be typed or handwritten or made orally if there was difficulty writing - in which case the submission was written up by a member of the Commission&#39;s staff. Nearly 1000 submissions were received up to the closing date of 29th May 2015.<br />\r\n<br />\r\nDetails about the role played by submissions in the Commission&#39;s work is available in Volume 1, Section 1 (The Royal Commission and its Work) of the Commission&#39;s final report.<br />\r\n<br />\r\nThe key information recorded for each submission in this series includes:<br />\r\n* The name of the person / organisation making the submission.<br />\r\n* The title of the submission.<br />\r\n* The date the submission was imported to the case management / legal discovery system.<br />\r\n* The submission covers sheet date.<br />\r\n* A flag indicating if the submission was subject to an order prohibiting publication of any information that could identify the submittor (and the text of the order if applicable)<br />\r\n* An export of all the metadata that was stored against the submission within the case management / legal discovery system.<br />\r\n<br />\r\nRelated &#39;submissions&#39; series include:<br />\r\n* VPRS 18241 Submissions [Published]. This series consists of the redacted submissions that were publicly available during the course of the Commission.<br />\r\n* VPRS 18240 Legal Discovery / Case Management System Metadata Export. This series consists of a consolidated metadata export from the Commission&#39;s legal discovery / case management system.<br />\r\n* VPRS 18245 Terms of Reference and Procedural Records. The issues paper and coversheet proforma referred to above can be found in this series.<br />\r\n* VPRS 18238 Extracts from Submissions and Community Consultation Records [Research and Analysis System]. This series consists of extracts from submissions, marked up to indicate text that was of interest to the Commission&#39;s research and analysis.<br />\r\n* VPRS 18230 Community Consultation and Engagement Records [Administrative and Investigative Records Collection]. This series contains the unredacted &#39;raw&#39; submissions as they were first received, including covering correspondence if there was any (only occasionally substantive in nature). Submissions were processed (reviewed for redaction, checked if defamatory etc.) from here into the Commission&#39;s legal discovery / case management system.<br />\r\n* VPRS 18239 Email [Senior Officers of the Commission]. This series may contain &#39;raw&#39; submissions and covering correspondence that were emailed to the Commission."
     ],
     "how_to_use": [
-      "Consult the list of records to locate the digital document or file of interest.<br/><br/>As of March 2018, some of the records in this series are not available via the online catalogue, and may not be until some time in 2019. This is due to PROV transitioning to a new Digital Archive. Please direct all enquiries for access to the digital records to PROV."
+      "Consult the list of records to locate the digital document or file of interest."
     ],
     "identifier.PID.id": "8F57B021-F1AF-11E9-AE98-078C68E14C6D",
     "identifier.PROV_ACM.id": "VPRS 18228",
     "jurisdictional_coverage": null,
     "location": null,
     "recordkeeping_system": [
-      "The submissions in this series were managed in the Commission's legal discovery / case management system - a proprietary system known as 'Ringtail'. Ringtail is an electronic discovery review system designed for law firms and corporate legal teams. It is Intranet and web-based with a relational SQL backend database. The system allowed users to: view native or Portable Document Format (PDF) files; search on, categorise and tag documents; add metadata and comments fields; make redactions over privileged/sensitive material and then produce the documents in a defensible manner.<br/><br/>Ringtail e-discovery software operated as an Intranet-based legal application technology for use with a web browser. It provided knowledge management and case preparation through an Intranet repository for litigation document and information management, and collaboration for legal cases. As a scalable,web-based application, Ringtail provided users with a flexible search and delivery framework and allowed them to tailor their research to meet specific information needs.<br/><br/>Ringtail provided the Commission's legal team with a review and analysis workflow. It enabled a range of metadata to be stored against each submission, as well as management of the redaction process.<br/><br/>The RCFV had the following two requirements of its document management system:<br/>- The Royal Commission will maintain an electronic database using Ringtail software that will contain, amongst other things, copies of all material produced to the Royal Commission in response to a Notice (for example a Notice to Appear and Attend, or a Notice to Produce) or otherwise on a voluntary basis.<br/>- Documents maintained using Ringtail software will be allocated a document identifier which will be an alphanumeric sequence which uniquely identifies a document within a collection of documents.<br/><br/>Whilst the Ringtail system itself has not been transferred to Public Record Office Victoria (PROV) an extract of the metadata stored within it can be found in VPRS 18240 Legal Discovery / Case Management System Metadata Export. Refer to the latter series for further details of the system and the metadata maintained within it.<br/><br/>Submissions were assigned a unique document identifier, which appears on the top right hand corner of the document. Document identifiers are constructed after a protocol and indicate their source and content. Document identifiers begin with the prefix 'SUBM'.<br/><br/>MANAGEMENT OF SUBMISSIONS FROM RECEIPT TO PUBLICATION:<br/>Submissions could be received, either by email, mail, website, in person, or orally (in which case they were written up by a member of the Commission's staff). There was no prescribed format - they could be handwritten or typed. The 'raw' submissions were first stored in the Commission's records management system, known as SharePoint (see VPRS 18230 Community Consultation and Engagement Records [Administrative and Investigative Records Collection]). This was essentially just an initial holding place, used for collection and logging, with virtually no analysis undertaken other than to check if the submission had a valid cover sheet, in which case it was considered valid and would progress further.<br/><br/>Valid submissions were then processed for import to Ringtail (the submissions in this series). They were converted to PDF if required and stamped with a document identifier on their top right hand corner. Document identifiers (if not already assigned by the parties/people submitting them) were assigned by the Commission in Ringtail. Metadata from the coversheet was stored against the submission in Ringtail. Data included name, organisation and status. Submissions were then reviewed by the legal team. If they were defamatory or too dangerous, no further use would be made of them. They were then reviewed for redaction (blacking-out of text) and could be redacted for legal, privacy, and/or safety reasons, including if they may identify or contain information about people affected by family violence (other than the person making the submission).<br/><br/>Extracts were also taken from submissions that were considered of use for the Commission's research and analysis. These were maintained in a separate proprietary research and analysis system known as NVIVO (see VPRS 18238 Extracts from Submissions and Community Consultation Records [Research and Analysis System]).<br/><br/>Those sending in submissions had the choice of opting for them to be treated by the Commission as public, anonymous or confidential. This categorisation had implications both for how the Commission could reference the submission in its report, and for whether or not the Commission decided to publish the submission on its website.<br/><br/>If a person or organisation requested confidentiality, the submission (or the identified confidential<br/>parts of it) were not referenced in an identifying manner or published. If a person or organisation requested anonymity, their identifying details were removed in the event that their submission was referenced or published. If a person or organisation requested that the submission be treated as public, then the Commission could choose to reference it and publish it on the website.<br/><br/>However, even where the Commission decided to publish a submission, they removed or redacted (blacked out) parts of submissions for legal, privacy and/or safety reasons, including if they may identify or contain information about people affected by family violence (other than the person making the submission). The Commission also reserved the right not to publish any submission at all if it considered it inappropriate to do so. Some content was unable to be published, for example if it contained content related to ongoing legal matters in the court system, or contained defamatory material. The Commission's media team undertook a final review of submissions prior to publication. Published versions of submissions are located in VPRS 18241 Submissions [Published].<br/><br/>ARRANGEMENT FOR PURPOSES OF TRANSFER TO PUBLIC RECORD OFFICE VICTORIA:<br/>For purposes of transfer to Public Record Office Victoria, the submissions in this series have been arranged in electronic files, based on submittor. Each submission constitutes a record within the file.<br/><br/>The key information or metadata that has been recorded for each submission includes the submittor name and organisation; a flag indicating if the submission is subject to an order (where the submission has been identifiable as subject to an order) and the text of the order;  the title of the submission; a reference to any related people/organisations and/or directly related submissions; date imported to Ringtail; document identifier; the submission coversheet date; and an export of all the Ringtail metadata stored against the submission.<br/><br/>Submissions were assigned document identifiers with a SUBM prefix. The naming convention was SUBM.[xxxx].[yyy].[zzzz] where x was a four digit number used to identify the submittor, y was the number of the submission and z represented the starting page number.<br/><br/>Further notes related to the naming convention:<br/>- Where a submission was identified as a duplicate that had been processed twice (having come in, for example, via the website as well as via email) and been given two (x) identifiers, one number was considered superseded. This may show as a 'gap' in the numbering.<br/><br/>- Some people made multiple submissions, all of which were considered final (eg. 001 was the first submission by that person, 002 was the second and so on). In other cases people made replacement submissions where only the last submission was considered final (eg 002)<br/><br/>- RCFV submission cover-pages when provided (not needed for submissions loaded via the website) were given the page number 0, and page numbering for each submission started at 1. Submissions could be delimited [separated] at a document or appendix level with the document identifier indicating the page number that section of the submission started at.<br/><br/>In addition to the objective and workflow metadata fields in Ringtail the following fields were used for submissions metadata:<br/><br/>[SUB] Submission Type<br/>[SUB] Submitter name<br/>[SUB] Submitter org<br/>[SUB] Confidentiality - Original<br/>[SUB] Confidentiality - Legal Reviewed<br/>[SUB] icourts Redacted<br/>[SUB] icourts Redaction by<br/>[SUB] Redaction Reviewed by Legal Status<br/>[SUB] Legal Redaction Review by"
+      "The submissions in this series were managed in the Commission&#39;s legal discovery / case management system - a proprietary system known as &#39;Ringtail&#39;. Ringtail is an electronic discovery review system designed for law firms and corporate legal teams. It is Intranet and web-based with a relational SQL backend database. The system allowed users to: view native or Portable Document Format (PDF) files; search on, categorise and tag documents; add metadata and comments fields; make redactions over privileged/sensitive material and then produce the documents in a defensible manner.<br />\r\n<br />\r\nRingtail e-discovery software operated as an Intranet-based legal application technology for use with a web browser. It provided knowledge management and case preparation through an Intranet repository for litigation document and information management, and collaboration for legal cases. As a scalable,web-based application, Ringtail provided users with a flexible search and delivery framework and allowed them to tailor their research to meet specific information needs.<br />\r\n<br />\r\nRingtail provided the Commission&#39;s legal team with a review and analysis workflow. It enabled a range of metadata to be stored against each submission, as well as management of the redaction process.<br />\r\n<br />\r\nThe RCFV had the following two requirements of its document management system:<br />\r\n- The Royal Commission will maintain an electronic database using Ringtail software that will contain, amongst other things, copies of all material produced to the Royal Commission in response to a Notice (for example a Notice to Appear and Attend, or a Notice to Produce) or otherwise on a voluntary basis.<br />\r\n- Documents maintained using Ringtail software will be allocated a document identifier which will be an alphanumeric sequence which uniquely identifies a document within a collection of documents.<br />\r\n<br />\r\nWhilst the Ringtail system itself has not been transferred to Public Record Office Victoria (PROV) an extract of the metadata stored within it can be found in VPRS 18240 Legal Discovery / Case Management System Metadata Export. Refer to the latter series for further details of the system and the metadata maintained within it.<br />\r\n<br />\r\nSubmissions were assigned a unique document identifier, which appears on the top right hand corner of the document. Document identifiers are constructed after a protocol and indicate their source and content. Document identifiers begin with the prefix &#39;SUBM&#39;.<br />\r\n<br />\r\nMANAGEMENT OF SUBMISSIONS FROM RECEIPT TO PUBLICATION:<br />\r\nSubmissions could be received, either by email, mail, website, in person, or orally (in which case they were written up by a member of the Commission&#39;s staff). There was no prescribed format - they could be handwritten or typed. The &#39;raw&#39; submissions were first stored in the Commission&#39;s records management system, known as SharePoint (see VPRS 18230 Community Consultation and Engagement Records [Administrative and Investigative Records Collection]). This was essentially just an initial holding place, used for collection and logging, with virtually no analysis undertaken other than to check if the submission had a valid cover sheet, in which case it was considered valid and would progress further.<br />\r\n<br />\r\nValid submissions were then processed for import to Ringtail (the submissions in this series). They were converted to PDF if required and stamped with a document identifier on their top right hand corner. Document identifiers (if not already assigned by the parties/people submitting them) were assigned by the Commission in Ringtail. Metadata from the coversheet was stored against the submission in Ringtail. Data included name, organisation and status. Submissions were then reviewed by the legal team. If they were defamatory or too dangerous, no further use would be made of them. They were then reviewed for redaction (blacking-out of text) and could be redacted for legal, privacy, and/or safety reasons, including if they may identify or contain information about people affected by family violence (other than the person making the submission).<br />\r\n<br />\r\nExtracts were also taken from submissions that were considered of use for the Commission&#39;s research and analysis. These were maintained in a separate proprietary research and analysis system known as NVIVO (see VPRS 18238 Extracts from Submissions and Community Consultation Records [Research and Analysis System]).<br />\r\n<br />\r\nThose sending in submissions had the choice of opting for them to be treated by the Commission as public, anonymous or confidential. This categorisation had implications both for how the Commission could reference the submission in its report, and for whether or not the Commission decided to publish the submission on its website.<br />\r\n<br />\r\nIf a person or organisation requested confidentiality, the submission (or the identified confidential<br />\r\nparts of it) were not referenced in an identifying manner or published. If a person or organisation requested anonymity, their identifying details were removed in the event that their submission was referenced or published. If a person or organisation requested that the submission be treated as public, then the Commission could choose to reference it and publish it on the website.<br />\r\n<br />\r\nHowever, even where the Commission decided to publish a submission, they removed or redacted (blacked out) parts of submissions for legal, privacy and/or safety reasons, including if they may identify or contain information about people affected by family violence (other than the person making the submission). The Commission also reserved the right not to publish any submission at all if it considered it inappropriate to do so. Some content was unable to be published, for example if it contained content related to ongoing legal matters in the court system, or contained defamatory material. The Commission&#39;s media team undertook a final review of submissions prior to publication. Published versions of submissions are located in VPRS 18241 Submissions [Published].<br />\r\n<br />\r\nARRANGEMENT FOR PURPOSES OF TRANSFER TO PUBLIC RECORD OFFICE VICTORIA:<br />\r\nFor purposes of transfer to Public Record Office Victoria, the submissions in this series have been arranged in electronic files, based on submittor. Each submission constitutes a record within the file.<br />\r\n<br />\r\nThe key information or metadata that has been recorded for each submission includes the submittor name and organisation; a flag indicating if the submission is subject to an order (where the submission has been identifiable as subject to an order) and the text of the order; the title of the submission; a reference to any related people/organisations and/or directly related submissions; date imported to Ringtail; document identifier; the submission coversheet date; and an export of all the Ringtail metadata stored against the submission.<br />\r\n<br />\r\nSubmissions were assigned document identifiers with a SUBM prefix. The naming convention was SUBM.[xxxx].[yyy].[zzzz] where x was a four digit number used to identify the submittor, y was the number of the submission and z represented the starting page number.<br />\r\n<br />\r\nFurther notes related to the naming convention:<br />\r\n- Where a submission was identified as a duplicate that had been processed twice (having come in, for example, via the website as well as via email) and been given two (x) identifiers, one number was considered superseded. This may show as a &#39;gap&#39; in the numbering.<br />\r\n<br />\r\n- Some people made multiple submissions, all of which were considered final (eg. 001 was the first submission by that person, 002 was the second and so on). In other cases people made replacement submissions where only the last submission was considered final (eg 002)<br />\r\n<br />\r\n- RCFV submission cover-pages when provided (not needed for submissions loaded via the website) were given the page number 0, and page numbering for each submission started at 1. Submissions could be delimited [separated] at a document or appendix level with the document identifier indicating the page number that section of the submission started at.<br />\r\n<br />\r\nIn addition to the objective and workflow metadata fields in Ringtail the following fields were used for submissions metadata:<br />\r\n<br />\r\n[SUB] Submission Type<br />\r\n[SUB] Submitter name<br />\r\n[SUB] Submitter org<br />\r\n[SUB] Confidentiality - Original<br />\r\n[SUB] Confidentiality - Legal Reviewed<br />\r\n[SUB] icourts Redacted<br />\r\n[SUB] icourts Redaction by<br />\r\n[SUB] Redaction Reviewed by Legal Status<br />\r\n[SUB] Legal Redaction Review by"
     ],
     "resp_agency_id": [
       "1039"
     ],
     "resp_agency_title": [
-      "Department of the Premier and Cabinet"
+      "Department of Premier and Cabinet"
     ],
     "resp_agency_title_facet": [
-      "Department of the Premier and Cabinet"
+      "Department of Premier and Cabinet"
     ],
     "responsible_agents.date_ranges": [
       "[2015 TO 3000]"
@@ -1573253,7 +1573254,7 @@
     ],
     "responsible_agents.start_dt_qual": null,
     "responsible_agents.title": [
-      "Department of the Premier and Cabinet"
+      "Department of Premier and Cabinet"
     ],
     "rights_status": [
       "Closed"
@@ -1573271,12 +1573272,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1616537653,
+    "timestamp": 1797823299,
     "title": "Submissions [Legal Discovery/Case Management System]"
   },
   {
     "_id": "8F595DD2-F1AF-11E9-AE98-9929B340D4B2",
-    "_version_": 1816048570314260480,
+    "_version_": 1885203020632817664,
     "category": "Series",
     "citation": "VPRS 18229",
     "citation_sort": "18229",
@@ -1573313,28 +1573314,28 @@
     "end_dt": "2016",
     "end_dt_qual": null,
     "entity": "Record",
-    "format": null,
+    "format": "Digital",
     "function_content": [
-      "This series consists of a collection of records utilised by the Commissioners of the Royal Commission into Family Violence (RCFV) from 2015 to 2016.<br/><br/>The records consist of meeting minutes, readings, speaking notes and briefing material received prior to Commissioner attendance at various meetings and/or community consultations. Hearings and submissions are also included in the series.<br/><br/>For a more complete set of records, see also the following series:<br/>- VPRS 18228 Submissions [Legal Discovery/Case Management System]. This series contains the full set of unredacted Submissions which were managed in the Commission's legal discovery / case management system (known as Ringtail).<br/>- VPRS 18237 Legal and Research Records [Legal Discovery/Case Management System]. This series contains materials within Ringtail that were reviewed and analysed by the Commission's legal team to support the hearings phase and the research team to aid in the report development."
+      "This series consists of a collection of records utilised by the Commissioners of the Royal Commission into Family Violence (RCFV) from 2015 to 2016.<br />\r\n<br />\r\nThe records consist of meeting minutes, readings, speaking notes and briefing material received prior to Commissioner attendance at various meetings and/or community consultations. Hearings and submissions are also included in the series.<br />\r\n<br />\r\nFor a more complete set of records, see also the following series:<br />\r\n- VPRS 18228 Submissions [Legal Discovery/Case Management System]. This series contains the full set of unredacted Submissions which were managed in the Commission&#39;s legal discovery / case management system (known as Ringtail).<br />\r\n- VPRS 18237 Legal and Research Records [Legal Discovery/Case Management System]. This series contains materials within Ringtail that were reviewed and analysed by the Commission&#39;s legal team to support the hearings phase and the research team to aid in the report development."
     ],
     "how_to_use": [
-      "Browse or keyword search to identify records of interest.<br/><br/>As of March 2018, the records in this series are not available via the online catalogue, and may not be until some time in 2019. This is due to PROV transitioning to a new Digital Archive. Please direct all enquiries for access to the digital records to PROV."
+      "Browse or keyword search to identify records of interest."
     ],
     "identifier.PID.id": "8F595DD2-F1AF-11E9-AE98-9929B340D4B2",
     "identifier.PROV_ACM.id": "VPRS 18229",
     "jurisdictional_coverage": null,
     "location": null,
     "recordkeeping_system": [
-      "The records were stored and accessed by the Commissioners via Microsoft Sharepoint - a browser-based collaboration and document management platform. Sharepoint was used by RCFV as an initial 'holding' tool for documents, where they were collected and logged. From Sharepoint, documents were generally then imported into the Ringtail system. See above for references to other series that contained records in the Ringtail system.<br/><br/>RCFV arranged documents in Sharepoint into 9 main sites:<br/><br/>1.\tCommissioners<br/>2.\tCommunity Consultations<br/>3.\tCommunity Engagement<br/>4.\tInterviews<br/>5.\tLegal<br/>6.\tRCFV<br/>7.\tRegistry<br/>8.\tResearch<br/>9.\tSubmissions.<br/><br/>Business units within the RCFV accessed relevant documents via their assigned site/s.<br/><br/>This series consists of records that were stored in the Commissioners site in Sharepoint. Records were arranged by subject in the following sub-sites:<br/><br/>1.1\tCommissioners - Shared Documents<br/>1.2\tCommissioners - Faulkner Reading<br/>1.3\tCommissioners - Neave RC Documents<br/>1.4\tCommissioners - Neave Reading<br/>1.5\tCommissioners - Nicholson Reading.<br/><br/>Provision was made for the following details to be included in the metadata for the records transferred (however this data may not be readily available for keyword search):<br/><br/>SharePoint Site<br/>SharePoint Path<br/>SharePoint filename<br/>File Size<br/>SharePoint UniqueId<br/>Created<br/>Created By<br/>Modified<br/>Modified By<br/>Checked Out To<br/>VersionType<br/>VersionCount<br/>VersionList<br/>VersionListCreated<br/>VersionListCreatedBy<br/>Display Name<br/>Title<br/>Content Type<br/>Confidential<br/>[IC] Caveat<br/>[LR] Subject to Non-publication Order<br/>[SP] Notice direction<br/>Attendees<br/>Location RCFV<br/>Meeting date<br/>Meeting type<br/>Note Type<br/>Note Theme<br/>Session<br/>Cohort<br/>Date Issued<br/>Research Type<br/>Research Cohort<br/>Agency Organization<br/>Form of Violence<br/>Subject matter<br/>To Whom"
+      "The records were stored and accessed by the Commissioners via Microsoft Sharepoint - a browser-based collaboration and document management platform. Sharepoint was used by RCFV as an initial &#39;holding&#39; tool for documents, where they were collected and logged. From Sharepoint, documents were generally then imported into the Ringtail system. See above for references to other series that contained records in the Ringtail system.<br />\r\n<br />\r\nRCFV arranged documents in Sharepoint into 9 main sites:<br />\r\n<br />\r\n1. Commissioners<br />\r\n2. Community Consultations<br />\r\n3. Community Engagement<br />\r\n4. Interviews<br />\r\n5. Legal<br />\r\n6. RCFV<br />\r\n7. Registry<br />\r\n8. Research<br />\r\n9. Submissions.<br />\r\n<br />\r\nBusiness units within the RCFV accessed relevant documents via their assigned site/s.<br />\r\n<br />\r\nThis series consists of records that were stored in the Commissioners site in Sharepoint. Records were arranged by subject in the following sub-sites:<br />\r\n<br />\r\n1.1 Commissioners - Shared Documents<br />\r\n1.2 Commissioners - Faulkner Reading<br />\r\n1.3 Commissioners - Neave RC Documents<br />\r\n1.4 Commissioners - Neave Reading<br />\r\n1.5 Commissioners - Nicholson Reading.<br />\r\n<br />\r\nProvision was made for the following details to be included in the metadata for the records transferred (however this data may not be readily available for keyword search):<br />\r\n<br />\r\nSharePoint Site<br />\r\nSharePoint Path<br />\r\nSharePoint filename<br />\r\nFile Size<br />\r\nSharePoint UniqueId<br />\r\nCreated<br />\r\nCreated By<br />\r\nModified<br />\r\nModified By<br />\r\nChecked Out To<br />\r\nVersionType<br />\r\nVersionCount<br />\r\nVersionList<br />\r\nVersionListCreated<br />\r\nVersionListCreatedBy<br />\r\nDisplay Name<br />\r\nTitle<br />\r\nContent Type<br />\r\nConfidential<br />\r\n[IC] Caveat<br />\r\n[LR] Subject to Non-publication Order<br />\r\n[SP] Notice direction<br />\r\nAttendees<br />\r\nLocation RCFV<br />\r\nMeeting date<br />\r\nMeeting type<br />\r\nNote Type<br />\r\nNote Theme<br />\r\nSession<br />\r\nCohort<br />\r\nDate Issued<br />\r\nResearch Type<br />\r\nResearch Cohort<br />\r\nAgency Organization<br />\r\nForm of Violence<br />\r\nSubject matter<br />\r\nTo Whom"
     ],
     "resp_agency_id": [
       "1039"
     ],
     "resp_agency_title": [
-      "Department of the Premier and Cabinet"
+      "Department of Premier and Cabinet"
     ],
     "resp_agency_title_facet": [
-      "Department of the Premier and Cabinet"
+      "Department of Premier and Cabinet"
     ],
     "responsible_agents.date_ranges": [
       "[2015 TO 3000]"
@@ -1573351,9 +1573352,11 @@
     ],
     "responsible_agents.start_dt_qual": null,
     "responsible_agents.title": [
-      "Department of the Premier and Cabinet"
+      "Department of Premier and Cabinet"
     ],
-    "rights_status": null,
+    "rights_status": [
+      "Closed"
+    ],
     "series_id": "18229",
     "series_in_custody.date_range": [
       "[2015 TO 2016]"
@@ -1573367,7 +1573370,7 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1616537659,
+    "timestamp": 1797823302,
     "title": "Commissioners' Records [Administrative and Investigative Records Collection]"
   },
   {
@@ -1573475,7 +1573478,7 @@
   },
   {
     "_id": "8F5CB934-F1AF-11E9-AE98-B3DD6ECCA383",
-    "_version_": 1816048570317406208,
+    "_version_": 1885203020646449152,
     "category": "Series",
     "citation": "VPRS 18231",
     "citation_sort": "18231",
@@ -1573514,26 +1573517,26 @@
     "entity": "Record",
     "format": "Digital",
     "function_content": [
-      "This series consists of a collection of records created by the legal team of the Royal Commission into Family Violence (RCFV) from 2015 to 2016.<br/><br/>Records include: correspondence; memoranda to the Commissioners and Counsel Assisting; and reconciliation and analysis summaries of material provided to the Royal Commission under compulsion (i.e. pursuant to a Notice to Produce or Request for Information).<br/><br/>Witness statements drafted by the Royal Commission's legal team are also included which were also reviewed by the research and policy teams who did not have access to the Legal Discovery / Case Management System called Ringtail.<br/><br/>For a more complete set of records, see also the following series:<br/>- VPRS 18237 Legal and Research Records [Legal Discovery / Case Management System]."
+      "This series consists of a collection of records created by the legal team of the Royal Commission into Family Violence (RCFV) from 2015 to 2016.<br />\r\n<br />\r\nRecords include: correspondence; memoranda to the Commissioners and Counsel Assisting; and reconciliation and analysis summaries of material provided to the Royal Commission under compulsion (i.e. pursuant to a Notice to Produce or Request for Information).<br />\r\n<br />\r\nWitness statements drafted by the Royal Commission&#39;s legal team are also included which were also reviewed by the research and policy teams who did not have access to the Legal Discovery / Case Management System called Ringtail.<br />\r\n<br />\r\nFor a more complete set of records, see also the following series:<br />\r\n- VPRS 18237 Legal and Research Records [Legal Discovery / Case Management System]."
     ],
     "how_to_use": [
-      "Browse or keyword search to identify records of interest.<br/><br/>As of March 2018, the records in this series are not available via the online catalogue, and may not be until some time in 2019. This is due to PROV transitioning to a new Digital Archive. Please direct all enquiries for access to the digital records to PROV."
+      "Browse or keyword search to identify records of interest."
     ],
     "identifier.PID.id": "8F5CB934-F1AF-11E9-AE98-B3DD6ECCA383",
     "identifier.PROV_ACM.id": "VPRS 18231",
     "jurisdictional_coverage": null,
     "location": null,
     "recordkeeping_system": [
-      "The records were stored and accessed by staff via Microsoft SharePoint - a browser-based collaboration and document management platform. SharePoint was used by RCFV as an initial 'holding' tool for documents, where they were collected and logged. From SharePoint, documents were generally then imported into the Ringtail system. See above for reference to other series that contained records in the Ringtail system.<br/><br/>RCFV arranged documents in Sharepoint into 9 main sites:<br/>1. Commissioners<br/>2. Community Consultations<br/>3. Community Engagement<br/>4. Interviews<br/>5. Legal<br/>6. RCFV<br/>7. Registry<br/>8. Research<br/>9. Submissions.<br/><br/>Business units within the RCFV accessed relevant documents via their assigned site/s.<br/><br/>This series consists of records that were stored in the Legal site in Sharepoint. Records were arranged in the following sub-site:<br/><br/>5.1 Legal - Shared Documents.<br/><br/>Provision was made to record the following details, included in the metadata for the records transferred (but may not be readily available for keyword search):<br/><br/>SharePoint Site<br/>SharePoint Path<br/>SharePoint filename<br/>File Size<br/>SharePoint UniqueId<br/>Created<br/>Created By<br/>Modified<br/>Modified By<br/>Checked Out To<br/>VersionType<br/>VersionCount<br/>VersionList<br/>VersionListCreated<br/>VersionListCreatedBy<br/>Display Name<br/>Title<br/>Content Type<br/>Confidential<br/>[IC] Caveat<br/>[LR] Subject to Non-publication Order<br/>[SP] Notice direction<br/>Attendees<br/>Location RCFV<br/>Meeting date<br/>Meeting type<br/>Note Type<br/>Note Theme<br/>Session<br/>Cohort<br/>Date Issued<br/>Research Type<br/>Research Cohort<br/>Agency Organization<br/>Form of Violence<br/>Subject matter<br/>To Whom"
+      "The records were stored and accessed by staff via Microsoft SharePoint - a browser-based collaboration and document management platform. SharePoint was used by RCFV as an initial &#39;holding&#39; tool for documents, where they were collected and logged. From SharePoint, documents were generally then imported into the Ringtail system. See above for reference to other series that contained records in the Ringtail system.<br />\r\n<br />\r\nRCFV arranged documents in Sharepoint into 9 main sites:<br />\r\n1. Commissioners<br />\r\n2. Community Consultations<br />\r\n3. Community Engagement<br />\r\n4. Interviews<br />\r\n5. Legal<br />\r\n6. RCFV<br />\r\n7. Registry<br />\r\n8. Research<br />\r\n9. Submissions.<br />\r\n<br />\r\nBusiness units within the RCFV accessed relevant documents via their assigned site/s.<br />\r\n<br />\r\nThis series consists of records that were stored in the Legal site in Sharepoint. Records were arranged in the following sub-site:<br />\r\n<br />\r\n5.1 Legal - Shared Documents.<br />\r\n<br />\r\nProvision was made to record the following details, included in the metadata for the records transferred (but may not be readily available for keyword search):<br />\r\n<br />\r\nSharePoint Site<br />\r\nSharePoint Path<br />\r\nSharePoint filename<br />\r\nFile Size<br />\r\nSharePoint UniqueId<br />\r\nCreated<br />\r\nCreated By<br />\r\nModified<br />\r\nModified By<br />\r\nChecked Out To<br />\r\nVersionType<br />\r\nVersionCount<br />\r\nVersionList<br />\r\nVersionListCreated<br />\r\nVersionListCreatedBy<br />\r\nDisplay Name<br />\r\nTitle<br />\r\nContent Type<br />\r\nConfidential<br />\r\n[IC] Caveat<br />\r\n[LR] Subject to Non-publication Order<br />\r\n[SP] Notice direction<br />\r\nAttendees<br />\r\nLocation RCFV<br />\r\nMeeting date<br />\r\nMeeting type<br />\r\nNote Type<br />\r\nNote Theme<br />\r\nSession<br />\r\nCohort<br />\r\nDate Issued<br />\r\nResearch Type<br />\r\nResearch Cohort<br />\r\nAgency Organization<br />\r\nForm of Violence<br />\r\nSubject matter<br />\r\nTo Whom"
     ],
     "resp_agency_id": [
       "1039"
     ],
     "resp_agency_title": [
-      "Department of the Premier and Cabinet"
+      "Department of Premier and Cabinet"
     ],
     "resp_agency_title_facet": [
-      "Department of the Premier and Cabinet"
+      "Department of Premier and Cabinet"
     ],
     "responsible_agents.date_ranges": [
       "[2015 TO 3000]"
@@ -1573550,7 +1573553,7 @@
     ],
     "responsible_agents.start_dt_qual": null,
     "responsible_agents.title": [
-      "Department of the Premier and Cabinet"
+      "Department of Premier and Cabinet"
     ],
     "rights_status": [
       "Closed"
@@ -1573568,7 +1573571,7 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1616537660,
+    "timestamp": 1797824046,
     "title": "Legal Team Records [Administrative and Investigative Records Collection]"
   },
   {
@@ -1574259,7 +1574262,7 @@
   },
   {
     "_id": "9024C42C-F1AF-11E9-AE98-DB8D42FA741A",
-    "_version_": 1816048570328940544,
+    "_version_": 1885384214758555648,
     "category": "Series",
     "citation": "VPRS 18239",
     "citation_sort": "18239",
@@ -1574298,26 +1574301,26 @@
     "entity": "Record",
     "format": "Digital",
     "function_content": [
-      "This series consists of the entire collection of emails managed by senior staff of the Royal Commission into Family Violence (RCFV) from 2015 to 2016.<br/><br/>Senior staff included:<br/>- RCFV CEO<br/>- Commissioners, of which there were three<br/>- Executive staff from Community and Engagement, Legal, Media and Research teams<br/>- icourts key staff (icourts was the law firm and a legal technology consultancy that were contracted to manage the electronic evidence of the RCFV).<br/><br/>The mailboxes from the above listed executive, Commissioners and key legal team members have been represented in this series to highlight decision making. The terms 'actors' and 'email custodians' have been used to represent the individuals' whose inboxes form this series.<br/><br/>The emails are preserved in .eml (electronic mail format). This type of file extension for an email message saved to a file is done so in the MIME RFC 822 standard format. The .eml files can contain plain ASCII text for the headers and the main message body as well as hyperlinks and attachments.<br/><br/>Examples of emails which may be interest to researchers are those which contain Submissions in their raw form, with an accompanying email; and certain Witness Statements, which were emailed to the Commission in their raw, unredacted form.<br/><br/>See also:<br/>- VPRS 18241 for Submissions [Published]<br/>- VPRS 18228 for Submissions [Legal Discovery / Case Management System] (contained in the Ringtail system, which was the Commission's legal discovery / case management system.)<br/>- VPRS 18244 for Witness Statements and Attachments [Published]<br/>- VPRS 18232 for Witness Statements [Legal Discovery / Case Management System] (contained in Ringtail)<br/><br/>Emails contained in this series will be of varying levels of relevance to researchers. Given all emails for the Commission's senior staff have been preserved in this series, it is likely many emails will be either duplicates or ephemeral in nature, and of little enduring value. Drafts can be identified by the absence of data in the 'sent to' field.<br/><br/>Note that some emails in this series are subject to an order prohibiting the publication of any information that may enable the identity of the person who has given information or evidence to the Commission to be ascertained. Emails that are known to be subject to an order have been flagged as such."
+      "This series consists of the entire collection of emails managed by senior staff of the Royal Commission into Family Violence (RCFV) from 2015 to 2016.<br />\r\n<br />\r\nSenior staff included:<br />\r\n- RCFV CEO<br />\r\n- Commissioners, of which there were three<br />\r\n- Executive staff from Community and Engagement, Legal, Media and Research teams<br />\r\n- icourts key staff (icourts was the law firm and a legal technology consultancy that were contracted to manage the electronic evidence of the RCFV).<br />\r\n<br />\r\nThe mailboxes from the above listed executive, Commissioners and key legal team members have been represented in this series to highlight decision making. The terms &#39;actors&#39; and &#39;email custodians&#39; have been used to represent the individuals&#39; whose inboxes form this series.<br />\r\n<br />\r\nThe emails are preserved in .eml (electronic mail format). This type of file extension for an email message saved to a file is done so in the MIME RFC 822 standard format. The .eml files can contain plain ASCII text for the headers and the main message body as well as hyperlinks and attachments.<br />\r\n<br />\r\nExamples of emails which may be interest to researchers are those which contain Submissions in their raw form, with an accompanying email; and certain Witness Statements, which were emailed to the Commission in their raw, unredacted form.<br />\r\n<br />\r\nSee also:<br />\r\n- VPRS 18241 for Submissions [Published]<br />\r\n- VPRS 18228 for Submissions [Legal Discovery / Case Management System] (contained in the Ringtail system, which was the Commission&#39;s legal discovery / case management system.)<br />\r\n- VPRS 18244 for Witness Statements and Attachments [Published]<br />\r\n- VPRS 18232 for Witness Statements [Legal Discovery / Case Management System] (contained in Ringtail)<br />\r\n<br />\r\nEmails contained in this series will be of varying levels of relevance to researchers. Given all emails for the Commission&#39;s senior staff have been preserved in this series, it is likely many emails will be either duplicates or ephemeral in nature, and of little enduring value. Drafts can be identified by the absence of data in the &#39;sent to&#39; field.<br />\r\n<br />\r\nNote that some emails in this series are subject to an order prohibiting the publication of any information that may enable the identity of the person who has given information or evidence to the Commission to be ascertained. Emails that are known to be subject to an order have been flagged as such."
     ],
     "how_to_use": [
-      "Consult the list of records to locate the email of interest.<br/><br/>As of March 2018, the records in this series are not available via the online catalogue, and may not be until some time in 2019. This is due to PROV transitioning to a new Digital Archive. Please direct all enquiries for access to the digital records to PROV."
+      "Consult the list of records to locate the email of interest."
     ],
     "identifier.PID.id": "9024C42C-F1AF-11E9-AE98-DB8D42FA741A",
     "identifier.PROV_ACM.id": "VPRS 18239",
     "jurisdictional_coverage": null,
     "location": null,
     "recordkeeping_system": [
-      "The emails in this series were stored in Microsoft Exchange, which was a proprietary mail server and calendaring server developed by the Microsoft Corporation. It ran exclusively on Windows Server operating systems. The emails in this series are preserved in .eml (electronic mail format).<br/><br/>This series does not have a clear system of arrangement. Key word searching within the series could be used to find emails in a number of ways, including based on the name of senior Commission staff member."
+      "The emails in this series were stored in Microsoft Exchange, which was a proprietary mail server and calendaring server developed by the Microsoft Corporation. It ran exclusively on Windows Server operating systems. The emails in this series are preserved in .eml (electronic mail format).<br />\r\n<br />\r\nThis series does not have a clear system of arrangement. Key word searching within the series could be used to find emails in a number of ways, including based on the name of senior Commission staff member."
     ],
     "resp_agency_id": [
       "1039"
     ],
     "resp_agency_title": [
-      "Department of the Premier and Cabinet"
+      "Department of Premier and Cabinet"
     ],
     "resp_agency_title_facet": [
-      "Department of the Premier and Cabinet"
+      "Department of Premier and Cabinet"
     ],
     "responsible_agents.date_ranges": [
       "[2015 TO 3000]"
@@ -1574334,7 +1574337,7 @@
     ],
     "responsible_agents.start_dt_qual": null,
     "responsible_agents.title": [
-      "Department of the Premier and Cabinet"
+      "Department of Premier and Cabinet"
     ],
     "rights_status": [
       "Closed"
@@ -1574352,7 +1574355,7 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1616537690,
+    "timestamp": 1797824764,
     "title": "Email [Senior Officers of the Commission]"
   },
   {
@@ -1574455,7 +1574458,7 @@
   },
   {
     "_id": "9027834E-F1AF-11E9-AE98-27B2C97B4758",
-    "_version_": 1816048570331037696,
+    "_version_": 1885384214765895680,
     "category": "Series",
     "citation": "VPRS 18241",
     "citation_sort": "18241",
@@ -1574494,26 +1574497,26 @@
     "entity": "Record",
     "format": "Digital",
     "function_content": [
-      "This series contains written submissions to the Royal Commission into Family Violence (RCFV).The submissions in this series are those that were published to the Commission's website during the course of the Commission.<br/><br/>Submissions were received from individuals and organisations, and were considered by the Commission to be critical to its task of investigating issues relating to its terms of reference. An issues paper was released on 31 March 2015 to guide their preparation (see VPRS 18245 Terms of Reference and Procedural Records [Published]). There was no prescribed format - they could be typed or handwritten or given verbally if there was difficulty writing - in which case the submission was written up by a member of the Commission's staff. Nearly 1000 submissions were received up to the closing date of 29th May 2015.<br/><br/>The key information recorded for each submission in this series includes:<br/>- The name of the person or organisation associated with the submission (or Anonymous).<br/>- The submission title.<br/>- The date from the signed coversheet that accompanied the submission or in the case of submissions that were delivered via the Commission's web portal, the date the submission was uploaded.<br/>- The number assigned to the submission by the Commission.<br/><br/>Not all submissions received by the Commission were published, or published in full. This series contains only those that were published.<br/><br/>Those sending in submissions had the choice of opting for them to be treated by the Commission as public, anonymous or confidential. This categorisation had implications both for how the Commission could reference the submission in its report, and for whether or not the Commission decided to publish the submission on its website.<br/><br/>If a person or organisation requested confidentiality, the submission (or the identified confidential parts of it) were not referenced in an identifying manner or published. If a person or organisation requested anonymity, their identifying details were removed in the event that their submission was referenced or published. If a person or organisation requested that the submission be treated as public, then the Commission could choose to reference it and publish it on the website.<br/><br/>However, even where the Commission decided to publish a submission, they removed or redacted (blacked out) parts of submissions for legal, privacy and/or safety reasons, including if they may identify or contain information about people affected by family violence (other than the person making the submission). The Commission also reserved the right not to publish any submission at all if it considered it inappropriate to do so. Some content was unable to be published, for example if it contained content related to ongoing legal matters in the court system, or contained defamatory material.<br/><br/>Related 'submissions' series include:<br/>- VPRS 18228 Submissions [Legal Discovery/Case Management System]. This series consists of the full set of unredacted submissions received by the Commission, with their associated internal management metadata.<br/>- VPRS 18240 Legal Discovery / Case Management System Metadata Export. This series consists of a consolidated metadata export from the Commission's legal discovery / case management system.<br/>- VPRS 18245 Terms of Reference and Procedural Records [Published]. The issues paper and coversheet proforma referred to above can be found in this series.<br/>- VPRS 18238 Extracts from Submissions and Community Consultation Records [Research and Analysis System]. This series consists of extracts from submissions, marked up to indicate text that was of interest to the Commission's research and analysis.<br/>- VPRS 18230 Community Consultation and Engagement Records [Administrative and Investigative Records Collection]. This series contains the unredacted 'raw' submissions as they were first received, including covering correspondence if there was any (only occasionally substantive in nature). Submissions were processed (reviewed for redaction, checked if defamatory etc.) from here into the Commission's legal discovery / case management system.<br/>- VPRS 18239 Email [Senior Officers of the Commission]. This series may contain 'raw' submissions and covering correspondence that were emailed to the Commission.<br/>- VPRS 18248 Final Report. This series contains the Final Report published by the Commission.<br/><br/>A detailed description of the management process for submissions can be found in VPRS 18228 Submissions [Legal Discovery/Case Management System] and VPRS 18240 Legal Discovery / Case Management System Metadata Export.<br/><br/>General information about submissions is available in the Commission's final report, in particular, Volume 1, Section 1: 'The Royal Commission and its work'."
+      "This series contains written submissions to the Royal Commission into Family Violence (RCFV).The submissions in this series are those that were published to the Commission&#39;s website during the course of the Commission.<br />\r\n<br />\r\nSubmissions were received from individuals and organisations, and were considered by the Commission to be critical to its task of investigating issues relating to its terms of reference. An issues paper was released on 31 March 2015 to guide their preparation (see VPRS 18245 Terms of Reference and Procedural Records [Published]). There was no prescribed format - they could be typed or handwritten or given verbally if there was difficulty writing - in which case the submission was written up by a member of the Commission&#39;s staff. Nearly 1000 submissions were received up to the closing date of 29th May 2015.<br />\r\n<br />\r\nThe key information recorded for each submission in this series includes:<br />\r\n- The name of the person or organisation associated with the submission (or Anonymous).<br />\r\n- The submission title.<br />\r\n- The date from the signed coversheet that accompanied the submission or in the case of submissions that were delivered via the Commission&#39;s web portal, the date the submission was uploaded.<br />\r\n- The number assigned to the submission by the Commission.<br />\r\n<br />\r\nNot all submissions received by the Commission were published, or published in full. This series contains only those that were published.<br />\r\n<br />\r\nThose sending in submissions had the choice of opting for them to be treated by the Commission as public, anonymous or confidential. This categorisation had implications both for how the Commission could reference the submission in its report, and for whether or not the Commission decided to publish the submission on its website.<br />\r\n<br />\r\nIf a person or organisation requested confidentiality, the submission (or the identified confidential parts of it) were not referenced in an identifying manner or published. If a person or organisation requested anonymity, their identifying details were removed in the event that their submission was referenced or published. If a person or organisation requested that the submission be treated as public, then the Commission could choose to reference it and publish it on the website.<br />\r\n<br />\r\nHowever, even where the Commission decided to publish a submission, they removed or redacted (blacked out) parts of submissions for legal, privacy and/or safety reasons, including if they may identify or contain information about people affected by family violence (other than the person making the submission). The Commission also reserved the right not to publish any submission at all if it considered it inappropriate to do so. Some content was unable to be published, for example if it contained content related to ongoing legal matters in the court system, or contained defamatory material.<br />\r\n<br />\r\nRelated &#39;submissions&#39; series include:<br />\r\n- VPRS 18228 Submissions [Legal Discovery/Case Management System]. This series consists of the full set of unredacted submissions received by the Commission, with their associated internal management metadata.<br />\r\n- VPRS 18240 Legal Discovery / Case Management System Metadata Export. This series consists of a consolidated metadata export from the Commission&#39;s legal discovery / case management system.<br />\r\n- VPRS 18245 Terms of Reference and Procedural Records [Published]. The issues paper and coversheet proforma referred to above can be found in this series.<br />\r\n- VPRS 18238 Extracts from Submissions and Community Consultation Records [Research and Analysis System]. This series consists of extracts from submissions, marked up to indicate text that was of interest to the Commission&#39;s research and analysis.<br />\r\n- VPRS 18230 Community Consultation and Engagement Records [Administrative and Investigative Records Collection]. This series contains the unredacted &#39;raw&#39; submissions as they were first received, including covering correspondence if there was any (only occasionally substantive in nature). Submissions were processed (reviewed for redaction, checked if defamatory etc.) from here into the Commission&#39;s legal discovery / case management system.<br />\r\n- VPRS 18239 Email [Senior Officers of the Commission]. This series may contain &#39;raw&#39; submissions and covering correspondence that were emailed to the Commission.<br />\r\n- VPRS 18248 Final Report. This series contains the Final Report published by the Commission.<br />\r\n<br />\r\nA detailed description of the management process for submissions can be found in VPRS 18228 Submissions [Legal Discovery/Case Management System] and VPRS 18240 Legal Discovery / Case Management System Metadata Export.<br />\r\n<br />\r\nGeneral information about submissions is available in the Commission&#39;s final report, in particular, Volume 1, Section 1: &#39;The Royal Commission and its work&#39;."
     ],
     "how_to_use": [
-      "Browse or keyword search to identify submissions of interest.<br/><br/>As of March 2018, some of the records in this series are not available via the online catalogue, and may not be until some time in 2019. This is due to PROV transitioning to a new Digital Archive. Please direct all enquiries for access to the digital records to PROV."
+      "Browse or keyword search to identify submissions of interest."
     ],
     "identifier.PID.id": "9027834E-F1AF-11E9-AE98-27B2C97B4758",
     "identifier.PROV_ACM.id": "VPRS 18241",
     "jurisdictional_coverage": null,
     "location": null,
     "recordkeeping_system": [
-      "The submissions in this series were maintained as part of the Commission's website and were managed as a discrete set of documents, identified as being able to be made available to the public.<br/><br/>Submissions were assigned a unique document identifier (stamped on the top right hand corner) and a sequential number. Note that gaps in numbering in this series are because not all submissions were published.<br/><br/>Further details regarding the management process for submissions can be found in VPRS 18228 Submissions [Legal Discovery/Case Management System] and VPRS 18240 Legal Discovery / Case Management System Metadata Export.<br/><br/>ARRANGEMENT FOR PURPOSES OF TRANSFER TO PUBLIC RECORD OFFICE VICTORIA<br/><br/>Each submission in this series has been arranged in an electronic file. If a person or party made more than one submission, they will be contained in separate files. Each submission constitutes a record within the file. The key information or metadata that has been recorded for each submission includes the name of the person or organisation associated with the submission (or Anonymous); the submission title; the date from the signed coversheet that accompanied the submission or in the case of submissions that were delivered via the Commission's web portal, the date the submission was uploaded; and, the number assigned to the submission by the Commission."
+      "The submissions in this series were maintained as part of the Commission&#39;s website and were managed as a discrete set of documents, identified as being able to be made available to the public.<br />\r\n<br />\r\nSubmissions were assigned a unique document identifier (stamped on the top right hand corner) and a sequential number. Note that gaps in numbering in this series are because not all submissions were published.<br />\r\n<br />\r\nFurther details regarding the management process for submissions can be found in VPRS 18228 Submissions [Legal Discovery/Case Management System] and VPRS 18240 Legal Discovery / Case Management System Metadata Export.<br />\r\n<br />\r\nARRANGEMENT FOR PURPOSES OF TRANSFER TO PUBLIC RECORD OFFICE VICTORIA<br />\r\n<br />\r\nEach submission in this series has been arranged in an electronic file. If a person or party made more than one submission, they will be contained in separate files. Each submission constitutes a record within the file. The key information or metadata that has been recorded for each submission includes the name of the person or organisation associated with the submission (or Anonymous); the submission title; the date from the signed coversheet that accompanied the submission or in the case of submissions that were delivered via the Commission&#39;s web portal, the date the submission was uploaded; and, the number assigned to the submission by the Commission."
     ],
     "resp_agency_id": [
       "1039"
     ],
     "resp_agency_title": [
-      "Department of the Premier and Cabinet"
+      "Department of Premier and Cabinet"
     ],
     "resp_agency_title_facet": [
-      "Department of the Premier and Cabinet"
+      "Department of Premier and Cabinet"
     ],
     "responsible_agents.date_ranges": [
       "[2015 TO 3000]"
@@ -1574530,7 +1574533,7 @@
     ],
     "responsible_agents.start_dt_qual": null,
     "responsible_agents.title": [
-      "Department of the Premier and Cabinet"
+      "Department of Premier and Cabinet"
     ],
     "rights_status": [
       "Open"
@@ -1574548,12 +1574551,12 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1616537710,
+    "timestamp": 1797971885,
     "title": "Submissions [Published]"
   },
   {
     "_id": "902909EF-F1AF-11E9-AE98-A90D58D88FCC",
-    "_version_": 1816048570332086272,
+    "_version_": 1885384215176937472,
     "category": "Series",
     "citation": "VPRS 18242",
     "citation_sort": "18242",
@@ -1574608,10 +1574611,10 @@
       "1039"
     ],
     "resp_agency_title": [
-      "Department of the Premier and Cabinet"
+      "Department of Premier and Cabinet"
     ],
     "resp_agency_title_facet": [
-      "Department of the Premier and Cabinet"
+      "Department of Premier and Cabinet"
     ],
     "responsible_agents.date_ranges": [
       "[2015 TO 3000]"
@@ -1574628,7 +1574631,7 @@
     ],
     "responsible_agents.start_dt_qual": null,
     "responsible_agents.title": [
-      "Department of the Premier and Cabinet"
+      "Department of Premier and Cabinet"
     ],
     "rights_status": [
       "Open"
@@ -1574646,7 +1574649,7 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1616537712,
+    "timestamp": 1798003257,
     "title": "Hearings Records [Published]"
   },
   {
@@ -1575043,7 +1575046,7 @@
   },
   {
     "_id": "9030F934-F1AF-11E9-AE98-F79BCD42172A",
-    "_version_": 1842898012222783488,
+    "_version_": 1885384214771138560,
     "category": "Series",
     "citation": "VPRS 18247",
     "citation_sort": "18247",
@@ -1575082,10 +1575085,10 @@
     "entity": "Record",
     "format": "Digital and physical",
     "function_content": [
-      "This series contains content that was provided to legal representatives of parties with leave to appear before the Royal Commission into Family Violence (RCFV), during the hearings phase. Certain written submissions are included, some of which may be redacted.<br/><br/>This series also contains aide memoirs and briefs to Commissioners, of which there are approximately 45 separate briefs.<br/><br/>Note that some material in this series is subject to an order prohibiting the publication of any information that may enable the identity of the person who has given information or evidence to the Commission to be ascertained. Specific CourtBooks that are known to be subject to an order have been flagged as such.<br/><br/>This CourtBooks series consists of two consignments - P0001 are digital records; and P0002 are physical records.<br/><br/>Consignment P0001 digital material is made up from two separate repositories:<br/><br/>* From Microsoft SharePoint -<br/>This is the digital copy of the briefing material supplied by the RCFV Legal team to the Commissioners and Counsel for each day of hearings (public and private). Hearings days explored specific themes, known as modules (e.g. Module 02 Children Introduction and early intervention; Module 03 Children Intervention and response). The records consist of copies of the days witness statements and their annexures, submissions where relevant (some are redacted for privacy reasons) and other supporting documents, as relevant.<br/><br/>* From Pipen -<br/>These consist of materials served to the relevant parties' representatives by the RCFV before being presented in hearings (generally the Victorian Government Solicitors Office). These records largely consist of witness statements and their annexures. They may include some draft materials when a signed statement was unavailable.<br/><br/>Consignment P0002 is made up of physical records. The records consist of the hardcopy of the briefing material supplied by the Legal team to the Commissioners and Counsel for each day of hearings (public and private). Hearings days explored specific themes, known as modules (see above for examples). These consist of copies of the days witness statements and their annexures, submissions where relevant (some redacted) and other supporting documents as relevant. The Commissioner's copies are the primary set; and annotated material from the other Commissioners or Counsel have also been included in this consignment, where relevant."
+      "This series contains content that was provided to legal representatives of parties with leave to appear before the Royal Commission into Family Violence (RCFV), during the hearings phase. Certain written submissions are included, some of which may be redacted.<br />\r\n<br />\r\nThis series also contains aide memoirs and briefs to Commissioners, of which there are approximately 45 separate briefs.<br />\r\n<br />\r\nNote that some material in this series is subject to an order prohibiting the publication of any information that may enable the identity of the person who has given information or evidence to the Commission to be ascertained. Specific CourtBooks that are known to be subject to an order have been flagged as such.<br />\r\n<br />\r\nThis CourtBooks series consists of two consignments - P0001 are digital records; and P0002 are physical records.<br />\r\n<br />\r\nConsignment P0001 digital material is made up from two separate repositories:<br />\r\n<br />\r\n* From Microsoft SharePoint -<br />\r\nThis is the digital copy of the briefing material supplied by the RCFV Legal team to the Commissioners and Counsel for each day of hearings (public and private). Hearings days explored specific themes, known as modules (e.g. Module 02 Children Introduction and early intervention; Module 03 Children Intervention and response). The records consist of copies of the days witness statements and their annexures, submissions where relevant (some are redacted for privacy reasons) and other supporting documents, as relevant.<br />\r\n<br />\r\n* From Pipen -<br />\r\nThese consist of materials served to the relevant parties&#39; representatives by the RCFV before being presented in hearings (generally the Victorian Government Solicitors Office). These records largely consist of witness statements and their annexures. They may include some draft materials when a signed statement was unavailable.<br />\r\n<br />\r\nConsignment P0002 is made up of physical records. The records consist of the hardcopy of the briefing material supplied by the Legal team to the Commissioners and Counsel for each day of hearings (public and private). Hearings days explored specific themes, known as modules (see above for examples). These consist of copies of the days witness statements and their annexures, submissions where relevant (some redacted) and other supporting documents as relevant. The Commissioner&#39;s copies are the primary set; and annotated material from the other Commissioners or Counsel have also been included in this consignment, where relevant."
     ],
     "how_to_use": [
-      "Consult the list of records to locate the digital document or file of interest.<br/><br/>As of March 2018, the records in this series are not available via the online catalogue, and may not be until some time in 2019. This is due to PROV transitioning to a new Digital Archive. Please direct all enquiries for access to the digital records to PROV."
+      "Consult the list of records to locate the digital document or file of interest."
     ],
     "identifier.PID.id": "9030F934-F1AF-11E9-AE98-F79BCD42172A",
     "identifier.PROV_ACM.id": "VPRS 18247",
@@ -1575094,7 +1575097,7 @@
       "North Melbourne"
     ],
     "recordkeeping_system": [
-      "Consignment P0001 of this series used both the Microsoft SharePoint and Pipen system. SharePoint is a browser-based collaboration and document management platform. SharePoint was used by RCFV as an initial 'holding' tool for documents, where they were collected and logged. From SharePoint, documents were generally then imported into the Ringtail system. Pipen as it was used during the RCFV describes a recordkeeping workflow for service on the various parties who worked on the Commission. Documents in Ringtail were tagged for service (in a metadata field), then exported and uploaded to a secure File Transfer Protocol (FTP) site. The parties would be notified that the material was available and would download it, to import it into their own recordkeeping system (generally Ringtail). The document set in this consignment represents what was served, on whom and when - this is reflected in the File VEO name which is made up of: the service tranche number / the date (yyyy/mm/dd) / the party.<br/><br/>Consignment P0002 consists of physical records. The records are organised into: hearings days 1 to 25 (and then module [theme] number); witness statements weeks 1 to 4; transcripts of hearings; transcripts of round table discussions; submissions; reference materials; community consultations; and Establishment of the Royal Commission briefs and other background and research notes/materials."
+      "Consignment P0001 of this series used both the Microsoft SharePoint and Pipen system. SharePoint is a browser-based collaboration and document management platform. SharePoint was used by RCFV as an initial &#39;holding&#39; tool for documents, where they were collected and logged. From SharePoint, documents were generally then imported into the Ringtail system. Pipen as it was used during the RCFV describes a recordkeeping workflow for service on the various parties who worked on the Commission. Documents in Ringtail were tagged for service (in a metadata field), then exported and uploaded to a secure File Transfer Protocol (FTP) site. The parties would be notified that the material was available and would download it, to import it into their own recordkeeping system (generally Ringtail). The document set in this consignment represents what was served, on whom and when - this is reflected in the File VEO name which is made up of: the service tranche number / the date (yyyy/mm/dd) / the party.<br />\r\n<br />\r\nConsignment P0002 consists of physical records. The records are organised into: hearings days 1 to 25 (and then module [theme] number); witness statements weeks 1 to 4; transcripts of hearings; transcripts of round table discussions; submissions; reference materials; community consultations; and Establishment of the Royal Commission briefs and other background and research notes/materials."
     ],
     "resp_agency_id": [
       "1039"
@@ -1575138,7 +1575141,7 @@
     "start_dt": "2015",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1757498449,
+    "timestamp": 1797975985,
     "title": "CourtBooks"
   },
   {
@@ -1601658,15 +1601661,15 @@
   },
   {
     "_id": "9890386C-F1AF-11E9-AE98-6D7706F2EE58",
-    "_version_": 1877596650396975104,
+    "_version_": 1885384214930522112,
     "category": "Series",
     "citation": "VPRS 18594",
     "citation_sort": "18594",
     "contents.date_range": [
-      "[2014 TO 2025]"
+      "[2014 TO 2026]"
     ],
     "contents.end_dt": [
-      2025
+      2026
     ],
     "contents.start_dt": [
       2014
@@ -1601675,10 +1601678,10 @@
       2989
     ],
     "creating_agents.date_ranges": [
-      "[2014 TO 2018]"
+      "[2014 TO 2026]"
     ],
     "creating_agents.end_dt": [
-      2018
+      2026
     ],
     "creating_agents.end_dt_qual": null,
     "creating_agents.start_dt": [
@@ -1601690,14 +1601693,14 @@
     ],
     "date_descriptor": null,
     "date_range": [
-      "[2014 TO 3000]"
+      "[2014 TO 2026]"
     ],
-    "end_dt": "3000",
+    "end_dt": "2026",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Digital and physical",
     "function_content": [
-      "This series comprises Cabinet decisions of the Andrews/Allan/Carroll Labor Government from the start of their first term in 2014.<br />\r\n<br />\r\nThe Cabinet Record for each meeting recorded :<br />\r\n<br />\r\n- Cabinet members present and absent<br />\r\n- the meeting number and date<br />\r\n- the agenda number and title of each matter considered<br />\r\n- where relevant, the Cabinet Submission number<br />\r\n- the number and details of each decision.<br />\r\n<br />\r\nIn addition, each folio was numbered.<br />\r\n<br />\r\nFrom 2014 the Cabinet process continued to be similar to that used by the previous Baillieu/Napthine Government (see VPRS 17567, Cabinet Record IV). This system was set out in detail in the 1989 and 1997 editions of the Cabinet Handbook (see VPRS 11953).<br />\r\n<br />\r\nCabinet typically met weekly, usually at 10am on Mondays.<br />\r\n<br />\r\nMany matters requiring Cabinet&#39;s consideration were brought to Cabinet by a Cabinet Submission. Submissions were lodged with the Cabinet Secretariat, ideally five days prior to the meeting at which they were to be considered and were distributed to Cabinet members prior to the meeting.<br />\r\n<br />\r\nFor each meeting an agenda was prepared by the Cabinet Secretary in liaison with the Cabinet Secretariat and distributed with the submissions prior to the meeting.<br />\r\n<br />\r\nOfficers of the Department of Premier and Cabinet provided a written briefing to the Premier on most matters to be considered by Cabinet. These include briefing papers, agenda and submissions.<br />\r\n<br />\r\nOfficials did not attend Cabinet meetings until October 1992. From October 1992 the Department of Premier and Cabinet was represented at Cabinet meetings by the Department of Premier and Cabinet Secretary or their representative. For the Department of Premier and Cabinet Secretary&#39;s Cabinet Notebooks, containing notes taken at Cabinet meetings, see series VPRS 18596 Secretary&#39;s Cabinet Notebooks, Andrews/Allan/Carroll Government.<br />\r\n<br />\r\nFollowing the meeting on 23 March 2020, this record became fully digital. Note that the digital records were not transferred in year order initially. The years 2022 to 2024 were transferred first (consignments C4 to C7), and then the years 2020 and 2021 (consignments C8 and C9), and then 2025 (consignment C10).<br />\r\n<br />\r\nFor the Cabinet Office copy of submissions, agendas, and briefs prepared for Cabinet and Cabinet Committee meetings, see VPRS 12643."
+      "This series comprises Cabinet decisions of the Andrews/Allan/Carroll Labor Government from the start of their first term in 2014 until the end of the government in November 2026.<br />\r\n<br />\r\nThe Cabinet Record for each meeting recorded :<br />\r\n- Cabinet members present and absent<br />\r\n- the meeting number and date<br />\r\n- the agenda number and title of each matter considered<br />\r\n- where relevant, the Cabinet Submission number<br />\r\n- the number and details of each decision.<br />\r\n<br />\r\nIn addition, each folio was numbered.<br />\r\n<br />\r\nFrom 2014 the Cabinet process continued to be similar to that used by the previous Baillieu/Napthine Government (see VPRS 17567, Cabinet Record IV). This system was set out in detail in the 1989 and 1997 editions of the Cabinet Handbook (see VPRS 11953).<br />\r\n<br />\r\nCabinet typically met weekly, usually at 10am on Mondays.<br />\r\n<br />\r\nMany matters requiring Cabinet&#39;s consideration were brought to Cabinet by a Cabinet Submission. Submissions were lodged with the Cabinet Secretariat, ideally five days prior to the meeting at which they were to be considered and were distributed to Cabinet members prior to the meeting.<br />\r\n<br />\r\nFor each meeting an agenda was prepared by the Cabinet Secretary in liaison with the Cabinet Secretariat and distributed with the submissions prior to the meeting.<br />\r\n<br />\r\nFor the Cabinet Office copy of submissions, agendas, and briefs prepared for Cabinet and Cabinet Committee meetings, see VPRS 12643.<br />\r\n<br />\r\nOfficers of the Department of Premier and Cabinet provided a written briefing to the Premier on most matters to be considered by Cabinet. These include briefing papers, agenda and submissions.<br />\r\n<br />\r\nOfficials did not attend Cabinet meetings until October 1992. From October 1992 the Department of Premier and Cabinet was represented at Cabinet meetings by the Department of Premier and Cabinet Secretary or their representative. For the Department of Premier and Cabinet Secretary&#39;s Cabinet Notebooks, containing notes taken at Cabinet meetings, see series VPRS 18596 Secretary&#39;s Cabinet Notebooks, Andrews/Allan/Carroll Government.<br />\r\n<br />\r\nFollowing the meeting on 23 March 2020, this record became fully digital. Note that the digital records were not transferred in year order initially. The years 2022 to 2024 were transferred first (consignments C4 to C7), and then the years 2020 and 2021 (consignments C8 and C9), and then 2025 (consignment C10)."
     ],
     "how_to_use": [
       "Refer to the list of records in this series to determine the year and/or meeting number of interest."
@@ -1601711,7 +1601714,7 @@
       "North Melbourne"
     ],
     "recordkeeping_system": [
-      "From 2014 to early 2020, these records were created in hard copy format. Meetings are arranged by meeting number, with each volume containing the record of several consecutive meetings.<br />\r\n<br />\r\nDuring the 2020 Covid-19 pandemic, this series was created digitally, and arranged chronologically."
+      "From 2014 to early 2020, these records were created in hard copy format. Meetings are arranged by meeting number, with each volume containing the record of several consecutive meetings.<br />\r\n<br />\r\nDuring the Covid-19 pandemic in 2020, this series was created digitally, and arranged chronologically."
     ],
     "resp_agency_id": [
       "2989"
@@ -1601744,10 +1601747,10 @@
     ],
     "series_id": "18594",
     "series_in_custody.date_range": [
-      "[2014 TO 2025]"
+      "[2014 TO 2026]"
     ],
     "series_in_custody.end_dt": [
-      2025
+      2026
     ],
     "series_in_custody.start_dt": [
       2014
@@ -1601755,7 +1601758,7 @@
     "start_dt": "2014",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1790572554,
+    "timestamp": 1798001698,
     "title": "Cabinet Record V, Andrews/Allan/Carroll Government"
   },
   {
@@ -1602291,15 +1602294,15 @@
   },
   {
     "_id": "989F7AB2-F1AF-11E9-AE98-334F61D2957D",
-    "_version_": 1877777844051902464,
+    "_version_": 1885384214785818624,
     "category": "Series",
     "citation": "VPRS 18600",
     "citation_sort": "18600",
     "contents.date_range": [
-      "[2014 TO 2025]"
+      "[2014 TO 2026]"
     ],
     "contents.end_dt": [
-      2025
+      2026
     ],
     "contents.start_dt": [
       2014
@@ -1602308,10 +1602311,10 @@
       3745
     ],
     "creating_agents.date_ranges": [
-      "[2014 TO 3000]"
+      "[2014 TO 2026]"
     ],
     "creating_agents.end_dt": [
-      3000
+      2026
     ],
     "creating_agents.end_dt_qual": null,
     "creating_agents.start_dt": [
@@ -1602323,14 +1602326,14 @@
     ],
     "date_descriptor": null,
     "date_range": [
-      "[2014 TO 3000]"
+      "[2014 TO 2026]"
     ],
-    "end_dt": "3000",
+    "end_dt": "2026",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Digital",
     "function_content": [
-      "This series comprises Cabinet-in-Confidence records related to the Treasurer&#39;s Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Treasury and Finance (VA 3745) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nNote: researchers will find some records dated pre-2014 were transferred as part of the 2014-2018 digital records. Minimal appraisal was done by DTF on the records before they were submitted for transfer at the 2018 election. Researchers will find temporary-value records and empty Files have been included. Records dated before 2014 have been given the same opening date as the records from 2014."
+      "This series comprises Cabinet-in-Confidence records related to the Treasurer&#39;s Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Treasury and Finance (VA 3745) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nThis portfolio was created following the 2014 state election (Victoria Government Gazette S 431, 4 December 2014).<br />\r\n<br />\r\nThis portfolio ended with the change in government following the November 2026 state election (Victoria Government Gazette S 728, 30 November 2026).<br />\r\n<br />\r\nNote: researchers will find some records dated pre-2014 were transferred as part of the 2014-2018 digital records. Minimal appraisal was done by DTF on the records before they were submitted for transfer at the 2018 election. Researchers will find temporary-value records and empty Files have been included. Records dated before 2014 have been given the same opening date as the records from 2014."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1602375,10 +1602378,10 @@
     ],
     "series_id": "18600",
     "series_in_custody.date_range": [
-      "[2014 TO 2025]"
+      "[2014 TO 2026]"
     ],
     "series_in_custody.end_dt": [
-      2025
+      2026
     ],
     "series_in_custody.start_dt": [
       2014
@@ -1602386,7 +1602389,7 @@
     "start_dt": "2014",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1790733573,
+    "timestamp": 1797984325,
     "title": "Departmental Cabinet-in-Confidence Working Records, Andrews/Allan/Carroll Government [Treasurer]"
   },
   {
@@ -1602795,7 +1602798,7 @@
   },
   {
     "_id": "98ABFDD7-F1AF-11E9-AE98-DD60DA55953C",
-    "_version_": 1877777844056096769,
+    "_version_": 1885384214801547264,
     "category": "Series",
     "citation": "VPRS 18605",
     "citation_sort": "18605",
@@ -1602816,12 +1602819,12 @@
     "creating_agents.date_ranges": [
       "[2014 TO 2018]",
       "[2019 TO 2024]",
-      "[2024 TO 3000]"
+      "[2024 TO 2026]"
     ],
     "creating_agents.end_dt": [
       2018,
       2024,
-      3000
+      2026
     ],
     "creating_agents.end_dt_qual": null,
     "creating_agents.start_dt": [
@@ -1602837,14 +1602840,14 @@
     ],
     "date_descriptor": null,
     "date_range": [
-      "[2014 TO 3000]"
+      "[2014 TO 2026]"
     ],
-    "end_dt": "3000",
+    "end_dt": "2026",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Digital and physical",
     "function_content": [
-      "This series comprises Cabinet-in-Confidence records related to the Industrial Relations Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Economic Development, Jobs, Transport and Resources (VA 5034)&nbsp;to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nIn Term 1 of the Andrews/Allan government, this portfolio was supported by the Department of Economic Development, Jobs, Transport and Resources (Victoria Government Gazette, No. G11, 19 March 2015).<br />\r\n<br />\r\nOn 1 January 2019 the portfolio moved to the Department of Premier and Cabinet (VA 1039) (Victoria Government Gazette, No. S579 21 December 2018).<br />\r\n<br />\r\nOn 1 February 2024 the portfolio moved to the Department of Treasury and Finance (VA 3745) (Victoria Government Gazette, No. S540, 10 October 2023).&nbsp;"
+      "This series comprises Cabinet-in-Confidence records related to the Industrial Relations Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Economic Development, Jobs, Transport and Resources (VA 5034)&nbsp;to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nThis portfolio was established following the 2014 state election (Victoria Government Gazette S 431, 4 December 2014).<br />\r\n<br />\r\nIn Term 1 of the Andrews/Allan/Carroll government, this portfolio was supported by the Department of Economic Development, Jobs, Transport and Resources (Victoria Government Gazette, No. G11, 19 March 2015).<br />\r\n<br />\r\nOn 1 January 2019 the portfolio moved to the Department of Premier and Cabinet (VA 1039) (Victoria Government Gazette, No. S579 21 December 2018).<br />\r\n<br />\r\nOn 1 February 2024 the portfolio moved to the Department of Treasury and Finance (VA 3745) (Victoria Government Gazette, No. S540, 10 October 2023).&nbsp;<br />\r\n<br />\r\nThis portfolio ended with the change in government following the November 2026 state election (Victoria Government Gazette S 728, 30 November 2026)."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1602902,7 +1602905,7 @@
     "start_dt": "2014",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1790736168,
+    "timestamp": 1797984631,
     "title": "Departmental Cabinet-in-Confidence Working Records, Andrews/Allan/Carroll Government [Industrial Relations]"
   },
   {
@@ -1603635,15 +1603638,15 @@
   },
   {
     "_id": "98C3084F-F1AF-11E9-AE98-032ABEF20CEB",
-    "_version_": 1877777844067631104,
+    "_version_": 1885384214912696320,
     "category": "Series",
     "citation": "VPRS 18613",
     "citation_sort": "18613",
     "contents.date_range": [
-      "[2014 TO 2025]"
+      "[2014 TO 2026]"
     ],
     "contents.end_dt": [
-      2025
+      2026
     ],
     "contents.start_dt": [
       2014
@@ -1603656,12 +1603659,12 @@
     "creating_agents.date_ranges": [
       "[2014 TO 2018]",
       "[2019 TO 2022]",
-      "[2023 TO 3000]"
+      "[2023 TO 2026]"
     ],
     "creating_agents.end_dt": [
       2018,
       2022,
-      3000
+      2026
     ],
     "creating_agents.end_dt_qual": null,
     "creating_agents.start_dt": [
@@ -1603677,14 +1603680,14 @@
     ],
     "date_descriptor": null,
     "date_range": [
-      "[2014 TO 3000]"
+      "[2014 TO 2026]"
     ],
-    "end_dt": "3000",
+    "end_dt": "2026",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Digital and physical",
     "function_content": [
-      "This series comprises Cabinet-in-Confidence records related to the Public Transport Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Economic Development, Jobs, Transport and Resources&nbsp;(VA 5034) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nThe Public Transport portfolio moved to the Department of Transport III (VA 5250) when it assumed the transport functions of the abolished DEDJTR on 1 January 2019 (Victoria Government Gazette No. S 579, 21 December 2018).<br />\r\n<br />\r\nThe portfolio moved to the new Department of Transport and Planning (VA 5286) when it replaced the abolished DoT on 1 January 2023 (Victoria Government Gazette No. S 717, 19 December 2022).<br />\r\n<br />\r\nThe portfolio was also renamed to Public and Active Transport as part of machinery-of-government changes announced by new Premier Jacinta Allan after the resignation of Premier Daniel Andrews in 2023 (Victoria Government Gazette No. S 520, 2 October 2023).<br />\r\n<br />\r\nThis portfolio was again renamed, back to its original title Public Transport, by incoming Premier Ben Carroll in August 2026 (Victoria Government Gazette No. S 4311, 4 August 2026).<br />\r\n<br />\r\nNote: Researchers may find many (perhaps all) files in this series have the same title. It is not known if this was a record keeping practice when the records were in active use, or done as part of the preparation for transfer to Public Record Office Victoria.&nbsp;"
+      "This series comprises Cabinet-in-Confidence records related to the Public Transport Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Economic Development, Jobs, Transport and Resources&nbsp;(VA 5034) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nThis portfolio was established following the 2014 state election (Victoria Government Gazette No. S 431, 4 December 2014).<br />\r\n<br />\r\nThe Public Transport portfolio moved to the Department of Transport III (VA 5250) when it assumed the transport functions of the abolished DEDJTR on 1 January 2019 (Victoria Government Gazette No. S 579, 21 December 2018).<br />\r\n<br />\r\nThe portfolio moved to the new Department of Transport and Planning (VA 5286) when it replaced the abolished DoT on 1 January 2023 (Victoria Government Gazette No. S 717, 19 December 2022).<br />\r\n<br />\r\nThe portfolio was also renamed to Public and Active Transport as part of machinery-of-government changes announced by new Premier Jacinta Allan after the resignation of Premier Daniel Andrews in 2023 (Victoria Government Gazette No. S 520, 2 October 2023).<br />\r\n<br />\r\nThis portfolio was again renamed, back to its original title Public Transport, by incoming Premier Ben Carroll in August 2026 (Victoria Government Gazette No. S 4311, 4 August 2026).<br />\r\n<br />\r\nThis portfolio ended with the change in government following the November 2026 state election (Victoria Government Gazette S 728, 30 November 2026).<br />\r\n<br />\r\nNote: Researchers may find many (perhaps all) files in this series have the same title. It is not known if this was a record keeping practice when the records were in active use, or done as part of the preparation for transfer to Public Record Office Victoria.&nbsp;"
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1603731,10 +1603734,10 @@
     ],
     "series_id": "18613",
     "series_in_custody.date_range": [
-      "[2014 TO 2025]"
+      "[2014 TO 2026]"
     ],
     "series_in_custody.end_dt": [
-      2025
+      2026
     ],
     "series_in_custody.start_dt": [
       2014
@@ -1603742,7 +1603745,7 @@
     "start_dt": "2014",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1790736257,
+    "timestamp": 1797991636,
     "title": "Departmental Cabinet-in-Confidence Working Records, Andrews/Allan/Carroll Government [Public Transport (previously Public and Active Transport)]"
   },
   {
@@ -1605017,15 +1605020,15 @@
   },
   {
     "_id": "98E4730C-F1AF-11E9-AE98-3F31AAA3FA52",
-    "_version_": 1877777844064485376,
+    "_version_": 1885384214916890624,
     "category": "Series",
     "citation": "VPRS 18626",
     "citation_sort": "18626",
     "contents.date_range": [
-      "[2014 TO 2025]"
+      "[2014 TO 2026]"
     ],
     "contents.end_dt": [
-      2025
+      2026
     ],
     "contents.start_dt": [
       2014
@@ -1605036,11 +1605039,11 @@
     ],
     "creating_agents.date_ranges": [
       "[2014 TO 2022]",
-      "[2023 TO 3000]"
+      "[2023 TO 2026]"
     ],
     "creating_agents.end_dt": [
       2022,
-      3000
+      2026
     ],
     "creating_agents.end_dt_qual": null,
     "creating_agents.start_dt": [
@@ -1605054,14 +1605057,14 @@
     ],
     "date_descriptor": null,
     "date_range": [
-      "[2014 TO 3000]"
+      "[2014 TO 2026]"
     ],
-    "end_dt": "3000",
+    "end_dt": "2026",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Digital and physical",
     "function_content": [
-      "This series comprises Cabinet-in-Confidence records related to the Planning Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Environment, Land, Water and Planning (VA 5036) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nThe Planning portfolio was transferred to the new Department of Transport and Planning (VA 5286) when it was established on 1 January 2023, as the planning function moved from DELWP (Victoria Government Gazette S26, 31 January 2023).<br />\r\n<br />\r\nNote: Researchers may find many files in this series have the same title. It is not known if this was a record keeping practice when the records were in active use, or done as part of the preparation for transfer to Public Record Office Victoria."
+      "This series comprises Cabinet-in-Confidence records related to the Planning Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Environment, Land, Water and Planning (VA 5036) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nThe Planning portfolio was established following the 2014 state election (Victoria Government Gazette S431, 4 December 2014).<br />\r\n<br />\r\nThe Planning portfolio was transferred to the new Department of Transport and Planning (VA 5286) when it was established on 1 January 2023, as the planning function moved from DELWP (Victoria Government Gazette S26, 31 January 2023).<br />\r\n<br />\r\nThis portfolio ended with the change in government following the November 2026 state election (Victoria Government Gazette S 728, 30 November 2026).<br />\r\n<br />\r\nNote: Researchers may find many files in this series have the same title. It is not known if this was a record keeping practice when the records were in active use, or done as part of the preparation for transfer to Public Record Office Victoria."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1605108,10 +1605111,10 @@
     ],
     "series_id": "18626",
     "series_in_custody.date_range": [
-      "[2014 TO 2025]"
+      "[2014 TO 2026]"
     ],
     "series_in_custody.end_dt": [
-      2025
+      2026
     ],
     "series_in_custody.start_dt": [
       2014
@@ -1605119,7 +1605122,7 @@
     "start_dt": "2014",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1790736210,
+    "timestamp": 1797991696,
     "title": "Departmental Cabinet-in-Confidence Working Records, Andrews/Allan/Carroll Government [Planning]"
   },
   {
@@ -1608101,15 +1608104,15 @@
   },
   {
     "_id": "27033928-358F-11EB-BE8C-73FE25250506",
-    "_version_": 1877777844065533952,
+    "_version_": 1885384214918987776,
     "category": "Series",
     "citation": "VPRS 18660",
     "citation_sort": "18660",
     "contents.date_range": [
-      "[2019 TO 2025]"
+      "[2019 TO 2026]"
     ],
     "contents.end_dt": [
-      2025
+      2026
     ],
     "contents.start_dt": [
       2019
@@ -1608120,11 +1608123,11 @@
     ],
     "creating_agents.date_ranges": [
       "[2018 TO 2022]",
-      "[2023 TO 3000]"
+      "[2023 TO 2026]"
     ],
     "creating_agents.end_dt": [
       2022,
-      3000
+      2026
     ],
     "creating_agents.end_dt_qual": null,
     "creating_agents.start_dt": [
@@ -1608138,14 +1608141,14 @@
     ],
     "date_descriptor": null,
     "date_range": [
-      "[2018 TO 3000]"
+      "[2018 TO 2026]"
     ],
-    "end_dt": "3000",
+    "end_dt": "2026",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Digital",
     "function_content": [
-      "This series comprises Cabinet-in-Confidence records related to the Ports and Freight Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Transport III (VA 5250) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nThe Ports and Freight portfolio was created after the re-election of the Andrews/Allan government in November 2018 (Victoria Government Gazette S551, 29 November 2018). It replaced the Ports portfolio (VA 18612) from the first term of the Andrews/Allan government.<br />\r\n<br />\r\nThis portfolio became part of the new Department of Transport and Planning (VA 5286) when it replaced the Department of Transport on 1 January 2023 (Victoria Government Gazette S717, 19 December 2022).<br />\r\n<br />\r\nNote: Researchers may find many (perhaps all) files in this series have the same title. It is not known if this was a record keeping practice when the records were in active use, or done as part of the preparation for transfer to Public Record Office Victoria."
+      "This series comprises Cabinet-in-Confidence records related to the Ports and Freight Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Transport III (VA 5250) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nThe Ports and Freight portfolio was created after the re-election of the government in November 2018 (Victoria Government Gazette S551, 29 November 2018). It replaced the Ports portfolio (VA 18612) from the first term of the government.<br />\r\n<br />\r\nThis portfolio became part of the new Department of Transport and Planning (VA 5286) when it replaced the Department of Transport on 1 January 2023 (Victoria Government Gazette S717, 19 December 2022).<br />\r\n<br />\r\nThis portfolio ended with the change in government following the November 2026 state election (Victoria Government Gazette S 728, 30 November 2026).<br />\r\n<br />\r\nNote: Researchers may find many (perhaps all) files in this series have the same title. It is not known if this was a record keeping practice when the records were in active use, or done as part of the preparation for transfer to Public Record Office Victoria."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1608190,10 +1608193,10 @@
     ],
     "series_id": "18660",
     "series_in_custody.date_range": [
-      "[2019 TO 2025]"
+      "[2019 TO 2026]"
     ],
     "series_in_custody.end_dt": [
-      2025
+      2026
     ],
     "series_in_custody.start_dt": [
       2019
@@ -1608201,7 +1608204,7 @@
     "start_dt": "2018",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1790736230,
+    "timestamp": 1797991740,
     "title": "Departmental Cabinet-in-Confidence Working Records, Andrews/Allan/Carroll Government [Ports and Freight]"
   },
   {
@@ -1609857,15 +1609860,15 @@
   },
   {
     "_id": "49D96019-358F-11EB-BE8C-E763AC795416",
-    "_version_": 1877777844460847104,
+    "_version_": 1885384214792110080,
     "category": "Series",
     "citation": "VPRS 18677",
     "citation_sort": "18677",
     "contents.date_range": [
-      "[2019 TO 2025]"
+      "[2019 TO 2026]"
     ],
     "contents.end_dt": [
-      2025
+      2026
     ],
     "contents.start_dt": [
       2019
@@ -1609874,10 +1609877,10 @@
       3745
     ],
     "creating_agents.date_ranges": [
-      "[2018 TO 3000]"
+      "[2018 TO 2026]"
     ],
     "creating_agents.end_dt": [
-      3000
+      2026
     ],
     "creating_agents.end_dt_qual": null,
     "creating_agents.start_dt": [
@@ -1609889,14 +1609892,14 @@
     ],
     "date_descriptor": null,
     "date_range": [
-      "[2018 TO 3000]"
+      "[2018 TO 2026]"
     ],
-    "end_dt": "3000",
+    "end_dt": "2026",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Digital",
     "function_content": [
-      "This series comprises of Cabinet-in-Confidence records related to the Assistant Treasurer&#39;s Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Treasury and Finance (VA 3745) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nThe Assistant Treasurer portfolio was created after the 2018 election (Victoria Government Gazette S. 551, 29 November 2018).<br />\r\n<br />\r\nIn December 2024 this portfolio was renamed from Assistant Treasurer to Finance (Victoria Government Gazette S716, 19 December 2024). All of the legislative responsibilities of the Assistant Treasurer were transferred to the newly-created Finance Minister. There had previously been a separate Finance portfolio from 2014-2018; the records can be found in VPRS 18601."
+      "This series comprises of Cabinet-in-Confidence records related to the Assistant Treasurer&#39;s Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Treasury and Finance (VA 3745) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nThe Assistant Treasurer portfolio was created after the 2018 election (Victoria Government Gazette S. 551, 29 November 2018).<br />\r\n<br />\r\nIn December 2024 this portfolio was renamed from Assistant Treasurer to Finance (Victoria Government Gazette S716, 19 December 2024). All of the legislative responsibilities of the Assistant Treasurer were transferred to the newly-created Finance Minister. There had previously been a separate Finance portfolio from 2014-2018; the records can be found in VPRS 18601.<br />\r\n<br />\r\nThis portfolio ended with the change in government following the November 2026 state election (Victoria Government Gazette S 728, 30 November 2026)."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1609941,10 +1609944,10 @@
     ],
     "series_id": "18677",
     "series_in_custody.date_range": [
-      "[2019 TO 2025]"
+      "[2019 TO 2026]"
     ],
     "series_in_custody.end_dt": [
-      2025
+      2026
     ],
     "series_in_custody.start_dt": [
       2019
@@ -1609952,7 +1609955,7 @@
     "start_dt": "2018",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1790746710,
+    "timestamp": 1797984525,
     "title": "Departmental Cabinet-in-Confidence Working Records, Andrews/Allan/Carroll Government [Finance II (previously Assistant Treasurer)]"
   },
   {
@@ -1611379,15 +1611382,15 @@
   },
   {
     "_id": "689E1D78-358F-11EB-BE8C-85CE33580A71",
-    "_version_": 1877868443082948608,
+    "_version_": 1885384214924230656,
     "category": "Series",
     "citation": "VPRS 18692",
     "citation_sort": "18692",
     "contents.date_range": [
-      "[2020 TO 2025]"
+      "[2020 TO 2026]"
     ],
     "contents.end_dt": [
-      2025
+      2026
     ],
     "contents.start_dt": [
       2020
@@ -1611398,11 +1611401,11 @@
     ],
     "creating_agents.date_ranges": [
       "[2020 TO 2022]",
-      "[2023 TO 3000]"
+      "[2023 TO 2026]"
     ],
     "creating_agents.end_dt": [
       2022,
-      3000
+      2026
     ],
     "creating_agents.end_dt_qual": null,
     "creating_agents.start_dt": [
@@ -1611416,14 +1611419,14 @@
     ],
     "date_descriptor": null,
     "date_range": [
-      "[2020 TO 3000]"
+      "[2020 TO 2026]"
     ],
-    "end_dt": "3000",
+    "end_dt": "2026",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Digital",
     "function_content": [
-      "This series comprises Cabinet-in-Confidence records related to the Roads and Road Safety II Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Transport III (VA 5250) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nIn Term 1 of the Andrews/Allan government there was a Roads and Road Safety portfolio (VPRS 18615) (Victoria Government Gazette S431, 4 December 2014). In 2018 this was split into two portfolios: VPRS 18662 Roads and VPRS 18661 Road Safety and the TAC (Victoria Government Gazette S551, 29 November 2018). In June 2020 these two portfolios were amalgamated again to form this portfolio, the second iteration of Roads and Road Safety (Victoria Government Gazette S296, 22 June 2020).<br />\r\n<br />\r\nThis portfolio moved to the new Department of Transport and Planning (VA 5286) when it replaced the Department of Transport on 1 January 2023 (Victoria Government Gazette S717, 19 December 2022).<br />\r\n<br />\r\nNote: Researchers may find many (perhaps all) files in this series have the same title. It is not known if this was a record keeping practice when the records were in active use, or done as part of the preparation for transfer to Public Record Office Victoria."
+      "This series comprises Cabinet-in-Confidence records related to the Roads and Road Safety II Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Transport III (VA 5250) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nIn Term 1 of the Andrews/Allan/Carroll government there was a Roads and Road Safety portfolio (VPRS 18615) (established: Victoria Government Gazette S431, 4 December 2014). In 2018 this was split into two portfolios: VPRS 18662 Roads and VPRS 18661 Road Safety and the TAC (Victoria Government Gazette S551, 29 November 2018). In June 2020 these two portfolios were amalgamated again to form this portfolio, the second iteration of Roads and Road Safety (Victoria Government Gazette S296, 22 June 2020).<br />\r\n<br />\r\nThis portfolio moved to the new Department of Transport and Planning (VA 5286) when it replaced the Department of Transport on 1 January 2023 (Victoria Government Gazette S717, 19 December 2022).<br />\r\n<br />\r\nThis portfolio ended with the change in government following the November 2026 state election (Victoria Government Gazette S 728, 30 November 2026).<br />\r\n<br />\r\nNote: Researchers may find many (perhaps all) files in this series have the same title. It is not known if this was a record keeping practice when the records were in active use, or done as part of the preparation for transfer to Public Record Office Victoria."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1611468,10 +1611471,10 @@
     ],
     "series_id": "18692",
     "series_in_custody.date_range": [
-      "[2020 TO 2025]"
+      "[2020 TO 2026]"
     ],
     "series_in_custody.end_dt": [
-      2025
+      2026
     ],
     "series_in_custody.start_dt": [
       2020
@@ -1611479,7 +1611482,7 @@
     "start_dt": "2020",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1790835287,
+    "timestamp": 1797991783,
     "title": "Departmental Cabinet-in-Confidence Working Records, Andrews/Allan/Carroll Government [Roads and Road Safety II]"
   },
   {
@@ -1678099,15 +1678102,15 @@
   },
   {
     "_id": "21E96D74-72E4-11EE-BADD-1F8F019A1D8A",
-    "_version_": 1877777844053999616,
+    "_version_": 1885384214797352960,
     "category": "Series",
     "citation": "VPRS 19583",
     "citation_sort": "19583",
     "contents.date_range": [
-      "[2023 TO 2025]"
+      "[2023 TO 2026]"
     ],
     "contents.end_dt": [
-      2025
+      2026
     ],
     "contents.start_dt": [
       2023
@@ -1678116,10 +1678119,10 @@
       3745
     ],
     "creating_agents.date_ranges": [
-      "[2022 TO 3000]"
+      "[2022 TO 2026]"
     ],
     "creating_agents.end_dt": [
-      3000
+      2026
     ],
     "creating_agents.end_dt_qual": null,
     "creating_agents.start_dt": [
@@ -1678131,14 +1678134,14 @@
     ],
     "date_descriptor": null,
     "date_range": [
-      "[2022 TO 3000]"
+      "[2022 TO 2026]"
     ],
-    "end_dt": "3000",
+    "end_dt": "2026",
     "end_dt_qual": null,
     "entity": "Record",
     "format": "Digital",
     "function_content": [
-      "This series comprises Cabinet-in-Confidence records related to the WorkSafe and the TAC Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Treasury and Finance (VA 3745) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nOn 5 December 2022, this portfolio was created as part of post-election machinery-of-government changes that came into effect on 1 January 2023 (Victoria Government Gazette S. 672, 5 December 2022). Previous portfolios in this function are Road Safety and the TAC (VPRS 18661) and Workplace Safety (VPRS 18676)."
+      "This series comprises Cabinet-in-Confidence records related to the WorkSafe and the TAC Ministerial Portfolio of the Andrews/Allan/Carroll Government created within the Department of Treasury and Finance (VA 3745) to assist:<br />\r\n<br />\r\n- in the preparation or tracking of a submission to Cabinet or a Cabinet Committee,<br />\r\n- in the development of advice to a Minister or departmental officer on any matter that has been or is intended to be considered by Cabinet or one of its Committees, or in the communication of outcomes of Cabinet or Cabinet Committee deliberations.<br />\r\n<br />\r\nCabinet-in-Confidence related papers include:<br />\r\n- any original, draft, extract or copy of a document which relates to or refers to a matter that has been or is intended to be considered by Cabinet or one of its Committees,<br />\r\n- any background, issues, discussion or consultation papers relating to a matter that has been or is intended to be considered by Cabinet or one of its Committees.<br />\r\n<br />\r\nExamples include:<br />\r\n- draft Cabinet or Cabinet Committee material and any proposed or actual attachment to Cabinet or Cabinet Committee submissions,<br />\r\n- Ministerial briefing notes, memos or speaking notes,<br />\r\n- departmental briefing notes, memos, comments and discussion papers on Cabinet material, such as possible legislation proposals or terms of reference for a Parliamentary Committee of Inquiry,<br />\r\n- relevant legal opinions,<br />\r\n- correspondence identifying Cabinet-in-Confidence information,<br />\r\n- internal distribution lists for Cabinet-in-Confidence material, and<br />\r\n- Cabinet or Cabinet Committee memberships and meeting schedules.<br />\r\n<br />\r\nFor Cabinet-in-Confidence records created by the Cabinet Office, refer to VPRS 12643 Cabinet Office Records, Multiple Number System.<br />\r\n<br />\r\nNote: The original signed submission and submissions and briefs prepared by Departments and not submitted to Cabinet also form part of departmental Cabinet-in-Confidence records, (i.e. this series).<br />\r\n<br />\r\nOn 5 December 2022, this portfolio was created as part of post-election machinery-of-government changes that came into effect on 1 January 2023 (Victoria Government Gazette S. 672, 5 December 2022). Previous portfolios in this function are Road Safety and the TAC (VPRS 18661) and Workplace Safety (VPRS 18676).<br />\r\n<br />\r\nThis portfolio ended with the change in government following the November 2026 state election (Victoria Government Gazette S 728, 30 November 2026)."
     ],
     "how_to_use": [
       "Browse the record descriptions or keyword search within the series to locate items of interest."
@@ -1678183,10 +1678186,10 @@
     ],
     "series_id": "19583",
     "series_in_custody.date_range": [
-      "[2023 TO 2025]"
+      "[2023 TO 2026]"
     ],
     "series_in_custody.end_dt": [
-      2025
+      2026
     ],
     "series_in_custody.start_dt": [
       2023
@@ -1678194,7 +1678197,7 @@
     "start_dt": "2022",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1790736145,
+    "timestamp": 1797984575,
     "title": "Departmental Cabinet-in-Confidence Working Records, Andrews/Allan/Carroll Government [WorkSafe and the TAC]"
   },
   {
@@ -1697082,6 +1697085,106 @@
     "status": "Published",
     "timestamp": 1789005653,
     "title": "Property Seizure and Receipt Books"
+  },
+  {
+    "_id": "1BDFD1A5-9E27-11EE-BADD-B78B5B14D6A7",
+    "_version_": 1885203020651692032,
+    "category": "Series",
+    "citation": "VPRS 19773",
+    "citation_sort": "19773",
+    "contents.date_range": [
+      "[2021 TO 2024]"
+    ],
+    "contents.end_dt": [
+      2024
+    ],
+    "contents.start_dt": [
+      2021
+    ],
+    "creating_agents.creating_agency_id": [
+      5326
+    ],
+    "creating_agents.date_ranges": [
+      "[2021 TO 2024]"
+    ],
+    "creating_agents.end_dt": [
+      2024
+    ],
+    "creating_agents.end_dt_qual": null,
+    "creating_agents.start_dt": [
+      2021
+    ],
+    "creating_agents.start_dt_qual": null,
+    "creating_agents.title": [
+      "Office of the Special Investigator"
+    ],
+    "date_descriptor": null,
+    "date_range": [
+      "[2021 TO 2024]"
+    ],
+    "end_dt": "2024",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Digital",
+    "function_content": [
+      "This series consists of a spreadsheet showing the folder structure of the records management system used the Office of the Special Investigator (VA 5326).&nbsp;<br />\r\n<br />\r\nThe Office of the Special Investigator (OSI) operated from the 1 December 2021 under the <em>Special Investigator Act 2021</em>, until 2 February 2024 when it was abolished by the <em>Special Investigator Repeal Act 2023</em>.&nbsp;<br />\r\n<br />\r\nThis is an artificial series containing spreadsheet exports from SharePoint, the OSI&rsquo;s record management system. The export was completed in twice in early 2024. The OSI used 5 sites which contain hierarchical folder structures used to arrange the records. 4 sites were created when the OSI was established, and a 5th was created for records of the decommissioning of the Office:\r\n<ol>\r\n\t<li>OSI-Group (contains investigation, legal, committee, policies, and standard operating procedure records)</li>\r\n\t<li>OSI-Group &ndash; Corporate Services (contains records relating to administration and financial management)</li>\r\n\t<li>OSI-Group &ndash; Senior Executive (contains records relating to executive staff including contracts, performance plans and other staffing matters)</li>\r\n\t<li>OSI-Group &ndash; Office of the Chief Executive Officer (contains records relating to the CEO&rsquo;s functions)</li>\r\n\t<li>Office of the Special Investigator &ndash; New-Group (contains records of the decommissioning team created since August 2023, including administration, corporate, financial, and legal records)</li>\r\n</ol>\r\nThe folder structure for each site is contained on a separate tab. This shows how records were managed and arranged by the OSI, as the whole SharePoint system is not preserved. This can be used to assist in navigating the digital series created by the OSI. Note that the exports also captured details of temporary records held in the system which were not transferred to PROV.&nbsp;"
+    ],
+    "how_to_use": [
+      "Researchers can browse the record item listing to identify records of interest.<br />\r\n<br />\r\nEach tab on the spreadsheet contains the folder structure from a different SharePoint site. Each row represents another level in the folder structure and can be filtered by the columns. Individual records are not depicted on the spreadsheet."
+    ],
+    "identifier.PID.id": "1BDFD1A5-9E27-11EE-BADD-B78B5B14D6A7",
+    "identifier.PROV_ACM.id": "VPRS 19773",
+    "jurisdictional_coverage": [
+      "Victoria"
+    ],
+    "location": null,
+    "recordkeeping_system": [
+      "As this is an artificial series, there was no recordkeeping system used to manage these documents. They depict the recordkeeping system used to manage the digital records created by the OSI.<br />\r\n<br />\r\nOne spreadsheet captures the contents of the SharePoint sites in their separate tabs as of January 2024, and the second spreadsheet contains the final capture of the <em>5.&nbsp;Office of the Special Investigator &ndash; New-Group</em> site as of March 2024 which was altered with new records relating to the decommissioning of the OSI.&nbsp;"
+    ],
+    "resp_agency_id": [
+      "5326"
+    ],
+    "resp_agency_title": [
+      "Office of the Special Investigator"
+    ],
+    "resp_agency_title_facet": [
+      "Office of the Special Investigator"
+    ],
+    "responsible_agents.date_ranges": [
+      "[2023 TO 3000]"
+    ],
+    "responsible_agents.end_dt": [
+      3000
+    ],
+    "responsible_agents.end_dt_qual": null,
+    "responsible_agents.resp_agency_id": [
+      5326
+    ],
+    "responsible_agents.start_dt": [
+      2023
+    ],
+    "responsible_agents.start_dt_qual": null,
+    "responsible_agents.title": [
+      "Office of the Special Investigator"
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "series_id": "19773",
+    "series_in_custody.date_range": [
+      "[2021 TO 2024]"
+    ],
+    "series_in_custody.end_dt": [
+      2024
+    ],
+    "series_in_custody.start_dt": [
+      2021
+    ],
+    "start_dt": "2021",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1797824105,
+    "title": "Document Management System Folder and File Listing"
   },
   {
     "_id": "5AA91F47-9E27-11EE-BADD-EF349F02A71D",
@@ -1993876,6 +1993979,108 @@
     "status": "Published",
     "timestamp": 1797395807,
     "title": "School Charters"
+  },
+  {
+    "_id": "7E3E203E-C20D-11F1-9CAC-3926E392B2BF",
+    "_version_": 1885474811325448192,
+    "category": "Series",
+    "citation": "VPRS 22957",
+    "citation_sort": "22957",
+    "contents.date_range": [
+      "[1979 TO 2014]"
+    ],
+    "contents.end_dt": [
+      2014
+    ],
+    "contents.start_dt": [
+      1979
+    ],
+    "creating_agents.creating_agency_id": [
+      5443
+    ],
+    "creating_agents.date_ranges": [
+      "[1979 TO 2014]"
+    ],
+    "creating_agents.end_dt": [
+      2014
+    ],
+    "creating_agents.end_dt_qual": null,
+    "creating_agents.start_dt": [
+      1979
+    ],
+    "creating_agents.start_dt_qual": null,
+    "creating_agents.title": [
+      "Apollo Parkways Primary School (School No. 5184)"
+    ],
+    "date_descriptor": null,
+    "date_range": [
+      "[1979 TO 2014]"
+    ],
+    "end_dt": "2014",
+    "end_dt_qual": null,
+    "entity": "Record",
+    "format": "Physical",
+    "function_content": [
+      "This series is comprised of the official annual school group photographs of the staff, classes/forms, year levels and/or entire school and form a visual record of the students and teachers at Apollo Parkways Primary School (School No. 5184) (VA 5443) at a point in time.<br />\r\n<br />\r\nThere are not always photographs for every year and within a year period, there may or may not be a photograph for every class / form. The extent of the photographs within the series will vary depending on the school. Additionally, while most photographs list the names of the students and staff members included in the photograph there are some that are unidentified."
+    ],
+    "how_to_use": [
+      "Search for specific photographs by year. Within a year period, there may or may not be a photograph for every class/form and not every photograph lists the students and staff included by name."
+    ],
+    "identifier.PID.id": "7E3E203E-C20D-11F1-9CAC-3926E392B2BF",
+    "identifier.PROV_ACM.id": "VPRS 22957",
+    "jurisdictional_coverage": [
+      "Victoria"
+    ],
+    "location": [
+      "North Melbourne"
+    ],
+    "recordkeeping_system": [
+      "Class photographs are grouped by year or year period in files and are typically ordered by year level within each file. The photographs were likely originally stored in photo albums and plastic sleeves.<br />\r\n<br />\r\nWithin a year period, there may or may not be a photograph for every class/form and not every photograph lists the students and staffs included by name."
+    ],
+    "resp_agency_id": [
+      "5283"
+    ],
+    "resp_agency_title": [
+      "Department of Education III"
+    ],
+    "resp_agency_title_facet": [
+      "Department of Education III"
+    ],
+    "responsible_agents.date_ranges": [
+      "[2026 TO 3000]"
+    ],
+    "responsible_agents.end_dt": [
+      3000
+    ],
+    "responsible_agents.end_dt_qual": null,
+    "responsible_agents.resp_agency_id": [
+      5283
+    ],
+    "responsible_agents.start_dt": [
+      2026
+    ],
+    "responsible_agents.start_dt_qual": null,
+    "responsible_agents.title": [
+      "Department of Education III"
+    ],
+    "rights_status": [
+      "Closed"
+    ],
+    "series_id": "22957",
+    "series_in_custody.date_range": [
+      "[1979 TO 2014]"
+    ],
+    "series_in_custody.end_dt": [
+      2014
+    ],
+    "series_in_custody.start_dt": [
+      1979
+    ],
+    "start_dt": "1979",
+    "start_dt_qual": null,
+    "status": "Published",
+    "timestamp": 1798074785,
+    "title": "School Photographs"
   },
   {
     "_id": "0AAE90B0-CDD0-11F1-827D-7D683198AD45",
