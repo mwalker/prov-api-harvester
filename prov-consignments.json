@@ -333612,7 +333612,7 @@
   },
   {
     "_id": "2D1268C5-F1B0-11E9-AE98-6BDFABA37EF3",
-    "_version_": 1816040180595818497,
+    "_version_": 1886108990950080512,
     "category": "Consignment",
     "citation": "VPRS 5126/P0000",
     "citation_sort": "0000VPRS 5126/P0000",
@@ -333660,12 +333660,12 @@
       1
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1887",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614298963,
+    "timestamp": 1798668618,
     "title": "Consignment 5126/P0000"
   },
   {
@@ -370433,7 +370433,7 @@
   },
   {
     "_id": "3BD2811D-F1B0-11E9-AE98-1D471D3E6ACB",
-    "_version_": 1816040190845648897,
+    "_version_": 1886108990953226240,
     "category": "Consignment",
     "citation": "VPRS 5758/P0000",
     "citation_sort": "0000VPRS 5758/P0000",
@@ -370481,12 +370481,13 @@
       4
     ],
     "rights_status": [
+      "Open",
       "Closed"
     ],
     "start_dt": "1948",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299713,
+    "timestamp": 1798668636,
     "title": "Consignment 5758/P0000"
   },
   {
@@ -483122,7 +483123,7 @@
   },
   {
     "_id": "67C655DB-F1B0-11E9-AE98-A53CBE9BC35F",
-    "_version_": 1816040187863498753,
+    "_version_": 1886108990955323394,
     "category": "Consignment",
     "citation": "VPRS 7473/P0001",
     "citation_sort": "0000VPRS 7473/P0001",
@@ -483170,12 +483171,12 @@
       2
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1941",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299456,
+    "timestamp": 1798668688,
     "title": "Consignment 7473/P0001"
   },
   {
@@ -487705,7 +487706,7 @@
   },
   {
     "_id": "69058BEA-F1B0-11E9-AE98-2D77B5DCCE17",
-    "_version_": 1816040187931656194,
+    "_version_": 1886108990958469120,
     "category": "Consignment",
     "citation": "VPRS 7550/P0001",
     "citation_sort": "0000VPRS 7550/P0001",
@@ -487753,12 +487754,12 @@
       1
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1932",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299477,
+    "timestamp": 1798668720,
     "title": "Consignment 7550/P0001"
   },
   {
@@ -555376,7 +555377,7 @@
   },
   {
     "_id": "8515B0A9-F1B0-11E9-AE98-694A65BD1A0C",
-    "_version_": 1816040192422707200,
+    "_version_": 1886108990960566276,
     "category": "Consignment",
     "citation": "VPRS 8431/P0002",
     "citation_sort": "0000VPRS 8431/P0002",
@@ -555424,12 +555425,12 @@
       1
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1908",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614299805,
+    "timestamp": 1798668752,
     "title": "Consignment 8431/P0002"
   },
   {
@@ -686627,7 +686628,7 @@
   },
   {
     "_id": "B8DF9857-F1B0-11E9-AE98-672491D7494F",
-    "_version_": 1816040195723624448,
+    "_version_": 1886108990965809152,
     "category": "Consignment",
     "citation": "VPRS 9035/P0001",
     "citation_sort": "0000VPRS 9035/P0001",
@@ -686680,12 +686681,12 @@
     "start_dt": "1930",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614300024,
+    "timestamp": 1798668806,
     "title": "Consignment 9035/P0001"
   },
   {
     "_id": "B8E0F7E8-F1B0-11E9-AE98-1192A5CFD4F2",
-    "_version_": 1816040195723624449,
+    "_version_": 1886108990964760576,
     "category": "Consignment",
     "citation": "VPRS 9035/P0002",
     "citation_sort": "0000VPRS 9035/P0002",
@@ -686733,12 +686734,12 @@
       1
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1930",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614300024,
+    "timestamp": 1798668789,
     "title": "Consignment 9035/P0002"
   },
   {
@@ -861471,7 +861472,7 @@
   },
   {
     "_id": "FF3E1EB9-F1B0-11E9-AE98-092A40310AA4",
-    "_version_": 1881397948184526851,
+    "_version_": 1886108990968954888,
     "category": "Consignment",
     "citation": "VPRS 11538/P0002",
     "citation_sort": "0000VPRS 11538/P0002",
@@ -861519,12 +861520,12 @@
       182
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1956",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1794192764,
+    "timestamp": 1798668841,
     "title": "Consignment 11538/P0002"
   },
   {
@@ -930104,7 +930105,7 @@
   },
   {
     "_id": "1C2912F8-F1B1-11E9-AE98-0340E92A3D44",
-    "_version_": 1816040201486598145,
+    "_version_": 1886108990971052032,
     "category": "Consignment",
     "citation": "VPRS 12563/P0001",
     "citation_sort": "0000VPRS 12563/P0001",
@@ -930156,12 +930157,12 @@
       25
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1948",
     "start_dt_qual": "?",
     "status": "Published",
-    "timestamp": 1614300626,
+    "timestamp": 1798668874,
     "title": "Consignment 12563/P0001"
   },
   {
@@ -1250439,7 +1250440,7 @@
   },
   {
     "_id": "B0468E6B-F1B1-11E9-AE98-7BC2268DD726",
-    "_version_": 1816040211342163969,
+    "_version_": 1886108990974197760,
     "category": "Consignment",
     "citation": "VPRS 17388/P0001",
     "citation_sort": "0000VPRS 17388/P0001",
@@ -1250487,12 +1250488,13 @@
       21
     ],
     "rights_status": [
+      "Open",
       "Closed"
     ],
     "start_dt": "1926",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614302338,
+    "timestamp": 1798668906,
     "title": "Consignment 17388/P0001"
   },
   {
@@ -1270237,7 +1270239,7 @@
   },
   {
     "_id": "B970BEE2-F1B1-11E9-AE98-F72FC7A667C5",
-    "_version_": 1853131707531657216,
+    "_version_": 1886108991023480832,
     "category": "Consignment",
     "citation": "VPRS 17571/P0001",
     "citation_sort": "0000VPRS 17571/P0001",
@@ -1270291,7 +1270293,7 @@
     "start_dt": "1999",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1767239377,
+    "timestamp": 1798669597,
     "title": "Consignment 17571/P0001"
   },
   {
@@ -1270996,7 +1270998,7 @@
   },
   {
     "_id": "B9824B1E-F1B1-11E9-AE98-E31042532160",
-    "_version_": 1816040208222650368,
+    "_version_": 1886108991019286528,
     "category": "Consignment",
     "citation": "VPRS 17583/P0001",
     "citation_sort": "0000VPRS 17583/P0001",
@@ -1271044,12 +1271046,13 @@
       129
     ],
     "rights_status": [
-      "Closed"
+      "Closed",
+      "Open"
     ],
     "start_dt": "2004",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614301289,
+    "timestamp": 1798669547,
     "title": "Consignment 17583/P0001"
   },
   {
@@ -1323898,7 +1323901,7 @@
   },
   {
     "_id": "D09AC4B7-F1B1-11E9-AE98-17128827D8AD",
-    "_version_": 1816040211331678208,
+    "_version_": 1886108990977343492,
     "category": "Consignment",
     "citation": "VPRS 18428/P0001",
     "citation_sort": "0000VPRS 18428/P0001",
@@ -1323946,12 +1323949,12 @@
       8
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1908",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614302158,
+    "timestamp": 1798668940,
     "title": "Consignment 18428/P0001"
   },
   {
@@ -1371700,7 +1371703,7 @@
   },
   {
     "_id": "B00B2DF3-B487-11EC-AC5A-397A120A76E9",
-    "_version_": 1853131707531657218,
+    "_version_": 1886108991026626560,
     "category": "Consignment",
     "citation": "VPRS 19096/C1",
     "citation_sort": "0000VPRS 19096/C1",
@@ -1371754,7 +1371757,7 @@
     "start_dt": "1996",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1767239412,
+    "timestamp": 1798669630,
     "title": "Consignment 19096/C1"
   },
   {
@@ -1405267,7 +1405270,7 @@
   },
   {
     "_id": "F92874FD-841D-11EE-BADD-433E2AEC4589",
-    "_version_": 1858839303512129536,
+    "_version_": 1886108990980489223,
     "category": "Consignment",
     "citation": "VPRS 19648/C1",
     "citation_sort": "0000VPRS 19648/C1",
@@ -1405315,12 +1405318,12 @@
       1
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1996",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1772675305,
+    "timestamp": 1798668979,
     "title": "Consignment 19648/C1"
   },
   {
@@ -1408462,7 +1408465,7 @@
   },
   {
     "_id": "489C0417-8F00-11EE-BADD-F3F76233DB77",
-    "_version_": 1858748707359424518,
+    "_version_": 1886108990980489224,
     "category": "Consignment",
     "citation": "VPRS 19702/C1",
     "citation_sort": "0000VPRS 19702/C1",
@@ -1408510,17 +1408513,17 @@
       1
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1974",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1772596712,
+    "timestamp": 1798668996,
     "title": "Consignment 19702/C1"
   },
   {
     "_id": "65422729-8F00-11EE-BADD-4FC32FADB193",
-    "_version_": 1858748706982985728,
+    "_version_": 1886108990982586368,
     "category": "Consignment",
     "citation": "VPRS 19703/C1",
     "citation_sort": "0000VPRS 19703/C1",
@@ -1408568,12 +1408571,12 @@
       3
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1974",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1772589002,
+    "timestamp": 1798669029,
     "title": "Consignment 19703/C1"
   },
   {
@@ -1410553,7 +1410556,7 @@
   },
   {
     "_id": "CB8DE86B-98A3-11EE-BADD-CDA4F65AD35B",
-    "_version_": 1863191734265053184,
+    "_version_": 1886108990982586369,
     "category": "Consignment",
     "citation": "VPRS 19737/C1",
     "citation_sort": "0000VPRS 19737/C1",
@@ -1410601,12 +1410604,12 @@
       9
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1908",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1776822718,
+    "timestamp": 1798669046,
     "title": "Consignment 19737/C1"
   },
   {
@@ -1419021,7 +1419024,7 @@
   },
   {
     "_id": "19ECCDB3-D6B8-11EE-BADD-49008FF2CF4F",
-    "_version_": 1858748706972499970,
+    "_version_": 1886108990986780672,
     "category": "Consignment",
     "citation": "VPRS 19864/C1",
     "citation_sort": "0000VPRS 19864/C1",
@@ -1419069,12 +1419072,12 @@
       7
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1983",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1772588224,
+    "timestamp": 1798669066,
     "title": "Consignment 19864/C1"
   },
   {
@@ -1419777,7 +1419780,7 @@
   },
   {
     "_id": "42B6FA82-D74F-11EE-BADD-9910ECF7982F",
-    "_version_": 1860017064849178627,
+    "_version_": 1886108990987829248,
     "category": "Consignment",
     "citation": "VPRS 19877/C1",
     "citation_sort": "0000VPRS 19877/C1",
@@ -1419825,12 +1419828,12 @@
       5
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1873",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1773790223,
+    "timestamp": 1798669115,
     "title": "Consignment 19877/C1"
   },
   {
@@ -1448083,7 +1448086,7 @@
   },
   {
     "_id": "DE728FCE-2F7A-11EF-A95C-E15CE4071CE9",
-    "_version_": 1863191734404513792,
+    "_version_": 1886108990989926400,
     "category": "Consignment",
     "citation": "VPRS 20312/C1",
     "citation_sort": "0000VPRS 20312/C1",
@@ -1448131,12 +1448134,12 @@
       63
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1926",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1776831672,
+    "timestamp": 1798669152,
     "title": "Consignment 20312/C1"
   },
   {
@@ -1453772,7 +1453775,7 @@
   },
   {
     "_id": "0678105C-3CBA-11EF-A95C-C31B46742771",
-    "_version_": 1872795011082354688,
+    "_version_": 1886108990993072134,
     "category": "Consignment",
     "citation": "VPRS 20398/C1",
     "citation_sort": "0000VPRS 20398/C1",
@@ -1453817,20 +1453820,21 @@
       "School Photographs"
     ],
     "quantity": [
-      24
+      32
     ],
     "rights_status": [
-      "Closed"
+      "Closed",
+      "Open"
     ],
     "start_dt": "2000",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1785988855,
+    "timestamp": 1798669186,
     "title": "Consignment 20398/C1"
   },
   {
     "_id": "FD357D97-BF52-11F0-8856-E363DA0E38E0",
-    "_version_": 1872795011158900736,
+    "_version_": 1886108995305865216,
     "category": "Consignment",
     "citation": "VPRS 20398/C2",
     "citation_sort": "0000VPRS 20398/C2",
@@ -1453875,15 +1453879,16 @@
       "School Photographs"
     ],
     "quantity": [
-      2
+      3
     ],
     "rights_status": [
-      "Closed"
+      "Closed",
+      "Open"
     ],
     "start_dt": "1996",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1785988891,
+    "timestamp": 1798690865,
     "title": "Consignment 20398/C2"
   },
   {
@@ -1483810,7 +1483815,7 @@
   },
   {
     "_id": "6FC04BF4-B74E-11EF-80A4-3BC51F325C29",
-    "_version_": 1865003672227807236,
+    "_version_": 1886108995304816640,
     "category": "Consignment",
     "citation": "VPRS 20938/C1",
     "citation_sort": "0000VPRS 20938/C1",
@@ -1483858,12 +1483863,12 @@
       3
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1914",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1778541061,
+    "timestamp": 1798690848,
     "title": "Consignment 20938/C1"
   },
   {
@@ -1484624,7 +1484629,7 @@
   },
   {
     "_id": "1588F778-B904-11EF-80A4-9DC3D18CD7D9",
-    "_version_": 1863644717436108802,
+    "_version_": 1886108990994120704,
     "category": "Consignment",
     "citation": "VPRS 20951/C1",
     "citation_sort": "0000VPRS 20951/C1",
@@ -1484672,12 +1484677,12 @@
       1
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1996",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1777270158,
+    "timestamp": 1798669221,
     "title": "Consignment 20951/C1"
   },
   {
@@ -1486890,7 +1486895,7 @@
   },
   {
     "_id": "BD391A5A-BB3D-11EF-80A4-8560CCD712FF",
-    "_version_": 1865094269627269120,
+    "_version_": 1886108990996217856,
     "category": "Consignment",
     "citation": "VPRS 20988/C1",
     "citation_sort": "0000VPRS 20988/C1",
@@ -1486938,12 +1486943,12 @@
       2
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1995",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1778637698,
+    "timestamp": 1798669256,
     "title": "Consignment 20988/C1"
   },
   {
@@ -1492356,7 +1492361,7 @@
   },
   {
     "_id": "CB97AF49-EE4E-11EF-80A4-59C33A429197",
-    "_version_": 1860651243352883204,
+    "_version_": 1886108990998315014,
     "category": "Consignment",
     "citation": "VPRS 21084/C1",
     "citation_sort": "0000VPRS 21084/C1",
@@ -1492404,12 +1492409,12 @@
       2
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1991",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1774410620,
+    "timestamp": 1798669289,
     "title": "Consignment 21084/C1"
   },
   {
@@ -1498399,7 +1498404,7 @@
   },
   {
     "_id": "FE4FA363-FE2D-11EF-8D1F-51AD9C9C463E",
-    "_version_": 1867540389469093888,
+    "_version_": 1886108991001460736,
     "category": "Consignment",
     "citation": "VPRS 21189/C1",
     "citation_sort": "0000VPRS 21189/C1",
@@ -1498447,12 +1498452,12 @@
       2
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1898",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1780987691,
+    "timestamp": 1798669326,
     "title": "Consignment 21189/C1 Consignment 1"
   },
   {
@@ -1536673,7 +1536678,7 @@
   },
   {
     "_id": "44A3CD1C-9F54-11F0-8856-7F754408FD39",
-    "_version_": 1868899341635158020,
+    "_version_": 1886108991003557888,
     "category": "Consignment",
     "citation": "VPRS 21866/C1",
     "citation_sort": "0000VPRS 21866/C1",
@@ -1536721,12 +1536726,12 @@
       7
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1904",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1782278338,
+    "timestamp": 1798669362,
     "title": "Consignment 21866/C1"
   },
   {
@@ -1552952,7 +1552957,7 @@
   },
   {
     "_id": "C9291E7F-ED10-11F0-8856-8BB927D27CD1",
-    "_version_": 1864913075127189504,
+    "_version_": 1886108991006703620,
     "category": "Consignment",
     "citation": "VPRS 22163/C1",
     "citation_sort": "0000VPRS 22163/C1",
@@ -1553000,12 +1553005,12 @@
       9
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1996",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1778467202,
+    "timestamp": 1798669399,
     "title": "Consignment 22163/C1"
   },
   {
@@ -1562192,7 +1562197,7 @@
   },
   {
     "_id": "449CA3DA-1837-11F1-8856-CFE0EA9954AE",
-    "_version_": 1879042426973192194,
+    "_version_": 1886108991009849344,
     "category": "Consignment",
     "citation": "VPRS 22370/C1",
     "citation_sort": "0000VPRS 22370/C1",
@@ -1562240,12 +1562245,12 @@
       1
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1996",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1791950020,
+    "timestamp": 1798669417,
     "title": "Consignment 22370/C1"
   },
   {
@@ -1564048,7 +1564053,7 @@
   },
   {
     "_id": "8BBFC5B1-1913-11F1-8856-EB699FF672F7",
-    "_version_": 1880944963938680833,
+    "_version_": 1886108991012995072,
     "category": "Consignment",
     "citation": "VPRS 22402/C1",
     "citation_sort": "0000VPRS 22402/C1",
@@ -1564096,12 +1564101,12 @@
       5
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1996",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1793786424,
+    "timestamp": 1798669454,
     "title": "Consignment 22402/C1"
   },
   {
@@ -1566779,7 +1566784,7 @@
   },
   {
     "_id": "72C1DBF9-2D8A-11F1-8856-018F15AF8282",
-    "_version_": 1880763770239713282,
+    "_version_": 1886108991016140804,
     "category": "Consignment",
     "citation": "VPRS 22455/C1",
     "citation_sort": "0000VPRS 22455/C1",
@@ -1566827,12 +1566832,12 @@
       5
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1904",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1793580388,
+    "timestamp": 1798669491,
     "title": "Consignment 22455/C1"
   },
   {
@@ -1568404,7 +1568409,7 @@
   },
   {
     "_id": "1E326165-321B-11F1-8856-6555D2E76EB0",
-    "_version_": 1881488545615446016,
+    "_version_": 1886108991017189376,
     "category": "Consignment",
     "citation": "VPRS 22484/C1",
     "citation_sort": "0000VPRS 22484/C1",
@@ -1568452,12 +1568457,12 @@
       4
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "start_dt": "1963",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1794289975,
+    "timestamp": 1798669510,
     "title": "Consignment 22484/C1"
   },
   {

@@ -387837,7 +387837,7 @@
   },
   {
     "_id": "88D16AF5-F1AE-11E9-AE98-11777E4869CF",
-    "_version_": 1816040147048726528,
+    "_version_": 1886108990951129088,
     "category": "Series",
     "citation": "VPRS 5126",
     "citation_sort": "05126",
@@ -387865,7 +387865,7 @@
     ],
     "creating_agents.start_dt_qual": null,
     "creating_agents.title": [
-      "Sale Prison [also known as Sale Gaol]"
+      "Sale (Gaol 1887-1972, Prison 1972-1986, Her Majesty's Prison 1986-1997)"
     ],
     "date_descriptor": null,
     "date_range": [
@@ -387876,7 +387876,7 @@
     "entity": "Record",
     "format": "Physical",
     "function_content": [
-      "This record series comprises particulars of warders transferred to Sale from another gaol and employed at Sale. Information recorded includes the officer's name; whence transferred; date on which transferred; date of appointment; office; date of birth; height; country where born; marital status; trade or calling; religion; rate of pay; information regarding offences; information regarding leave of absence; and other remarks."
+      "This record series comprises particulars of warders transferred to Sale from another gaol and employed at Sale. Information recorded includes the officer&#39;s name; whence transferred; date on which transferred; date of appointment; office; date of birth; height; country where born; marital status; trade or calling; religion; rate of pay; information regarding offences; information regarding leave of absence; and other remarks."
     ],
     "how_to_use": [
       "Knowing the approximate period when the subject was employed, consult the volume."
@@ -387894,10 +387894,10 @@
       "4367"
     ],
     "resp_agency_title": [
-      "Correctional Services (known as CORE, the Public Correctional Enterprise)"
+      "CORE\u2014the Public Correctional Enterprise"
     ],
     "resp_agency_title_facet": [
-      "Correctional Services (known as CORE, the Public Correctional Enterprise)"
+      "CORE\u2014the Public Correctional Enterprise"
     ],
     "responsible_agents.date_ranges": [
       "[1996 TO 2003]",
@@ -387918,11 +387918,11 @@
     ],
     "responsible_agents.start_dt_qual": null,
     "responsible_agents.title": [
-      "Correctional Services (known as CORE, the Public Correctional Enterprise)",
+      "CORE\u2014the Public Correctional Enterprise",
       "Corrections Victoria"
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "series_id": "5126",
     "series_in_custody.date_range": [
@@ -387937,7 +387937,7 @@
     "start_dt": "1887",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614289660,
+    "timestamp": 1798668618,
     "title": "Officers' Record Sheets"
   },
   {
@@ -436692,7 +436692,7 @@
   },
   {
     "_id": "960341FD-F1AE-11E9-AE98-BD6F8DA56447",
-    "_version_": 1848420652742082560,
+    "_version_": 1886108990954274819,
     "category": "Series",
     "citation": "VPRS 5758",
     "citation_sort": "05758",
@@ -436766,6 +436766,7 @@
       "Department of Human Services"
     ],
     "rights_status": [
+      "Open",
       "Closed"
     ],
     "series_id": "5758",
@@ -436781,7 +436782,7 @@
     "start_dt": "1948",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1762724027,
+    "timestamp": 1798668653,
     "title": "General Correspondence Files"
   },
   {
@@ -503115,7 +503116,7 @@
   },
   {
     "_id": "A6A81E89-F1AE-11E9-AE98-5391373BB9A4",
-    "_version_": 1862648234445373440,
+    "_version_": 1886108990943789056,
     "category": "Series",
     "citation": "VPRS 6603",
     "citation_sort": "06603",
@@ -503153,9 +503154,11 @@
     "end_dt_qual": "By",
     "entity": "Record",
     "format": "Physical",
-    "function_content": null,
+    "function_content": [
+      "Joseph Akeroyd was the Director General of Penal Establishments from 1924 to 1957 and was known as an advocate of prisoner education. &nbsp;These papers, transferred with his diary (VPRS 6604), mostly consist of:<br />\r\n-- Copies of reports and correspondence Akroyd created or received concerning specific prisoners, prisons and prison personnel, including letters from some prisoners.<br />\r\n-- Collections of news articles from times when the press were reporting on issues with the prison system, sometimes attached to Akeroyd&rsquo;s responses or correspondence about the issues.<br />\r\n-- Material on general themes of prison management, rehabilitation and criminal psychology that may have been references for Akeroyd&rsquo;s thinking, writing and speaking on these topics, as well as drafts, outlines and copies of papers and talks that Akeroyd wrote."
+    ],
     "how_to_use": [
-      "System of Arrangement/Control<br/><br/>Boxes 1 and 2:  chronological<br/>Box 3:  imposed subject heading.<br/><br/>Range of Control Symbols<br/><br/>1899 - 1952.<br/><br/>Personal papers of J. Akeroyd, Director General of Penal Establishments.  They contain a variety of reports, cases, newspapers articles, and correspondence concerning all aspects of the prison system.<br/><br/>"
+      "Search or browse the record list to identify records of interest. &nbsp;<br />\r\nThe list is a minimal summary of the content of each file created to support keyword search. &nbsp;The files in each box have been sorted by date where it is known.<br />\r\nFiles that concern individual prisoners are generally titled with that prisoner&#39;s name only."
     ],
     "identifier.PID.id": "A6A81E89-F1AE-11E9-AE98-5391373BB9A4",
     "identifier.PROV_ACM.id": "VPRS 6603",
@@ -503163,15 +503166,17 @@
     "location": [
       "North Melbourne"
     ],
-    "recordkeeping_system": null,
+    "recordkeeping_system": [
+      "There is no registration system for the papers. &nbsp;When transferred it was noted that the arrangement of the first two boxes was chronological, and the third box had an imposed subject heading system, but this system is only used for three files in that box. &nbsp;File covers are present in all three boxes with subject headings that do not relate to file contents; the covers seem to have been reused as convenient. &nbsp;The papers are generally fastened with pins or clips into bundles on specific topics, and descriptions of these bundles, rather than the file covers, make up most of the record list."
+    ],
     "resp_agency_id": [
-      "4819"
+      "1063"
     ],
     "resp_agency_title": [
-      "Corrections Victoria"
+      "Office of Corrections"
     ],
     "resp_agency_title_facet": [
-      "Corrections Victoria"
+      "Office of Corrections"
     ],
     "responsible_agents.date_ranges": [
       "[1983 TO 1992]",
@@ -503196,7 +503201,7 @@
       "Corrections Victoria"
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "series_id": "6603",
     "series_in_custody.date_range": [
@@ -503211,7 +503216,7 @@
     "start_dt": "1899",
     "start_dt_qual": "By",
     "status": "Published",
-    "timestamp": 1776329224,
+    "timestamp": 1798666454,
     "title": "Personal Papers of J. Akeroyd"
   },
   {
@@ -574353,7 +574358,7 @@
   },
   {
     "_id": "B9465B29-F1AE-11E9-AE98-2D8873913F70",
-    "_version_": 1816040149827452928,
+    "_version_": 1886108990956371968,
     "category": "Series",
     "citation": "VPRS 7473",
     "citation_sort": "07473",
@@ -574393,7 +574398,7 @@
     "format": "Physical",
     "function_content": null,
     "how_to_use": [
-      "Under the provisions of the Lunacy Act 1915, hospitals were not permitted to apply mechanical means of bodily restraint or seclusion to any patient unless the restraint or seclusion was necessary for purposes of surgical or medical treatment, or to prevent the patient from injury to him or herself or others, or was persistently destroying property.  Such restraint or seclusion was not to be applied in any case without the authority of the Superintendent or Medical Officer of the hospital.<br/><br/>A full record of every case of restraint by mechanical means or seclusion was to be kept from day to day, and a copy of the records was to be sent to the Inspector-General at the end of every month.  The definition of \"Mechanical Means\" or restraint was determined by regulations made by the Inspector-General from time to time. Seclusion generally meant cases when a patient was confined in a room or other limited space between 7:45am and 6:00pm where the door could not be opened from the inside.<br/><br/>These volumes record every such case of seclusion and restraint.  All patients receiving this treatment are listed, the reason and duration of the treatment is also recorded.  Each weekly report is allocated one page.  It is signed by the medical superintendent.  Both volumes have been used, the pages on the left from the beginning of the volume were used.<br/><br/>Unit 2 of VPRS 7474/P1 also records details of restraint and seclusion at Mont Park for the period 1930 to 1950.<br/><br/>SYSTEM OF ARRANGEMENT/CONTROL<br/>Series:\tVolume 1 was used to record all cases of restraint.<br/>Volume 2 was used to record all cases of seclusion.<br/>Contents:\tChronological by date of report.<br/>"
+      "Under the provisions of the Lunacy Act 1915, hospitals were not permitted to apply mechanical means of bodily restraint or seclusion to any patient unless the restraint or seclusion was necessary for purposes of surgical or medical treatment, or to prevent the patient from injury to him or herself or others, or was persistently destroying property. Such restraint or seclusion was not to be applied in any case without the authority of the Superintendent or Medical Officer of the hospital.<br />\r\n<br />\r\nA full record of every case of restraint by mechanical means or seclusion was to be kept from day to day, and a copy of the records was to be sent to the Inspector-General at the end of every month. The definition of &quot;Mechanical Means&quot; or restraint was determined by regulations made by the Inspector-General from time to time. Seclusion generally meant cases when a patient was confined in a room or other limited space between 7:45am and 6:00pm where the door could not be opened from the inside.<br />\r\n<br />\r\nThese volumes record every such case of seclusion and restraint. All patients receiving this treatment are listed, the reason and duration of the treatment is also recorded. Each weekly report is allocated one page. It is signed by the medical superintendent. Both volumes have been used, the pages on the left from the beginning of the volume were used.<br />\r\n<br />\r\nUnit 2 of VPRS 7474/P1 also records details of restraint and seclusion at Mont Park for the period 1930 to 1950.<br />\r\n<br />\r\nSYSTEM OF ARRANGEMENT/CONTROL<br />\r\nSeries: Volume 1 was used to record all cases of restraint.<br />\r\nVolume 2 was used to record all cases of seclusion.<br />\r\nContents: Chronological by date of report."
     ],
     "identifier.PID.id": "B9465B29-F1AE-11E9-AE98-2D8873913F70",
     "identifier.PROV_ACM.id": "VPRS 7473",
@@ -574429,7 +574434,7 @@
       "Department of Health III"
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "series_id": "7473",
     "series_in_custody.date_range": [
@@ -574444,7 +574449,7 @@
     "start_dt": "1941",
     "start_dt_qual": "By",
     "status": "Published",
-    "timestamp": 1614289844,
+    "timestamp": 1798668703,
     "title": "Restraint and Seclusion Registers"
   },
   {
@@ -581923,7 +581928,7 @@
   },
   {
     "_id": "BA6B7A84-F1AE-11E9-AE98-65BA1C64C95D",
-    "_version_": 1816040150036119552,
+    "_version_": 1886108990959517696,
     "category": "Series",
     "citation": "VPRS 7550",
     "citation_sort": "07550",
@@ -581963,7 +581968,7 @@
     "format": "Physical",
     "function_content": null,
     "how_to_use": [
-      "This series records the results of post-mortem examinations performed at the City Morgue.  The majority of the deceased were former patients of the  Licenced Houses including, Merton, Belmont, Pleasant View etc.  However this series also includes many ex-patients of the large asylums such as Kew, Mont Park and Sunbury.<br/><br/>Cases are arranged chronologically by date of post-mortem.  The name of the patient, the age at death, and the name of hospital is recorded.<br/><br/>All volumes are divided with set fields in which the doctor performing the post-mortem recorded the following information: clinical diagnosis, general appearance (of the body) circulatory system, respiratory system, alimentary system, excretory and generative system, nervous systems and cause of death.  In some cases the doctor provided diagrams of unusual features such as skull shape.<br/><br/>System of Arrangement/Control<br/><br/>Series:\tOnly 1 volume extent.<br/><br/>Contents:\tChronological by date of post-mortem report.<br/><br/>Range of Control Symbols:<br/><br/>Series:\tVolume labelled \"City Morgue\"<br/>Contents:\t28.12.1932 - 5.6.1952.<br/><br/>"
+      "This series records the results of post-mortem examinations performed at the City Morgue. The majority of the deceased were former patients of the Licenced Houses including, Merton, Belmont, Pleasant View etc. However this series also includes many ex-patients of the large asylums such as Kew, Mont Park and Sunbury.<br />\r\n<br />\r\nCases are arranged chronologically by date of post-mortem. The name of the patient, the age at death, and the name of hospital is recorded.<br />\r\n<br />\r\nAll volumes are divided with set fields in which the doctor performing the post-mortem recorded the following information: clinical diagnosis, general appearance (of the body) circulatory system, respiratory system, alimentary system, excretory and generative system, nervous systems and cause of death. In some cases the doctor provided diagrams of unusual features such as skull shape.<br />\r\n<br />\r\nSystem of Arrangement/Control<br />\r\n<br />\r\nSeries: Only 1 volume extent.<br />\r\n<br />\r\nContents: Chronological by date of post-mortem report.<br />\r\n<br />\r\nRange of Control Symbols:<br />\r\n<br />\r\nSeries: Volume labelled &quot;City Morgue&quot;<br />\r\nContents: 28.12.1932 - 5.6.1952.<br />\r\n&nbsp;"
     ],
     "identifier.PID.id": "BA6B7A84-F1AE-11E9-AE98-65BA1C64C95D",
     "identifier.PROV_ACM.id": "VPRS 7550",
@@ -581999,7 +582004,7 @@
       "Department of Health III"
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "series_id": "7550",
     "series_in_custody.date_range": [
@@ -582014,7 +582019,7 @@
     "start_dt": "1932",
     "start_dt_qual": "Circa",
     "status": "Published",
-    "timestamp": 1614289874,
+    "timestamp": 1798668735,
     "title": "Post Mortem Register"
   },
   {
@@ -664704,7 +664709,7 @@
   },
   {
     "_id": "CB78B5CF-F1AE-11E9-AE98-4582DD35C0C6",
-    "_version_": 1816040159241568256,
+    "_version_": 1886108990962663424,
     "category": "Series",
     "citation": "VPRS 8431",
     "citation_sort": "08431",
@@ -664732,7 +664737,7 @@
     ],
     "creating_agents.start_dt_qual": null,
     "creating_agents.title": [
-      "Rushworth Courts"
+      "Rushworth Courts (previously known as Waranga Courts 1854 - c.1886)"
     ],
     "date_descriptor": null,
     "date_range": [
@@ -664744,7 +664749,7 @@
     "format": "Physical",
     "function_content": null,
     "how_to_use": [
-      "**Researchers should note the access restrictions which apply to these records**<br/><br/>**There are no indexes to Children's Court Registers. Researchers need to know the approximate date of a case  and use this information to find the entry for it in this series.**<br/><br/>Background: Children's Courts<br/><br/>Children's Courts were established in Victoria by the Children's Courts Act 1906. This Act came into operation on 1 December 1906.<br/><br/>Children's Courts could sit at any place where a Court of Petty Sessions/Magistrates' Court sat and each was presided over by a Police Magistrate appointed by the Governor in Council as a \"special magistrate\" for Children's Courts. The Courts had exclusive jurisdiction with regard to persons under the age of seventeen to:<br/><br/>inquire into charges of indictable offences (ie more serious offences) and determine whether the child should stand trial in a court of higher jurisdiction. (With the permission of the child's parents or guardian, and where the child was under the age of twelve, the children's court could itself determine charges involving indictable offences, except charges of murder and manslaughter.)<br/><br/>inquire into and determine charges of summary offences (ie less serious offences) in the same manner and with largely the same rules of procedure as Courts of Petty Sessions.<br/><br/>hear and determine applications for children to be committed to the care of the state.<br/><br/>Further information about the jurisdiction of Children's Courts is available in the Inventory of Agencies for VRG 4, Courts, in the Summary Guide to the Public Records of Victoria.<br/><br/>Children's Court Registers<br/><br/>The 1906 Children's Court Act and subsequent legislation of the same name required clerks of Children's Courts to keep a Register of all cases and decisions of the court. This Act also set out the form that the register should take. The Registers record details of the case number (see below), the name of the informant or applicant, the name of the accused or defendant, his or her age or apparent age, how the defendant was brought to court (arrest warrant or summons), the court fees due, the nature of the information, charge or application, the courts decision and order and any remarks. The payment of fines or fees is often recorded in the remarks column.<br/><br/>Arrangement<br/><br/>Entries in the volumes were made in chronological order of the date they came before the court and each case receives a consecutive number. An annual single numbering system was usually used, thus the numbering sequence reverted to 1 at the beginning of each year. This number, allocated at the time of entry in the register, was also annotated onto all documents lodged with the court during the case.<br/><br/>Other Children's Court Records<br/><br/>Several types of warrants, summonses, and other documents were also lodged with or created by the court in the process of administering each Default Summons case. The documents were known as \"process\" and were placed together to create a case file. In most instances these files have been destroyed about fifteen years after the completion of the case to which they relate.<br/><br/>Most courts did not create any name index to children's court cases.<br/>"
+      "**Researchers should note the access restrictions which apply to these records**<br />\r\n<br />\r\n**There are no indexes to Children&#39;s Court Registers. Researchers need to know the approximate date of a case and use this information to find the entry for it in this series.**<br />\r\n<br />\r\nBackground: Children&#39;s Courts<br />\r\n<br />\r\nChildren&#39;s Courts were established in Victoria by the Children&#39;s Courts Act 1906. This Act came into operation on 1 December 1906.<br />\r\n<br />\r\nChildren&#39;s Courts could sit at any place where a Court of Petty Sessions/Magistrates&#39; Court sat and each was presided over by a Police Magistrate appointed by the Governor in Council as a &quot;special magistrate&quot; for Children&#39;s Courts. The Courts had exclusive jurisdiction with regard to persons under the age of seventeen to:<br />\r\n<br />\r\ninquire into charges of indictable offences (ie more serious offences) and determine whether the child should stand trial in a court of higher jurisdiction. (With the permission of the child&#39;s parents or guardian, and where the child was under the age of twelve, the children&#39;s court could itself determine charges involving indictable offences, except charges of murder and manslaughter.)<br />\r\n<br />\r\ninquire into and determine charges of summary offences (ie less serious offences) in the same manner and with largely the same rules of procedure as Courts of Petty Sessions.<br />\r\n<br />\r\nhear and determine applications for children to be committed to the care of the state.<br />\r\n<br />\r\nFurther information about the jurisdiction of Children&#39;s Courts is available in the Inventory of Agencies for VRG 4, Courts, in the Summary Guide to the Public Records of Victoria.<br />\r\n<br />\r\nChildren&#39;s Court Registers<br />\r\n<br />\r\nThe 1906 Children&#39;s Court Act and subsequent legislation of the same name required clerks of Children&#39;s Courts to keep a Register of all cases and decisions of the court. This Act also set out the form that the register should take. The Registers record details of the case number (see below), the name of the informant or applicant, the name of the accused or defendant, his or her age or apparent age, how the defendant was brought to court (arrest warrant or summons), the court fees due, the nature of the information, charge or application, the courts decision and order and any remarks. The payment of fines or fees is often recorded in the remarks column.<br />\r\n<br />\r\nArrangement<br />\r\n<br />\r\nEntries in the volumes were made in chronological order of the date they came before the court and each case receives a consecutive number. An annual single numbering system was usually used, thus the numbering sequence reverted to 1 at the beginning of each year. This number, allocated at the time of entry in the register, was also annotated onto all documents lodged with the court during the case.<br />\r\n<br />\r\nOther Children&#39;s Court Records<br />\r\n<br />\r\nSeveral types of warrants, summonses, and other documents were also lodged with or created by the court in the process of administering each Default Summons case. The documents were known as &quot;process&quot; and were placed together to create a case file. In most instances these files have been destroyed about fifteen years after the completion of the case to which they relate.<br />\r\n<br />\r\nMost courts did not create any name index to children&#39;s court cases."
     ],
     "identifier.PID.id": "CB78B5CF-F1AE-11E9-AE98-4582DD35C0C6",
     "identifier.PROV_ACM.id": "VPRS 8431",
@@ -664780,7 +664785,8 @@
       "Children's Court of Victoria"
     ],
     "rights_status": [
-      "Closed"
+      "Closed",
+      "Open"
     ],
     "series_id": "8431",
     "series_in_custody.date_range": [
@@ -664795,7 +664801,7 @@
     "start_dt": "1908",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614290640,
+    "timestamp": 1798668753,
     "title": "Children's Court Registers"
   },
   {
@@ -722337,7 +722343,7 @@
   },
   {
     "_id": "D79EC204-F1AE-11E9-AE98-8FBC83BECD16",
-    "_version_": 1816040168160755712,
+    "_version_": 1886108990966857728,
     "category": "Series",
     "citation": "VPRS 9035",
     "citation_sort": "09035",
@@ -722377,7 +722383,7 @@
     "format": "Physical",
     "function_content": null,
     "how_to_use": [
-      "How to use this series<br/><br/>For a list of records transferred from this school, refer to the accompanying records description list.<br/><br/>Function<br/><br/>This series has been created to contain a variety of records created by Curyo Primary School No. 3266 (VA 3254) identified as permanent in Public Record Office Standard 88/2 General Disposal Schedule for Schools Records.<br/><br/>For various reasons, some of the permanent records identified in the Schedule may not have survived.  The records actually transferred in this series were collected by the Education Department after the final closure of the school and as such are understood to be the only remaining records known to exist.  Also, some schools were subject to periods of temporary closure.  For further information about this school, please refer to the relevant entry in Vision and Realisation. A Centenary History of State Education in Victoria (1973).<br/><br/>Contents<br/><br/>The following records were identified as permanent in the Disposal Schedule. The attached records description list will identify which of these records were located and transferred for this school.<br/><br/>Administration records - detailing the organisation of the school's operations, specifically;<br/><br/>files of official correspondence which relate to matters specific to the school as received from either the Education Department or elsewhere.  Files documenting general instructions or circulars from the Department have been culled and destroyed.<br/>a copy of the school newsletter<br/>diaries of the school principal or head teacher<br/>the school's investment register.<br/><br/>Pupil records - The master record of student attendance in primary schools is the register of pupils.  It records the pupil's name, dates of birth and admission, name, address and occupation of parent or guardian, schools previously attended, grades admitted, summary attendance record for each year spent at the school and destination after finally leaving the school.<br/><br/>Pupil detail is entered into this register from admission forms completed by parents prior to the admission or, in the case of transfers from other State schools, from transfer notes completed by the previous school.  Some or all of these records have been retained if some or all of the pupil registers created by this school have not been located.<br/><br/>Pupil reports may also be found in this series but only if the school created and retained copies.<br/><br/>Inspection records - comprising reports created by Departmental inspectors in the course of annual and supplementary visits.  Inspections (and comments) are made regarding the condition of the school grounds, buildings, furniture and record keeping, school organisation, standard of instruction, time and discipline, teacher accommodation and audits of the sale of text books supplied by the Department.  Reports were made by the inspector in the inspectors report book for the school.  Since about 1980 these have been made in school review reports which were retained by the Department.<br/><br/>School committees records documenting their organisation and operation.  These include Mother's Club, Parent's Associations, Safety House Committees and other committees associated with the school community.  Specific records for transfer are:<br/><br/>minute books<br/>correspondence files, and<br/>annual financial statements.<br/><br/>School Council records  documenting its organisation and operation.  School Councils date from 1983 and comprise the School Principal, and representatives of the teaching staff, parents and the wider community.  Councils are responsible for the determination of the general educational policy of the school within guidelines issued by the Minister. Councils are also responsible for a range of other matters including the condition of the school grounds and buildings (including the organisation of maintenance, improvement and cleaning work), forming opinions about the school's conduct and management and other duties prescribed by regulations.  Between 1910 - 1983 all of these responsibilities except for the determination of school policy resided with the School Committee.  Specific records for transfer are:<br/><br/>minute books<br/>correspondence files<br/>annual financial statements, and<br/>policy records.<br/><br/>Records created by the former School Committee and sub-committees of the Council may also be included.<br/><br/>Contents: additional records<br/><br/>This series may also contain records additional to those identified in the disposal schedule.  This will be due to either or both of the following factors:<br/><br/>records were transferred to PRO or Education Department custody prior to the issue of the schedule.  In addition to the above records, the following records were usually retained;<br/><br/>attendance roll and examination register<br/>teacher's absence register<br/>teacher's time book<br/>teacher's record of collections<br/>corporal punishment register<br/>accident registers, and<br/>inward and outward transfer notes.<br/><br/>records not included in the disposal schedule.  These may include the following records;<br/><br/>photographs, videos or films of pupils, teaching staff, school buildings and school activities/events<br/>other school publications such as student/staff bulletins, yearbooks and teacher handbooks, and<br/>records pertaining to  unique events in the school's history such as openings, reunions, anniversaries or closures."
+      "How to use this series<br />\r\n<br />\r\nFor a list of records transferred from this school, refer to the accompanying records description list.<br />\r\n<br />\r\nFunction<br />\r\n<br />\r\nThis series has been created to contain a variety of records created by Curyo Primary School No. 3266 (VA 3254) identified as permanent in Public Record Office Standard 88/2 General Disposal Schedule for Schools Records.<br />\r\n<br />\r\nFor various reasons, some of the permanent records identified in the Schedule may not have survived. The records actually transferred in this series were collected by the Education Department after the final closure of the school and as such are understood to be the only remaining records known to exist. Also, some schools were subject to periods of temporary closure. For further information about this school, please refer to the relevant entry in Vision and Realisation. A Centenary History of State Education in Victoria (1973).<br />\r\n<br />\r\nContents<br />\r\n<br />\r\nThe following records were identified as permanent in the Disposal Schedule. The attached records description list will identify which of these records were located and transferred for this school.<br />\r\n<br />\r\nAdministration records - detailing the organisation of the school&#39;s operations, specifically;<br />\r\n<br />\r\nfiles of official correspondence which relate to matters specific to the school as received from either the Education Department or elsewhere. Files documenting general instructions or circulars from the Department have been culled and destroyed.<br />\r\na copy of the school newsletter<br />\r\ndiaries of the school principal or head teacher<br />\r\nthe school&#39;s investment register.<br />\r\n<br />\r\nPupil records - The master record of student attendance in primary schools is the register of pupils. It records the pupil&#39;s name, dates of birth and admission, name, address and occupation of parent or guardian, schools previously attended, grades admitted, summary attendance record for each year spent at the school and destination after finally leaving the school.<br />\r\n<br />\r\nPupil detail is entered into this register from admission forms completed by parents prior to the admission or, in the case of transfers from other State schools, from transfer notes completed by the previous school. Some or all of these records have been retained if some or all of the pupil registers created by this school have not been located.<br />\r\n<br />\r\nPupil reports may also be found in this series but only if the school created and retained copies.<br />\r\n<br />\r\nInspection records - comprising reports created by Departmental inspectors in the course of annual and supplementary visits. Inspections (and comments) are made regarding the condition of the school grounds, buildings, furniture and record keeping, school organisation, standard of instruction, time and discipline, teacher accommodation and audits of the sale of text books supplied by the Department. Reports were made by the inspector in the inspectors report book for the school. Since about 1980 these have been made in school review reports which were retained by the Department.<br />\r\n<br />\r\nSchool committees records documenting their organisation and operation. These include Mother&#39;s Club, Parent&#39;s Associations, Safety House Committees and other committees associated with the school community. Specific records for transfer are:<br />\r\n<br />\r\nminute books<br />\r\ncorrespondence files, and<br />\r\nannual financial statements.<br />\r\n<br />\r\nSchool Council records documenting its organisation and operation. School Councils date from 1983 and comprise the School Principal, and representatives of the teaching staff, parents and the wider community. Councils are responsible for the determination of the general educational policy of the school within guidelines issued by the Minister. Councils are also responsible for a range of other matters including the condition of the school grounds and buildings (including the organisation of maintenance, improvement and cleaning work), forming opinions about the school&#39;s conduct and management and other duties prescribed by regulations. Between 1910 - 1983 all of these responsibilities except for the determination of school policy resided with the School Committee. Specific records for transfer are:<br />\r\n<br />\r\nminute books<br />\r\ncorrespondence files<br />\r\nannual financial statements, and<br />\r\npolicy records.<br />\r\n<br />\r\nRecords created by the former School Committee and sub-committees of the Council may also be included.<br />\r\n<br />\r\nContents: additional records<br />\r\n<br />\r\nThis series may also contain records additional to those identified in the disposal schedule. This will be due to either or both of the following factors:<br />\r\n<br />\r\nrecords were transferred to PRO or Education Department custody prior to the issue of the schedule. In addition to the above records, the following records were usually retained;<br />\r\n<br />\r\nattendance roll and examination register<br />\r\nteacher&#39;s absence register<br />\r\nteacher&#39;s time book<br />\r\nteacher&#39;s record of collections<br />\r\ncorporal punishment register<br />\r\naccident registers, and<br />\r\ninward and outward transfer notes.<br />\r\n<br />\r\nrecords not included in the disposal schedule. These may include the following records;<br />\r\n<br />\r\nphotographs, videos or films of pupils, teaching staff, school buildings and school activities/events<br />\r\nother school publications such as student/staff bulletins, yearbooks and teacher handbooks, and<br />\r\nrecords pertaining to unique events in the school&#39;s history such as openings, reunions, anniversaries or closures."
     ],
     "identifier.PID.id": "D79EC204-F1AE-11E9-AE98-8FBC83BECD16",
     "identifier.PROV_ACM.id": "VPRS 9035",
@@ -722413,7 +722419,6 @@
       "Department of Education"
     ],
     "rights_status": [
-      "Closed",
       "Open"
     ],
     "series_id": "9035",
@@ -722429,7 +722434,7 @@
     "start_dt": "1930",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614291295,
+    "timestamp": 1798668823,
     "title": "School Records"
   },
   {
@@ -941737,7 +941742,7 @@
   },
   {
     "_id": "08491A69-F1AF-11E9-AE98-F9A704043E2F",
-    "_version_": 1816059750547193857,
+    "_version_": 1886108990970003456,
     "category": "Series",
     "citation": "VPRS 11538",
     "citation_sort": "11538",
@@ -941781,10 +941786,10 @@
     "entity": "Record",
     "format": "Physical",
     "function_content": [
-      "<br/>The series provides summary information about the progress of apprentices during their school training.  The Apprentice History Card Records contain the personal details of the apprentice - such as their name, date of birth, and the name and address of the parent or guardian;  details of the employer, apprenticeship and the educational institution attended;  details of the former educational institution that the apprentice attended;  the apprentices progress - such as results for particular subjects, recorded attendance;  and behavioural evaluations.  A registration number was recorded, and if an apprenticeship is completed, a Certificate of proficiency number was also recorded.  In many cases, these cards are also accompanied by a Notice That Apprentice is to Attend School, which contains the same personal information, as well as summary information of the Apprentices school attendance.<br/><br/>Most records consist of one card, but occasionally a single record may consist to two cards.<br/><br/>VPRS 4711 Apprentice History Cards (Microfilm Copy of VPRS 11538) contains microfilm copies of VPRS 11538 Apprentice History Cards.  However, when the series was filmed only one side of each card was filmed instead of both sides (information was recorded on both sides of the cards).  See also VPRS 11548 Apprenticeship Termination History Files."
+      "<br />\r\nThe series provides summary information about the progress of apprentices during their school training. The Apprentice History Card Records contain the personal details of the apprentice - such as their name, date of birth, and the name and address of the parent or guardian; details of the employer, apprenticeship and the educational institution attended; details of the former educational institution that the apprentice attended; the apprentices progress - such as results for particular subjects, recorded attendance; and behavioural evaluations. A registration number was recorded, and if an apprenticeship is completed, a Certificate of proficiency number was also recorded. In many cases, these cards are also accompanied by a Notice That Apprentice is to Attend School, which contains the same personal information, as well as summary information of the Apprentices school attendance.<br />\r\n<br />\r\nMost records consist of one card, but occasionally a single record may consist to two cards.<br />\r\n<br />\r\nVPRS 4711 Apprentice History Cards (Microfilm Copy of VPRS 11538) contains microfilm copies of VPRS 11538 Apprentice History Cards. However, when the series was filmed only one side of each card was filmed instead of both sides (information was recorded on both sides of the cards). See also VPRS 11548 Apprenticeship Termination History Files."
     ],
     "how_to_use": [
-      "<br/>Researchers should consult the Record Description List to locate the unit containing the card relating to the apprentice they are interested in."
+      "<br />\r\nResearchers should consult the Record Description List to locate the unit containing the card relating to the apprentice they are interested in."
     ],
     "identifier.PID.id": "08491A69-F1AF-11E9-AE98-F9A704043E2F",
     "identifier.PROV_ACM.id": "VPRS 11538",
@@ -941793,7 +941798,7 @@
       "North Melbourne"
     ],
     "recordkeeping_system": [
-      "<br/>The series is arranged alphabetically by the surname of the apprentice.<br/>"
+      "<br />\r\nThe series is arranged alphabetically by the surname of the apprentice."
     ],
     "resp_agency_id": [
       "5035"
@@ -941805,10 +941810,10 @@
       "Department of Education and Training II"
     ],
     "responsible_agents.date_ranges": [
-      "[2015 TO 3000]"
+      "[2015 TO 2022]"
     ],
     "responsible_agents.end_dt": [
-      3000
+      2022
     ],
     "responsible_agents.end_dt_qual": null,
     "responsible_agents.resp_agency_id": [
@@ -941822,7 +941827,6 @@
       "Department of Education and Training II"
     ],
     "rights_status": [
-      "Closed",
       "Open"
     ],
     "series_id": "11538",
@@ -941838,7 +941842,7 @@
     "start_dt": "1956",
     "start_dt_qual": "?",
     "status": "Published",
-    "timestamp": 1646778137,
+    "timestamp": 1798668842,
     "title": "Apprentice History Cards"
   },
   {
@@ -1043774,7 +1043778,7 @@
   },
   {
     "_id": "1D4FCB23-F1AF-11E9-AE98-8FCBE8AFD852",
-    "_version_": 1816040165169168384,
+    "_version_": 1886108990972100608,
     "category": "Series",
     "citation": "VPRS 12563",
     "citation_sort": "12563",
@@ -1043813,10 +1043817,10 @@
     "entity": "Record",
     "format": "Physical",
     "function_content": [
-      "The series summarised the employment history of employees who were stationed at the Newport Workshops/Depots under the control of Victorian Railway during the period 1948 to 1971.<br/><br/>The information recorded includes:<br/>- Name of the employee<br/>- Date of birth<br/>- Date of appointment<br/>- Designation and salary<br/>- Other information (date of permanent appointment, date of death, resignation, etc.)."
+      "The series summarised the employment history of employees who were stationed at the Newport Workshops/Depots under the control of Victorian Railway during the period 1948 to 1971.<br />\r\n<br />\r\nThe information recorded includes:<br />\r\n- Name of the employee<br />\r\n- Date of birth<br />\r\n- Date of appointment<br />\r\n- Designation and salary<br />\r\n- Other information (date of permanent appointment, date of death, resignation, etc.)."
     ],
     "how_to_use": [
-      "The cards were arranged alphabetically by the surname of employees. Refer to the Consignment Details to identify the appropriate unit.<br/>"
+      "The cards were arranged alphabetically by the surname of employees. Refer to the Consignment Details to identify the appropriate unit."
     ],
     "identifier.PID.id": "1D4FCB23-F1AF-11E9-AE98-8FCBE8AFD852",
     "identifier.PROV_ACM.id": "VPRS 12563",
@@ -1043859,7 +1043863,7 @@
       "Department of Economic Development, Jobs, Transport and Resources"
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "series_id": "12563",
     "series_in_custody.date_range": [
@@ -1043874,7 +1043878,7 @@
     "start_dt": "1948",
     "start_dt_qual": "?",
     "status": "Published",
-    "timestamp": 1614291053,
+    "timestamp": 1798668874,
     "title": "Employee Record Cards, Newport Workshops"
   },
   {
@@ -1496458,7 +1496462,7 @@
   },
   {
     "_id": "7ED1A54B-F1AF-11E9-AE98-D5DE5B226A6A",
-    "_version_": 1816040175651782656,
+    "_version_": 1886108990975246336,
     "category": "Series",
     "citation": "VPRS 17388",
     "citation_sort": "17388",
@@ -1496497,10 +1496501,10 @@
     "entity": "Record",
     "format": "Physical",
     "function_content": [
-      "This series contains leather bound volumes of Admission Books, Midwifery Department.<br/><br/>They contain information including: Date, Name, Age, Preg. (ie number of pregnancies), Time, Religion, State, (ie married or single), Birth (ie patient's place of birth), Recommended by, Husband's name or own Occupation, Permanent Address, Telephone. They give no details regarding the births, but do give mothers' home addresses. Throughout this period, and up to 1969 labouring women were admitted through the bathrooms, where they were prepared for Labour Ward.<br/><br/>These volumes were commonly known as the \"Bathroom Books\".<br/><br/>Series History<br/>Prior to transfer to Public Record Office Victoria, the records in this series were maintained as part of the RWH Archives in RWH Series number 0319."
+      "This series contains leather bound volumes of Admission Books, Midwifery Department.<br />\r\n<br />\r\nThey contain information including: Date, Name, Age, Preg. (ie number of pregnancies), Time, Religion, State, (ie married or single), Birth (ie patient&#39;s place of birth), Recommended by, Husband&#39;s name or own Occupation, Permanent Address, Telephone. They give no details regarding the births, but do give mothers&#39; home addresses. Throughout this period, and up to 1969 labouring women were admitted through the bathrooms, where they were prepared for Labour Ward.<br />\r\n<br />\r\nThese volumes were commonly known as the &quot;Bathroom Books&quot;.<br />\r\n<br />\r\nSeries History<br />\r\nPrior to transfer to Public Record Office Victoria, the records in this series were maintained as part of the RWH Archives in RWH Series number 0319."
     ],
     "how_to_use": [
-      "Arranged chronologically, not indexed.<br/><br/>Refer to the consignment details for this series to locate the Admission Book for the required period."
+      "Arranged chronologically, not indexed.<br />\r\n<br />\r\nRefer to the consignment details for this series to locate the Admission Book for the required period."
     ],
     "identifier.PID.id": "7ED1A54B-F1AF-11E9-AE98-D5DE5B226A6A",
     "identifier.PROV_ACM.id": "VPRS 17388",
@@ -1496508,9 +1496512,7 @@
     "location": [
       "North Melbourne"
     ],
-    "recordkeeping_system": [
-      "<br/>"
-    ],
+    "recordkeeping_system": null,
     "resp_agency_id": [
       "1241"
     ],
@@ -1496538,6 +1496540,7 @@
       "The Royal Womens Hospital"
     ],
     "rights_status": [
+      "Open",
       "Closed"
     ],
     "series_id": "17388",
@@ -1496553,7 +1496556,7 @@
     "start_dt": "1926",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614292121,
+    "timestamp": 1798668907,
     "title": "Admission Book (commonly known as Bathroom Books), Midwifery Department"
   },
   {
@@ -1512941,7 +1512944,7 @@
   },
   {
     "_id": "820A88DD-F1AF-11E9-AE98-791F6B264B7F",
-    "_version_": 1816040175844720640,
+    "_version_": 1886108991024529408,
     "category": "Series",
     "citation": "VPRS 17571",
     "citation_sort": "17571",
@@ -1512980,7 +1512983,7 @@
     "entity": "Record",
     "format": "Physical",
     "function_content": [
-      "This series comprises the Subject and Correspondence Files from the Executive Office at The Royal Women's Hospital. This administrative unit has included the following functions: Strategy and Planning; Corporate Counsel; Communications and Fundraising; Service Development; Board Secretary and Executive Office Management. The files are both project and administrative function based, reflecting the diverse areas of activity in this large umbrella department.<br/><br/>Most of the subject files within this system were of a temporary operational nature and have been expunged. This collection of files includes projects, activities and records which are of historical significance to the hospital.<br/><br/>The first consignment of this series consists of subject files that include minutes of meetings for The Royal Women's Hospital Foundation Board of Directors (titled Foundation) and the executive level Governance and Risk Committee. These files fill many of the gaps in the official sequences of minutes of both these committees (the Foundation Board back to its inception in 1997 during the Network period)."
+      "This series comprises the Subject and Correspondence Files from the Executive Office at The Royal Women&#39;s Hospital. This administrative unit has included the following functions: Strategy and Planning; Corporate Counsel; Communications and Fundraising; Service Development; Board Secretary and Executive Office Management. The files are both project and administrative function based, reflecting the diverse areas of activity in this large umbrella department.<br />\r\n<br />\r\nMost of the subject files within this system were of a temporary operational nature and have been expunged. This collection of files includes projects, activities and records which are of historical significance to the hospital.<br />\r\n<br />\r\nThe first consignment of this series consists of subject files that include minutes of meetings for The Royal Women&#39;s Hospital Foundation Board of Directors (titled Foundation) and the executive level Governance and Risk Committee. These files fill many of the gaps in the official sequences of minutes of both these committees (the Foundation Board back to its inception in 1997 during the Network period)."
     ],
     "how_to_use": [
       "Consult the lists of records in this series"
@@ -1512992,7 +1512995,7 @@
       "North Melbourne"
     ],
     "recordkeeping_system": [
-      "Until 2013 the Office Assistant administered a centralised filing system.  As executive staff left, these manager's files were incorporated into the centralised system e.g. Corporate Counsel.<br/><br/>The Executive Office Subject and Correspondence Files reflect both the idiosyncratic filing and subject classification of a long-term Office Assistant, as well as the individualised systems set up by some Executive Directors."
+      "Until 2013 the Office Assistant administered a centralised filing system. As executive staff left, these manager&#39;s files were incorporated into the centralised system e.g. Corporate Counsel.<br />\r\n<br />\r\nThe Executive Office Subject and Correspondence Files reflect both the idiosyncratic filing and subject classification of a long-term Office Assistant, as well as the individualised systems set up by some Executive Directors."
     ],
     "resp_agency_id": [
       "1241"
@@ -1513021,6 +1513024,7 @@
       "The Royal Womens Hospital"
     ],
     "rights_status": [
+      "Open",
       "Closed"
     ],
     "series_id": "17571",
@@ -1513036,7 +1513040,7 @@
     "start_dt": "1999",
     "start_dt_qual": "?",
     "status": "Published",
-    "timestamp": 1614292261,
+    "timestamp": 1798669598,
     "title": "Executive Office Subject and Correspondence Files"
   },
   {
@@ -1514132,7 +1514136,7 @@
   },
   {
     "_id": "82D700A9-F1AF-11E9-AE98-FFB52E462A10",
-    "_version_": 1816040175856254976,
+    "_version_": 1886108991021383681,
     "category": "Series",
     "citation": "VPRS 17583",
     "citation_sort": "17583",
@@ -1514171,7 +1514175,7 @@
     "entity": "Record",
     "format": "Physical",
     "function_content": [
-      "This series comprises the Executive Committees Minutes and Agenda Papers from The Royal Women's Hospital. After nine years being part of a health care network with the Royal Children's Hospital, The Royal Women's Hospital became an independent health service with a new Board on 1 July 2004. The functions of the Board are set down in section 65S of the Health Services Act 1988. The Directors were also required to establish Board and Advisory Committees.<br/><br/>The Board Secretary is currently responsible for taking minutes of each Executive Committee meeting and distributing the Agenda Papers to members prior to each meeting. The unsigned minutes of each meeting are distributed with the agenda papers for the next meeting. The approved minutes are filed with those agenda papers.<br/><br/>Some of the Hospital's Executive Committees report to Board and Advisory Committees (see VPRS 17572 p0001), as required on particular projects / issues. Therefore some minutes and reports from the Executive Committees are tabled as part of the Agenda Papers for Board Committee Meetings.<br/><br/>Important proposals instigated at executive level would have been reported up the line, firstly to the Board and Advisory Committees and then submitted for final approval from the Board of Directors (see VPRS 17549 p0001)."
+      "This series comprises the Executive Committees Minutes and Agenda Papers from The Royal Women&#39;s Hospital. After nine years being part of a health care network with the Royal Children&#39;s Hospital, The Royal Women&#39;s Hospital became an independent health service with a new Board on 1 July 2004. The functions of the Board are set down in section 65S of the Health Services Act 1988. The Directors were also required to establish Board and Advisory Committees.<br />\r\n<br />\r\nThe Board Secretary is currently responsible for taking minutes of each Executive Committee meeting and distributing the Agenda Papers to members prior to each meeting. The unsigned minutes of each meeting are distributed with the agenda papers for the next meeting. The approved minutes are filed with those agenda papers.<br />\r\n<br />\r\nSome of the Hospital&#39;s Executive Committees report to Board and Advisory Committees (see VPRS 17572 p0001), as required on particular projects / issues. Therefore some minutes and reports from the Executive Committees are tabled as part of the Agenda Papers for Board Committee Meetings.<br />\r\n<br />\r\nImportant proposals instigated at executive level would have been reported up the line, firstly to the Board and Advisory Committees and then submitted for final approval from the Board of Directors (see VPRS 17549 p0001)."
     ],
     "how_to_use": [
       "Refer to the consignment details for this series and identify the required item."
@@ -1514210,7 +1514214,8 @@
       "The Royal Womens Hospital"
     ],
     "rights_status": [
-      "Closed"
+      "Closed",
+      "Open"
     ],
     "series_id": "17583",
     "series_in_custody.date_range": [
@@ -1514225,7 +1514230,7 @@
     "start_dt": "2004",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1614292266,
+    "timestamp": 1798669580,
     "title": "Executive Committees Minutes and Agenda Papers"
   },
   {
@@ -1589131,7 +1589136,7 @@
   },
   {
     "_id": "938A3608-F1AF-11E9-AE98-F5E6C7A86CA3",
-    "_version_": 1816048570494615552,
+    "_version_": 1886108990978392067,
     "category": "Series",
     "citation": "VPRS 18428",
     "citation_sort": "18428",
@@ -1589174,10 +1589179,10 @@
     "entity": "Record",
     "format": "Physical",
     "function_content": [
-      "This series comprises of records documenting the employment details of staff who worked at Beechworth Mental Hospital (VA 2842) for the period covered by the cards.<br/><br/>The cards include employees:<br/>- Name<br/>- Date of birth<br/>- Private address<br/>- Date of appointment<br/>- Position<br/>- Promotions, higher duties and transfers<br/>- Salary and increments<br/>- Superannuation details (on the back of cards)<br/>- Information regarding qualifications and examinations passed<br/>- Date of separation from Mont Park<br/>- Reason for separation (e.g. retirement, resignation, transfer to another agency or termination of services).<br/><br/>The cards may also include remarks which may contain comments about leave, marital status, examinations passed, qualifications, resignations, termination of services, whether living on grounds with rations, military service, transfers from and to other institutions, nationality, probation period, identity card details and previous employment details, retirement date.<br/><br/>Researchers should note that several employees have more than one card, indicating a duplication of some cards.  Many staff members left employment and returned after a period of time, resulting in an updated set of details on a new card."
+      "This series comprises of records documenting the employment details of staff who worked at Beechworth Mental Hospital (VA 2842) for the period covered by the cards.<br />\r\n<br />\r\nThe cards include employees:<br />\r\n- Name<br />\r\n- Date of birth<br />\r\n- Private address<br />\r\n- Date of appointment<br />\r\n- Position<br />\r\n- Promotions, higher duties and transfers<br />\r\n- Salary and increments<br />\r\n- Superannuation details (on the back of cards)<br />\r\n- Information regarding qualifications and examinations passed<br />\r\n- Date of separation from Mont Park<br />\r\n- Reason for separation (e.g. retirement, resignation, transfer to another agency or termination of services).<br />\r\n<br />\r\nThe cards may also include remarks which may contain comments about leave, marital status, examinations passed, qualifications, resignations, termination of services, whether living on grounds with rations, military service, transfers from and to other institutions, nationality, probation period, identity card details and previous employment details, retirement date.<br />\r\n<br />\r\nResearchers should note that several employees have more than one card, indicating a duplication of some cards. Many staff members left employment and returned after a period of time, resulting in an updated set of details on a new card."
     ],
     "how_to_use": [
-      "Consult the list of records in this series to locate the record of interest.<br/><br/>The records are arranged alphabetically by surname of the employee. Researchers should scan the cards for the person(s) of interest."
+      "Consult the list of records in this series to locate the record of interest.<br />\r\n<br />\r\nThe records are arranged alphabetically by surname of the employee. Researchers should scan the cards for the person(s) of interest."
     ],
     "identifier.PID.id": "938A3608-F1AF-11E9-AE98-F5E6C7A86CA3",
     "identifier.PROV_ACM.id": "VPRS 18428",
@@ -1589186,7 +1589191,7 @@
       "North Melbourne"
     ],
     "recordkeeping_system": [
-      "The records are arranged alphabetically by surname of the employee.<br/><br/>There are two record card formats: the larger cards are labelled Mental Hospital and Training Centre - Beechworth - Staff Card. The smaller cards are headed S. R. Page - File No..<br/><br/>At the time of accessioning, the cards were in two groups. However, the groups did not represent different types of staff; rather they were a mixture of staff types. The lack of any order in the smaller group suggests that at one time they were part of the larger group but had not been re-filed."
+      "The records are arranged alphabetically by surname of the employee.<br />\r\n<br />\r\nThere are two record card formats: the larger cards are labelled Mental Hospital and Training Centre - Beechworth - Staff Card. The smaller cards are headed S. R. Page - File No..<br />\r\n<br />\r\nAt the time of accessioning, the cards were in two groups. However, the groups did not represent different types of staff; rather they were a mixture of staff types. The lack of any order in the smaller group suggests that at one time they were part of the larger group but had not been re-filed."
     ],
     "resp_agency_id": [
       "5037"
@@ -1589215,7 +1589220,7 @@
       "Department of Health and Human Services"
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "series_id": "18428",
     "series_in_custody.date_range": [
@@ -1589230,7 +1589235,7 @@
     "start_dt": "1908",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1616537790,
+    "timestamp": 1798668960,
     "title": "Employee History Cards"
   },
   {
@@ -1690178,7 +1690183,7 @@
   },
   {
     "_id": "2095BD36-8F00-11EE-BADD-2B8A615BE883",
-    "_version_": 1858748707358375936,
+    "_version_": 1886108990981537792,
     "category": "Series",
     "citation": "VPRS 19702",
     "citation_sort": "19702",
@@ -1690260,7 +1690265,7 @@
       "Department of Education III"
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "series_id": "19702",
     "series_in_custody.date_range": [
@@ -1690275,7 +1690280,7 @@
     "start_dt": "1974",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1772596663,
+    "timestamp": 1798669011,
     "title": "Index to Pupils' Registers"
   },
   {
@@ -1693751,7 +1693756,7 @@
   },
   {
     "_id": "0D12F01A-98A3-11EE-BADD-0FFA1AD41E33",
-    "_version_": 1863191734262956032,
+    "_version_": 1886108990983634944,
     "category": "Series",
     "citation": "VPRS 19737",
     "citation_sort": "19737",
@@ -1693833,7 +1693838,7 @@
       "Department of Education III"
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "series_id": "19737",
     "series_in_custody.date_range": [
@@ -1693848,7 +1693853,7 @@
     "start_dt": "1908",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1776822665,
+    "timestamp": 1798669065,
     "title": "Pupils' Registers"
   },
   {
@@ -1706274,7 +1706279,7 @@
   },
   {
     "_id": "5D2F8AF2-D6B7-11EE-BADD-01ED9F71E722",
-    "_version_": 1858748706972499971,
+    "_version_": 1886108990986780675,
     "category": "Series",
     "citation": "VPRS 19864",
     "citation_sort": "19864",
@@ -1706356,7 +1706361,7 @@
       "Department of Education III"
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "series_id": "19864",
     "series_in_custody.date_range": [
@@ -1706371,7 +1706376,7 @@
     "start_dt": "1983",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1772588251,
+    "timestamp": 1798669098,
     "title": "School Publications"
   },
   {
@@ -1707602,7 +1707607,7 @@
   },
   {
     "_id": "64AC3EA1-D74C-11EE-BADD-E92090931A81",
-    "_version_": 1860017064847081476,
+    "_version_": 1886108990988877824,
     "category": "Series",
     "citation": "VPRS 19877",
     "citation_sort": "19877",
@@ -1707684,7 +1707689,7 @@
       "Department of Education III"
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "series_id": "19877",
     "series_in_custody.date_range": [
@@ -1707699,7 +1707704,7 @@
     "start_dt": "1873",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1773790153,
+    "timestamp": 1798669135,
     "title": "Pupils' Registers\r\n"
   },
   {
@@ -1751117,7 +1751122,7 @@
   },
   {
     "_id": "B82124DD-2F7A-11EF-A95C-374C7FAE01BA",
-    "_version_": 1863191734402416640,
+    "_version_": 1886108990990974976,
     "category": "Series",
     "citation": "VPRS 20312",
     "citation_sort": "20312",
@@ -1751199,7 +1751204,7 @@
       "Department of Education III"
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "series_id": "20312",
     "series_in_custody.date_range": [
@@ -1751214,7 +1751219,7 @@
     "start_dt": "1926",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1776831636,
+    "timestamp": 1798669168,
     "title": "School Photographs"
   },
   {
@@ -1811015,7 +1811020,7 @@
   },
   {
     "_id": "42A38793-B74E-11EF-80A4-ABB7E8956BB2",
-    "_version_": 1865003672228855808,
+    "_version_": 1886108995303768064,
     "category": "Series",
     "citation": "VPRS 20938",
     "citation_sort": "20938",
@@ -1811097,7 +1811102,7 @@
       "Department of Education III"
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "series_id": "20938",
     "series_in_custody.date_range": [
@@ -1811112,7 +1811117,7 @@
     "start_dt": "1914",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1778541099,
+    "timestamp": 1798690831,
     "title": "Pupils' Registers"
   },
   {
@@ -1812239,7 +1812244,7 @@
   },
   {
     "_id": "E26EFF17-B903-11EF-80A4-C559B63E7420",
-    "_version_": 1863644717437157376,
+    "_version_": 1886108990994120705,
     "category": "Series",
     "citation": "VPRS 20951",
     "citation_sort": "20951",
@@ -1812321,7 +1812326,7 @@
       "Department of Education III"
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "series_id": "20951",
     "series_in_custody.date_range": [
@@ -1812336,7 +1812341,7 @@
     "start_dt": "1996",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1777270182,
+    "timestamp": 1798669239,
     "title": "School Publications"
   },
   {
@@ -1816020,7 +1816025,7 @@
   },
   {
     "_id": "BD1FED09-BB3D-11EF-80A4-0B0DF6202199",
-    "_version_": 1865094269628317696,
+    "_version_": 1886108990996217857,
     "category": "Series",
     "citation": "VPRS 20988",
     "citation_sort": "20988",
@@ -1816102,7 +1816107,7 @@
       "Department of Education III"
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "series_id": "20988",
     "series_in_custody.date_range": [
@@ -1816117,7 +1816122,7 @@
     "start_dt": "1995",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1778637717,
+    "timestamp": 1798669271,
     "title": "School Photographs"
   },
   {
@@ -1824845,7 +1824850,7 @@
   },
   {
     "_id": "A0C61365-EE4E-11EF-80A4-F9C5484F7668",
-    "_version_": 1860651243352883205,
+    "_version_": 1886108990999363584,
     "category": "Series",
     "citation": "VPRS 21084",
     "citation_sort": "21084",
@@ -1824927,7 +1824932,7 @@
       "Department of Education III"
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "series_id": "21084",
     "series_in_custody.date_range": [
@@ -1824942,7 +1824947,7 @@
     "start_dt": "1991",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1774410653,
+    "timestamp": 1798669308,
     "title": "Pupils' Registers"
   },
   {
@@ -1835074,7 +1835079,7 @@
   },
   {
     "_id": "C96000A1-FE2D-11EF-8D1F-BD347A1181BF",
-    "_version_": 1867540389470142464,
+    "_version_": 1886108991002509312,
     "category": "Series",
     "citation": "VPRS 21189",
     "citation_sort": "21189",
@@ -1835156,7 +1835161,7 @@
       "Department of Education III"
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "series_id": "21189",
     "series_in_custody.date_range": [
@@ -1835171,7 +1835176,7 @@
     "start_dt": "1898",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1780987753,
+    "timestamp": 1798669345,
     "title": "Pupils' Registers\r\n"
   },
   {
@@ -1901987,7 +1901992,7 @@
   },
   {
     "_id": "D67C7D5B-9F53-11F0-8856-196BCD56B821",
-    "_version_": 1868899341634109440,
+    "_version_": 1886108991004606464,
     "category": "Series",
     "citation": "VPRS 21866",
     "citation_sort": "21866",
@@ -1902069,7 +1902074,7 @@
       "Department of Education III"
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "series_id": "21866",
     "series_in_custody.date_range": [
@@ -1902084,7 +1902089,7 @@
     "start_dt": "1904",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1782278209,
+    "timestamp": 1798669382,
     "title": "Pupils' Registers"
   },
   {
@@ -1945625,7 +1945630,7 @@
   },
   {
     "_id": "28D59629-1837-11F1-8856-2540BFC08D54",
-    "_version_": 1879042426974240768,
+    "_version_": 1886108991010897920,
     "category": "Series",
     "citation": "VPRS 22370",
     "citation_sort": "22370",
@@ -1945707,7 +1945712,7 @@
       "Department of Education III"
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "series_id": "22370",
     "series_in_custody.date_range": [
@@ -1945722,7 +1945727,7 @@
     "start_dt": "1996",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1791950288,
+    "timestamp": 1798669436,
     "title": "Attendance Rolls\r\n"
   },
   {
@@ -1948889,7 +1948894,7 @@
   },
   {
     "_id": "62C1D860-1913-11F1-8856-AB65A6BCDADA",
-    "_version_": 1880944963940777984,
+    "_version_": 1886108991014043648,
     "category": "Series",
     "citation": "VPRS 22402",
     "citation_sort": "22402",
@@ -1948971,7 +1948976,7 @@
       "Department of Education III"
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "series_id": "22402",
     "series_in_custody.date_range": [
@@ -1948986,7 +1948991,7 @@
     "start_dt": "1996",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1793786456,
+    "timestamp": 1798669473,
     "title": "Attendance Roll and Examination Registers"
   },
   {
@@ -1953378,7 +1953383,7 @@
   },
   {
     "_id": "57A69EA8-2D8A-11F1-8856-A569DB214CAF",
-    "_version_": 1880763770240761856,
+    "_version_": 1886108991017189377,
     "category": "Series",
     "citation": "VPRS 22455",
     "citation_sort": "22455",
@@ -1953460,7 +1953465,7 @@
       "Department of Education III"
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "series_id": "22455",
     "series_in_custody.date_range": [
@@ -1953475,7 +1953480,7 @@
     "start_dt": "1904",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1793580414,
+    "timestamp": 1798669510,
     "title": "Pupils' Registers\r\n"
   },
   {
@@ -1956132,7 +1956137,7 @@
   },
   {
     "_id": "DFB7F714-321A-11F1-8856-4B1B217D35F2",
-    "_version_": 1881488545617543168,
+    "_version_": 1886108991019286529,
     "category": "Series",
     "citation": "VPRS 22484",
     "citation_sort": "22484",
@@ -1956214,7 +1956219,7 @@
       "Department of Education III"
     ],
     "rights_status": [
-      "Closed"
+      "Open"
     ],
     "series_id": "22484",
     "series_in_custody.date_range": [
@@ -1956229,7 +1956234,7 @@
     "start_dt": "1963",
     "start_dt_qual": null,
     "status": "Published",
-    "timestamp": 1794290001,
+    "timestamp": 1798669547,
     "title": "Pupils' Registers"
   },
   {
